@@ -3259,6 +3259,1038 @@
       "timeSensitive": false,
       "asOf": "",
       "source": "https://simple.wikipedia.org/wiki/Pound_(mass)"
+    },
+    {
+      "id": "zatu-0159",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「サボる」の「サボ」は、もとは何語？",
+      "choices": [
+        "フランス語",
+        "英語",
+        "ドイツ語",
+        "オランダ語"
+      ],
+      "answer": "フランス語",
+      "hints": [],
+      "keypad": false,
+      "explanation": "フランス語の「サボタージュ」（わざと仕事をおくらせて抗議すること）を短くし、日本語の動詞にした。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.weblio.jp/content/SABOTAGE ／ https://www.etymonline.com/jp/word/sabotage"
+    },
+    {
+      "id": "zatu-0160",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "野菜の「オクラ」。この名前は何語？",
+      "choices": [
+        "英語",
+        "日本語",
+        "ポルトガル語",
+        "中国語"
+      ],
+      "answer": "英語",
+      "hints": [],
+      "keypad": false,
+      "explanation": "日本語のように聞こえるが、英語の「okra」をそのまま使っている。日本での古い名前は「アメリカネリ」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.irisplaza.co.jp/media/A13964433003 ／ https://www.weblio.jp/content/オクラ"
+    },
+    {
+      "id": "zatu-0161",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "壁にある電気の差しこみ口「コンセント」。アメリカ英語では何という？",
+      "choices": [
+        "アウトレット",
+        "コンセント",
+        "ジャック",
+        "タップ"
+      ],
+      "answer": "アウトレット",
+      "hints": [],
+      "keypad": false,
+      "explanation": "「コンセント」は和製英語。アメリカでは「アウトレット」、イギリスでは「ソケット」とよぶことが多い。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://oggi.jp/6608364 ／ https://eikaiwa.weblio.jp/column/phrases/how-to-say-in-english/konsento-english"
+    },
+    {
+      "id": "zatu-0162",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "楽器やバイクで知られる「ヤマハ」。名前の由来は？",
+      "choices": [
+        "創業者の名字",
+        "創業した町の名前",
+        "最初に作った楽器の名前",
+        "創業者が好きだった山の名前"
+      ],
+      "answer": "創業者の名字",
+      "hints": [],
+      "keypad": false,
+      "explanation": "創業者・山葉寅楠（やまは とらくす）の名字から。1887年に浜松でオルガンを修理したことが始まり。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.yamaha.com/ja/about/history/brand/"
+    },
+    {
+      "id": "zatu-0163",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "スポーツ用品の「アシックス（ASICS）」。名前のもとは？",
+      "choices": [
+        "ラテン語の言葉の頭文字",
+        "創業者の名前",
+        "ギリシャ神話の神",
+        "日本語の「足」"
+      ],
+      "answer": "ラテン語の言葉の頭文字",
+      "hints": [],
+      "keypad": false,
+      "explanation": "ラテン語の「Anima Sana In Corpore Sano（健全な体に、健全な心を）」の頭文字。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://worldathletics.org/organisation/partners-world-athletics/partners-asics ／ https://en.wikipedia.org/wiki/ASICS"
+    },
+    {
+      "id": "zatu-0164",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "コンビニの「セブン-イレブン」。名前の由来は？",
+      "choices": [
+        "昔の営業時間（朝7時〜夜11時）",
+        "創業者の背番号",
+        "最初の店の番地",
+        "店の数が711になった記念"
+      ],
+      "answer": "昔の営業時間（朝7時〜夜11時）",
+      "hints": [],
+      "keypad": false,
+      "explanation": "アメリカで、朝7時から夜11時まで営業していたことから、1946年にこの名前になった。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://bestcalendar.jp/dates/kinenbi/2957 ／ https://www.gizmodo.jp/article/brief-history-of-seven-eleven/"
+    },
+    {
+      "id": "zatu-0165",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "コンビニの「ローソン」。名前のもとになったのは？",
+      "choices": [
+        "アメリカで牛乳の店を開いた人の名前",
+        "イギリスの古い法律の名前",
+        "創業者の娘の名前",
+        "英語の「安い値段」"
+      ],
+      "answer": "アメリカで牛乳の店を開いた人の名前",
+      "hints": [],
+      "keypad": false,
+      "explanation": "アメリカのオハイオ州で、J.J.ローソンが開いた牛乳の店が始まり。ロゴにミルク缶がえがかれているのはそのため。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.kobe-np.co.jp/rentoku/omoshiro/202201/sp/0014961478.shtml ／ https://gigazine.net/news/20060404_lawson/"
+    },
+    {
+      "id": "zatu-0166",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「ユニクロ」という名前は、何を短くしたもの？",
+      "choices": [
+        "ユニーク・クロージング・ウエアハウス",
+        "ユニバーサル・クロス",
+        "ユニオン・クローゼット",
+        "ユニフォーム・クロージング"
+      ],
+      "answer": "ユニーク・クロージング・ウエアハウス",
+      "hints": [],
+      "keypad": false,
+      "explanation": "1984年に広島に開いた店「ユニーク・クロージング・ウエアハウス」の名前を短くした。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.wwdjapan.com/articles/1969649 ／ https://www.fashionsnap.com/article/tag-history-uniqlo/"
+    },
+    {
+      "id": "zatu-0167",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "機器を無線でつなぐ「Bluetooth（ブルートゥース）」。名前のもとになったのは？",
+      "choices": [
+        "昔のデンマークの王様のあだ名",
+        "青い歯みがき粉の商品名",
+        "開発した会社の社長の名前",
+        "クジラの歯の色"
+      ],
+      "answer": "昔のデンマークの王様のあだ名",
+      "hints": [],
+      "keypad": false,
+      "explanation": "10世紀にデンマークとノルウェーをまとめた王「ハーラル・ブロタン（青歯王）」のあだ名から。いろいろな機器を1つにつなぐ技術に、国をまとめた王の名をつけた。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.bluetooth.com/about-us/bluetooth-origin/"
+    },
+    {
+      "id": "zatu-0168",
+      "genre": "zatu",
+      "level": 3,
+      "type": "input",
+      "style": "normal",
+      "question": "「Google」の名前のもとになった数の名前「グーゴル」は、10の何乗？（数字で）",
+      "choices": [],
+      "answer": [
+        "100"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "グーゴルは10の100乗で、1のあとに0が100個並ぶ数。会社名はこの言葉から来ている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://mathworld.wolfram.com/Googol.html ／ https://www.livescience.com/31981-googol.html"
+    },
+    {
+      "id": "zatu-0169",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "フクロウは、首をおよそ何度まで回せる？",
+      "choices": [
+        "約270度",
+        "約360度",
+        "約180度",
+        "約540度"
+      ],
+      "answer": "約270度",
+      "hints": [],
+      "keypad": false,
+      "explanation": "目玉を動かせないので、首を大きく回して見る。首の骨の数は14個で、人の約2倍。「360度回る」は誤解。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.nationalgeographic.com/animals/article/how-owls-twist-heads-almost-360-degrees ／ https://nazology.kusuguru.co.jp/archives/167091"
+    },
+    {
+      "id": "zatu-0170",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "カバの皮ふから出る、赤っぽい液の正体は？",
+      "choices": [
+        "日焼け止めの働きをする分泌液",
+        "血液",
+        "ふつうの汗",
+        "食べた草の色素"
+      ],
+      "answer": "日焼け止めの働きをする分泌液",
+      "hints": [],
+      "keypad": false,
+      "explanation": "血でもふつうの汗でもない。紫外線をさえぎり、細菌がふえるのをおさえる働きがある。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.nature.com/news/2004/040524/full/news040524-7.html ／ https://www.sciencenews.org/article/red-sweat-hippo-skin-oozes-antibiotic-sunscreen"
+    },
+    {
+      "id": "zatu-0171",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "ミツバチが巣の中でおどる「8の字ダンス」。何を伝えている？",
+      "choices": [
+        "えさ場の方向と距離",
+        "敵が来たこと",
+        "女王バチの居場所",
+        "天気の変化"
+      ],
+      "answer": "えさ場の方向と距離",
+      "hints": [],
+      "keypad": false,
+      "explanation": "遠くの花のある場所の方向と距離を、仲間に伝える。この意味を明らかにしたのは、動物学者のカール・フォン・フリッシュ。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://content.ces.ncsu.edu/honey-bee-dance-language ／ https://ja.wikipedia.org/wiki/ミツバチのダンス"
+    },
+    {
+      "id": "zatu-0172",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "クジラの「潮吹き」。白く見えるものの正体は？",
+      "choices": [
+        "はいた息の水蒸気と、まわりの海水",
+        "口から吐き出した海水",
+        "頭から出す汗",
+        "胃の中のガス"
+      ],
+      "answer": "はいた息の水蒸気と、まわりの海水",
+      "hints": [],
+      "keypad": false,
+      "explanation": "頭の上にある鼻の穴（噴気孔）から、息をいきおいよくはき出す。温かい息が冷えて白く見え、穴の上の海水もいっしょに飛ぶ。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.nationalgeographic.com/animals/article/whales-dont-spray-water-from-their-blowholes-and-other-myths-debunked ／ https://nazology.kusuguru.co.jp/zukan/ikimono/kujira"
+    },
+    {
+      "id": "zatu-0173",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "ウミガメが「涙」を流しているように見えるのは、何のため？",
+      "choices": [
+        "体の中の余分な塩分を出すため",
+        "卵を産む痛みのため",
+        "目のごみを洗うため",
+        "体を冷やすため"
+      ],
+      "answer": "体の中の余分な塩分を出すため",
+      "hints": [],
+      "keypad": false,
+      "explanation": "海水といっしょに取りこんだ塩分を、目の近くにある腺から出している。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://oliveridleyproject.org/ufaqs/why-do-sea-turtles-cry ／ https://nazology.kusuguru.co.jp/archives/196745"
+    },
+    {
+      "id": "zatu-0174",
+      "genre": "zatu",
+      "level": 3,
+      "type": "input",
+      "style": "normal",
+      "question": "ニシローランドゴリラの学名は「ゴリラ・ゴリラ・□□□」。□に入る言葉は？",
+      "choices": [],
+      "answer": [
+        "ゴリラ"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "学名は「Gorilla gorilla gorilla」で、同じ言葉が3回続く。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://species.wikimedia.org/wiki/Gorilla_gorilla_gorilla ／ https://www.higashiyama.city.nagoya.jp/document/education/selfguide13.pdf"
+    },
+    {
+      "id": "zatu-0175",
+      "genre": "zatu",
+      "level": 3,
+      "type": "input",
+      "style": "normal",
+      "question": "ウシの鼻のしわのもようは1頭ずつちがい、人の指紋のように使われる。これを何という？",
+      "choices": [],
+      "answer": [
+        "鼻紋",
+        "びもん"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "和牛の登録などでは、鼻紋をとって1頭ずつ見分けている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.maff.go.jp/j/pr/aff/1608/spe1_04.html ／ https://ocw.kyoto-u.ac.jp/wp-content/uploads/2012/04/2012_chikusangijutsuron-jisshuu-2_01.pdf"
+    },
+    {
+      "id": "zatu-0176",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "クラゲの体にないものは？",
+      "choices": [
+        "脳",
+        "神経",
+        "口",
+        "触手"
+      ],
+      "answer": "脳",
+      "hints": [],
+      "keypad": false,
+      "explanation": "脳がなく、神経が網の目のように全身に広がっている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.pbs.org/wnet/nature/blog/no-brain-for-jellyfish-no-problem ／ https://nazology.kusuguru.co.jp/archives/135227"
+    },
+    {
+      "id": "zatu-0177",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "名前は「針千本」のハリセンボン。実際の針の数は？",
+      "choices": [
+        "多くても350本ほど",
+        "ちょうど1000本",
+        "3000本以上",
+        "50本ほど"
+      ],
+      "answer": "多くても350本ほど",
+      "hints": [],
+      "keypad": false,
+      "explanation": "個体によってちがうが、多くても350本ほどとされる。千本はない。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://kariyushi-aquarium.com/en/animals/detail/?id=60"
+    },
+    {
+      "id": "zatu-0178",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "マグロが泳ぎ続けている理由として、よく知られているのは？",
+      "choices": [
+        "止まると、えらに水が流れず息ができないから",
+        "体が冷えて動けなくなるから",
+        "止まると敵におそわれるから",
+        "泳ぐことで消化するから"
+      ],
+      "answer": "止まると、えらに水が流れず息ができないから",
+      "hints": [],
+      "keypad": false,
+      "explanation": "口を開けて泳ぎ、えらに海水を流して酸素をとり入れている。ほかの魚のように、えらぶたで水を送ることがほとんどできない。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.daiwa.com/dyfc/manabu/suisangaku/kuromaguro/"
+    },
+    {
+      "id": "zatu-0179",
+      "genre": "zatu",
+      "level": 2,
+      "type": "input",
+      "style": "hint",
+      "question": "この動物は何？",
+      "choices": [],
+      "answer": [
+        "コウモリ",
+        "蝙蝠"
+      ],
+      "hints": [
+        "哺乳類のなかま",
+        "前足から後ろ足にかけて広がる膜を翼にして飛ぶ",
+        "哺乳類で、羽ばたいて空を飛べるのはこのなかまだけ"
+      ],
+      "keypad": false,
+      "explanation": "ムササビやモモンガは滑空するだけ。羽ばたいて空を飛べる哺乳類はコウモリだけ。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.bepal.net/archives/705008 ／ https://nazology.kusuguru.co.jp/zukan/ikimono/koumori"
+    },
+    {
+      "id": "zatu-0180",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "ネコが感じることができないとされる味は？",
+      "choices": [
+        "甘み",
+        "塩からさ",
+        "すっぱさ",
+        "苦み"
+      ],
+      "answer": "甘み",
+      "hints": [],
+      "keypad": false,
+      "explanation": "甘みを感じるしくみの遺伝子がはたらいていないため。ライオンやトラなども同じ。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.scientificamerican.com/article/strange-but-true-cats-cannot-taste-sweets/"
+    },
+    {
+      "id": "zatu-0181",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "ヘビが目を閉じないのはなぜ？",
+      "choices": [
+        "まぶたがないから",
+        "眠らないから",
+        "目が見えていないから",
+        "まばたきが速すぎて見えないから"
+      ],
+      "answer": "まぶたがないから",
+      "hints": [],
+      "keypad": false,
+      "explanation": "まぶたのかわりに、透明なうろこが目をおおって守っている。このうろこは脱皮のときにいっしょにはがれる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://cordis.europa.eu/article/id/436488-why-can-t-snakes-blink ／ https://nazology.kusuguru.co.jp/zukan/ikimono/hebi"
+    },
+    {
+      "id": "zatu-0182",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "イチゴの表面のつぶつぶの正体は？",
+      "choices": [
+        "1つ1つが果実（実）",
+        "種だけ",
+        "毛が固まったもの",
+        "花びらのあと"
+      ],
+      "answer": "1つ1つが果実（実）",
+      "hints": [],
+      "keypad": false,
+      "explanation": "つぶつぶ（痩果）が本当の実で、中に種がある。赤くて食べている部分は、花の付け根（花托）がふくらんだもの。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://nazology.kusuguru.co.jp/archives/119441 ／ https://weathernews.jp/news/202403/050105/"
+    },
+    {
+      "id": "zatu-0183",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "ブロッコリーの、ふだん食べている緑のつぶつぶは何？",
+      "choices": [
+        "つぼみの集まり",
+        "実の集まり",
+        "葉が丸まったもの",
+        "種の集まり"
+      ],
+      "answer": "つぼみの集まり",
+      "hints": [],
+      "keypad": false,
+      "explanation": "たくさんのつぼみの集まり（花蕾）。とらずにおくと黄色い花が咲く。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://alic.go.jp/content/001238549.pdf ／ https://www.edu.city.yokohama.jp/sch/kenkyu/es-eiyo/shasin/mitohana/shasin_winter_buroltukori4.pdf"
+    },
+    {
+      "id": "zatu-0184",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "マスクメロンの表面の網目の正体は？",
+      "choices": [
+        "皮の割れ目をふさいだあと",
+        "模様をつけるための薬",
+        "もともとの皮の色",
+        "ネットをかぶせて育てたあと"
+      ],
+      "answer": "皮の割れ目をふさいだあと",
+      "hints": [],
+      "keypad": false,
+      "explanation": "実が大きくなるときに皮にひびが入り、それを内側からふさいだ「かさぶた」のようなもの。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-24K08720 ／ https://www.jprime.jp/articles/-/28154"
+    },
+    {
+      "id": "zatu-0185",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "スイカの原産地とされるのは？",
+      "choices": [
+        "アフリカ",
+        "南アメリカ",
+        "中国",
+        "インド"
+      ],
+      "answer": "アフリカ",
+      "hints": [],
+      "keypad": false,
+      "explanation": "アフリカの砂漠地帯（南部のカラハリ砂漠など）が原産と考えられている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://alic.go.jp/koho/kikaku03_001798.html"
+    },
+    {
+      "id": "zatu-0186",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "「ジャガイモ」の名前の由来とされるのは？",
+      "choices": [
+        "ジャカルタの昔の呼び名「ジャガタラ」",
+        "インドの町の名前",
+        "オランダ語の「大地」",
+        "南米の山の名前"
+      ],
+      "answer": "ジャカルタの昔の呼び名「ジャガタラ」",
+      "hints": [],
+      "keypad": false,
+      "explanation": "ジャガタラ（今のインドネシアのジャカルタ）から来たイモ「ジャガタライモ」が短くなったといわれる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.maff.go.jp/j/kids/agri/roots/region07.html"
+    },
+    {
+      "id": "zatu-0187",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "common",
+      "question": "スイカ、メロン、キュウリ、カボチャに共通するのは？",
+      "choices": [
+        "ウリ科の植物",
+        "原産地が同じ",
+        "実の中に種がない",
+        "つるではなく木になる"
+      ],
+      "answer": "ウリ科の植物",
+      "hints": [],
+      "keypad": false,
+      "explanation": "どれもウリ科で、つるをのばして育つ。同じ科なので、つきやすい病気や虫も似ている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.pref.ibaraki.jp/nourinsuisan/nosose/byobo/boujosidou/kankyouniyasasii/urika-buturiteki.html"
+    },
+    {
+      "id": "zatu-0188",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "香料に使う「バニラ」は、何の植物のなかま？",
+      "choices": [
+        "ラン",
+        "マメ",
+        "ユリ",
+        "コショウ"
+      ],
+      "answer": "ラン",
+      "hints": [],
+      "keypad": false,
+      "explanation": "ラン科のつる性の植物。細長いさや（実）を発酵させて、香りを出す。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://botanic.jp/plants-ha/vanill.htm ／ https://en.wikipedia.org/wiki/Vanilla"
+    },
+    {
+      "id": "zatu-0189",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "シイタケなどのキノコは、何のなかま？",
+      "choices": [
+        "菌類",
+        "植物",
+        "動物",
+        "細菌"
+      ],
+      "answer": "菌類",
+      "hints": [],
+      "keypad": false,
+      "explanation": "植物ではなく菌類。ふだん食べている部分は「子実体」で、本体は木の中に広がる菌糸。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.rinya.maff.go.jp/j/tokuyou/kinoko/ ／ https://scienceportal.jst.go.jp/stories/20181017_w08/"
+    },
+    {
+      "id": "zatu-0190",
+      "genre": "zatu",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "サイコロの向かい合う面の目を足すと、いくつになる？（数字で）",
+      "choices": [],
+      "answer": [
+        "7"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "1と6、2と5、3と4がそれぞれ向かい合っている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.bcnretail.com/market/detail/20240709_437952.html ／ https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/cc100/sannsuu/documents/sc_001.pdf"
+    },
+    {
+      "id": "zatu-0191",
+      "genre": "zatu",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "将棋盤のマス目は、全部でいくつ？（数字で）",
+      "choices": [],
+      "answer": [
+        "81"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "たて9マス×横9マスで81マス。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://ja.wikibooks.org/wiki/将棋"
+    },
+    {
+      "id": "zatu-0192",
+      "genre": "zatu",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "ボウリングで、すべてストライクをとったときの点数は？（数字で）",
+      "choices": [],
+      "answer": [
+        "300"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "12回続けてストライクをとると300点。「パーフェクトゲーム」とよばれる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://en.wikipedia.org/wiki/Perfect_game_(bowling)"
+    },
+    {
+      "id": "zatu-0193",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "ゴルフのカップ（ホール）の直径は？",
+      "choices": [
+        "108ミリメートル",
+        "88ミリメートル",
+        "128ミリメートル",
+        "150ミリメートル"
+      ],
+      "answer": "108ミリメートル",
+      "hints": [],
+      "keypad": false,
+      "explanation": "ゴルフのルールで、直径108ミリメートル（4.25インチ）と決められている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.honda.co.jp/golf/column/20110131/"
+    },
+    {
+      "id": "zatu-0194",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "バスケットボールのゴールのリングは、床から何メートルの高さ？",
+      "choices": [
+        "3.05メートル",
+        "2.75メートル",
+        "3.50メートル",
+        "4.00メートル"
+      ],
+      "answer": "3.05メートル",
+      "hints": [],
+      "keypad": false,
+      "explanation": "10フィート（約3.05メートル）。考えた人が、かごを10フィートの高さに取りつけたのが始まり。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.basketballengland.co.uk/media/mp1j1zj1/basketball-equipment-guidance-indoor.pdf ／ https://sportssurge.alibaba.com/basketball/how-tall-is-a-basketball-ring"
+    },
+    {
+      "id": "zatu-0195",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "オリンピックの金メダルは、何でできている？",
+      "choices": [
+        "銀に金をめっきしたもの",
+        "純金",
+        "銅に金をめっきしたもの",
+        "金と銅をまぜたもの"
+      ],
+      "answer": "銀に金をめっきしたもの",
+      "hints": [],
+      "keypad": false,
+      "explanation": "決まりでは、純度92.5%以上の銀に、6グラム以上の金をめっきする。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://en.wikipedia.org/wiki/Olympic_medal ／ https://financial-field.com/living/entry-72908"
+    },
+    {
+      "id": "zatu-0196",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "ペットボトルの「PET」は何の略？",
+      "choices": [
+        "ポリエチレンテレフタレート",
+        "プラスチック・エコ・タンク",
+        "ポリエステル・エナメル・チューブ",
+        "ペット（愛がん動物）用"
+      ],
+      "answer": "ポリエチレンテレフタレート",
+      "hints": [],
+      "keypad": false,
+      "explanation": "材料のプラスチック「ポリエチレンテレフタレート」の英語の頭文字。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://eic.or.jp/library/gomi/shiryo/re_pet/"
+    },
+    {
+      "id": "zatu-0197",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "助けを求める信号「SOS」。何の略？",
+      "choices": [
+        "何の略でもない",
+        "Save Our Ship",
+        "Save Our Souls",
+        "Send Our Support"
+      ],
+      "answer": "何の略でもない",
+      "hints": [],
+      "keypad": false,
+      "explanation": "モールス信号で「・・・－－－・・・」と打ちやすく、聞き分けやすいので選ばれた。「Save Our Ship」などは、あとからつけられた解釈。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://en.wikipedia.org/wiki/SOS ／ https://morsecode.world/SOS.html"
+    },
+    {
+      "id": "zatu-0198",
+      "genre": "zatu",
+      "level": 3,
+      "type": "input",
+      "style": "normal",
+      "question": "日本の商品のバーコード（JANコード）。はじめの2けたは「45」か、もう1つは？（数字で）",
+      "choices": [],
+      "answer": [
+        "49"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "45と49が、日本に割り当てられた国コード。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.keyence.com/ss/products/auto_id/codereader/basic/ean.jsp ／ https://www.weblio.jp/content/EANコード"
+    },
+    {
+      "id": "zatu-0199",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "長さの単位「1ヤード」は、およそ何センチメートル？",
+      "choices": [
+        "約91センチメートル",
+        "約30センチメートル",
+        "約100センチメートル",
+        "約160センチメートル"
+      ],
+      "answer": "約91センチメートル",
+      "hints": [],
+      "keypad": false,
+      "explanation": "正確には0.9144メートル。3フィート（36インチ）にあたる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.britannica.com/science/yard"
+    },
+    {
+      "id": "zatu-0200",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "一卵性の双子の指紋は？",
+      "choices": [
+        "同じではない",
+        "まったく同じ",
+        "左手だけ同じ",
+        "大人になると同じになる"
+      ],
+      "answer": "同じではない",
+      "hints": [],
+      "keypad": false,
+      "explanation": "遺伝子はほぼ同じでも、おなかの中での位置や圧力のわずかなちがいで、指紋の細かい形が変わる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.livescience.com/32247-do-identical-twins-have-identical-fingerprints.html"
+    },
+    {
+      "id": "zatu-0201",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "手の爪と足の爪。伸びるのが速いのは？",
+      "choices": [
+        "手の爪（足の約2倍）",
+        "足の爪（手の約2倍）",
+        "どちらも同じ",
+        "季節によって入れかわる"
+      ],
+      "answer": "手の爪（足の約2倍）",
+      "hints": [],
+      "keypad": false,
+      "explanation": "目安は、手が1日に約0.1ミリ、足が約0.05ミリ。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=112380 ／ https://webview.isho.jp/journal/detail/abs/10.18888/sh.0000001892"
+    },
+    {
+      "id": "zatu-0202",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "お城の屋根にある「しゃちほこ」。置かれている理由とされるのは？",
+      "choices": [
+        "火事よけのまじない",
+        "鳥よけ",
+        "城主の家紋のかわり",
+        "雨水を流すため"
+      ],
+      "answer": "火事よけのまじない",
+      "hints": [],
+      "keypad": false,
+      "explanation": "水を噴いて火を消すと言い伝えられる想像上の生き物で、火事よけとして屋根にのせられた。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.mlit.go.jp/tagengo-db/en/R4-00123.html ／ https://www.nippon.com/en/guide-to-japan/cs00072/"
+    },
+    {
+      "id": "zatu-0203",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "祝儀袋の右上についている「のし」。もとは何？",
+      "choices": [
+        "のばして干したアワビ",
+        "干したコンブ",
+        "干した柿",
+        "和紙で作った花"
+      ],
+      "answer": "のばして干したアワビ",
+      "hints": [],
+      "keypad": false,
+      "explanation": "アワビを薄くのばして干した「のしあわび」。縁起物として贈り物にそえた。今は黄色い紙などで表している。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://hugkum.sho.jp/825853 ／ https://www.nippon.com/ja/guide-to-japan/gu020005/"
+    },
+    {
+      "id": "zatu-0204",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "日本の「国花」について、正しいのは？",
+      "choices": [
+        "法律では決められていない",
+        "法律で桜と決められている",
+        "法律で菊と決められている",
+        "法律で梅と決められている"
+      ],
+      "answer": "法律では決められていない",
+      "hints": [],
+      "keypad": false,
+      "explanation": "法律での決まりはないが、桜と菊が日本を代表する花として親しまれている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://imidas.jp/rekigyoji/detail/L-55-228-09-04-G222.html ／ https://www.city.naruto.tokushima.jp/_files/00054881/no109.pdf"
+    },
+    {
+      "id": "zatu-0205",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "パリのエッフェル塔は、夏と冬で高さが少し変わる。その理由は？",
+      "choices": [
+        "鉄が温度で伸び縮みするから",
+        "地面が凍って持ち上がるから",
+        "観光客の重さが変わるから",
+        "冬は先端のアンテナを外すから"
+      ],
+      "answer": "鉄が温度で伸び縮みするから",
+      "hints": [],
+      "keypad": false,
+      "explanation": "夏は鉄が温まって伸び、少し高くなる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.toureiffel.paris/en/news/history-and-culture/why-does-eiffel-tower-change-size"
+    },
+    {
+      "id": "zatu-0206",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "ニューヨークの自由の女神は、どうして緑色？",
+      "choices": [
+        "銅でできていて、さびて緑色になったから",
+        "緑色にぬられているから",
+        "緑色の石で作られているから",
+        "コケにおおわれているから"
+      ],
+      "answer": "銅でできていて、さびて緑色になったから",
+      "hints": [],
+      "keypad": false,
+      "explanation": "できたときは銅の色だった。長い年月で表面がさび（緑青）になり、緑色になった。このさびが、中までさびるのを防いでいる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.snopes.com/fact-check/statue-liberty-different-color/ ／ https://www.pbs.org/video/why-is-the-statue-of-liberty-green-k31x0j"
+    },
+    {
+      "id": "zatu-0207",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "東京タワーの赤く見える部分の色の名前は？",
+      "choices": [
+        "インターナショナルオレンジ",
+        "バーミリオン",
+        "クリムゾン",
+        "スカーレット"
+      ],
+      "answer": "インターナショナルオレンジ",
+      "hints": [],
+      "keypad": false,
+      "explanation": "赤と白に見えるが、航空法で決められた「黄赤（インターナショナルオレンジ）」と白でぬり分けられている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.nippon.com/ja/japan-glances/jg00136/ ／ https://news.mynavi.jp/article/20130916-k01"
+    },
+    {
+      "id": "zatu-0208",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「万里の長城は宇宙から肉眼で見える」という話。実際は？",
+      "choices": [
+        "地球を回る宇宙船からでも、肉眼ではほぼ見えない",
+        "月からでもはっきり見える",
+        "宇宙から見える、ただ1つの建造物",
+        "夜だけ光って見える"
+      ],
+      "answer": "地球を回る宇宙船からでも、肉眼ではほぼ見えない",
+      "hints": [],
+      "keypad": false,
+      "explanation": "幅がせまく、まわりの地面と色も似ているため。2003年に宇宙へ行った中国の宇宙飛行士も「見えなかった」と話している。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.nasa.gov/wp-content/uploads/static/history/PDFs/great_wall_less_great_from_space.pdf ／ https://news.mynavi.jp/techplus/article/20180626-654788"
     }
   ]
 }
