@@ -17,6 +17,8 @@ window.Quiz = window.Quiz || {};
   function init(c) {
     ctx = c;
     $('btn-quit').addEventListener('click', quit);
+    $('confirm-yes').addEventListener('click', function () { closeConfirm(true); });
+    $('confirm-no').addEventListener('click', function () { closeConfirm(false); });
   }
 
   // 出してよい問題：確認済み（テスト用のときは未確認も）で、データにまちがいのないもの
@@ -111,8 +113,16 @@ window.Quiz = window.Quiz || {};
     }
   }
 
+  // 「やめる」：画面の中の小窓で確かめる（ブラウザの確認窓は使えない場所があるため）
   function quit() {
-    if (!confirm('この挑戦をやめて、メニューにもどりますか？')) return;
+    $('confirm-text').textContent = 'この挑戦をやめて、メニューにもどりますか？';
+    $('confirm').hidden = false;
+    $('confirm-no').focus();
+  }
+
+  function closeConfirm(doQuit) {
+    $('confirm').hidden = true;
+    if (!doQuit || !set) return;
     Q.quiz.stop();
     set = null;
     $('play-header').hidden = true;

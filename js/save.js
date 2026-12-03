@@ -4,6 +4,7 @@ window.Quiz = window.Quiz || {};
   'use strict';
 
   const KEY = 'quizgame.save';
+  let memory = null; // 保存領域が使えないブラウザでも、開いているあいだは覚えておく
 
   function empty() { return { version: 1, nickname: '' }; }
 
@@ -11,17 +12,16 @@ window.Quiz = window.Quiz || {};
     try {
       const s = JSON.parse(localStorage.getItem(KEY));
       if (s && typeof s === 'object') return Object.assign(empty(), s);
-    } catch (e) { /* こわれていたら作り直す */ }
-    return empty();
+    } catch (e) { /* 使えない・こわれているときは下へ */ }
+    return memory ? Object.assign(empty(), memory) : empty();
   }
 
   function write(data) {
+    memory = Object.assign({}, data);
     try {
       localStorage.setItem(KEY, JSON.stringify(data));
-      return true;
-    } catch (e) {
-      return false;
-    }
+    } catch (e) { /* 保存できなくても、このあいだは遊べる */ }
+    return true;
   }
 
   Q.save = {

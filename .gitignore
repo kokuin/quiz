@@ -4,3 +4,6 @@
 # Windows が自動で作るファイル
 Thumbs.db
 desktop.ini
+
+# お試し版（Claude のページに置く用。ゲーム本体ではない）
+trial-build/
