@@ -2233,6 +2233,1032 @@
       "timeSensitive": false,
       "asOf": "",
       "source": "計量の単位の資料（米ガロン＝3.785411784リットル）"
+    },
+    {
+      "id": "zatu-0109",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "しょうゆの「キッコーマン」。もともとの漢字での書き方は？",
+      "choices": [
+        "亀甲萬",
+        "吉幸満",
+        "亀甲満",
+        "木甲萬"
+      ],
+      "answer": "亀甲萬",
+      "hints": [],
+      "keypad": false,
+      "explanation": "亀の甲らの形（亀甲）の中に「萬」の字を入れたマークから来た名前。今もこのマークが使われている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://news.mynavi.jp/article/20130721-kkm ／ https://dime.jp/genre/841714/"
+    },
+    {
+      "id": "zatu-0110",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「モスバーガー」の「MOS」は、3つの英語の頭文字。その3つは？",
+      "choices": [
+        "山・海・太陽",
+        "森・海・空",
+        "人・心・笑顔",
+        "山・森・空"
+      ],
+      "answer": "山・海・太陽",
+      "hints": [],
+      "keypad": false,
+      "explanation": "Mountain（山）、Ocean（海）、Sun（太陽）の頭文字。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://j-net21.smrj.go.jp/special/popularfoods/2012110701.html ／ https://www.mos.jp/company/social_activity/pdf/mos_csr23_p01_16.pdf"
+    },
+    {
+      "id": "zatu-0111",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "スポーツ用品の「アディダス」。この名前の由来は？",
+      "choices": [
+        "創業者のあだ名と名字を組み合わせた",
+        "ギリシャ神話の神の名前",
+        "ドイツ語で「速く走れ」",
+        "創業した町の名前"
+      ],
+      "answer": "創業者のあだ名と名字を組み合わせた",
+      "hints": [],
+      "keypad": false,
+      "explanation": "創業者アドルフ・ダスラーのあだ名「アディ」と、名字の「ダス」を合わせた。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.britannica.com/money/Adidas-AG ／ https://www.weblio.jp/content/adidas"
+    },
+    {
+      "id": "zatu-0112",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "スポーツ用品の「ナイキ」。この名前の由来は？",
+      "choices": [
+        "ギリシャ神話の勝利の女神",
+        "ローマ神話の戦いの神",
+        "創業者の飼い犬の名前",
+        "北欧神話の風の神"
+      ],
+      "answer": "ギリシャ神話の勝利の女神",
+      "hints": [],
+      "keypad": false,
+      "explanation": "ギリシャ神話の勝利の女神「ニケ」の英語読み。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.weblio.jp/content/NIKE ／ https://greekreporter.com/2024/02/06/nike-greek-goddess-sports-brand/"
+    },
+    {
+      "id": "zatu-0113",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "コーヒー店の「スターバックス」。名前のもとになったのは？",
+      "choices": [
+        "小説『白鯨』に出てくる航海士",
+        "創業した港町の名前",
+        "コーヒー豆の品種",
+        "創業者の祖父の名前"
+      ],
+      "answer": "小説『白鯨』に出てくる航海士",
+      "hints": [],
+      "keypad": false,
+      "explanation": "アメリカの小説『白鯨（モービー・ディック）』に出てくる一等航海士「スターバック」から。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://forbesjapan.com/articles/detail/15710 ／ https://serai.jp/hobby/1220601"
+    },
+    {
+      "id": "zatu-0114",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "ブロックのおもちゃ「レゴ」。名前は、デンマーク語の何という言葉から？",
+      "choices": [
+        "よく遊べ",
+        "つなげる",
+        "小さな家",
+        "手でつくる"
+      ],
+      "answer": "よく遊べ",
+      "hints": [],
+      "keypad": false,
+      "explanation": "デンマーク語の「leg godt（レッグ・ゴット）＝よく遊べ」を短くした。デンマークの会社。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.lego.com/en-ae/aboutus/news/2026/february/90-year-history-of-the-lego-name"
+    },
+    {
+      "id": "zatu-0115",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "アイスクリームの「ハーゲンダッツ」。この名前の意味は？",
+      "choices": [
+        "特に意味のない、作られた言葉",
+        "デンマーク語で「冷たい宝石」",
+        "創業者の故郷の村の名前",
+        "ドイツ語で「牛の牧場」"
+      ],
+      "answer": "特に意味のない、作られた言葉",
+      "hints": [],
+      "keypad": false,
+      "explanation": "アメリカのニューヨークで生まれたブランド。北ヨーロッパの言葉のように聞こえるように作った名前で、意味はない。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.atlasobscura.com/articles/haagen-dazs-fake-foreign-branding ／ https://www.foodrepublic.com/1683744/what-does-haagen-dazs-mean/"
+    },
+    {
+      "id": "zatu-0116",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "グリコのおかし「ポッキー」。名前の由来は？",
+      "choices": [
+        "食べるときの「ポッキン」という音",
+        "「ポケット」に入れて持ち歩けるから",
+        "開発した人のあだ名",
+        "英語で「細い棒」という意味"
+      ],
+      "answer": "食べるときの「ポッキン」という音",
+      "hints": [],
+      "keypad": false,
+      "explanation": "食べるときの「ポッキン」という音から名づけられた。1966年に発売された。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.glico.com/assets/files/brand_pocky.pdf ／ https://j-net21.smrj.go.jp/special/popularfoods/2011110201.html"
+    },
+    {
+      "id": "zatu-0117",
+      "genre": "zatu",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "よく熟したバナナの皮に出てくる、茶色や黒の点々を何という？",
+      "choices": [],
+      "answer": [
+        "シュガースポット",
+        "シュガースポッツ"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "熟して食べごろになってきたしるし。英語で「砂糖の点」という意味。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://delishkitchen.tv/articles/1512 ／ https://weathernews.jp/news/202408/060135/"
+    },
+    {
+      "id": "zatu-0118",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "ホワイトチョコレートに、ふつう入っていないものは？",
+      "choices": [
+        "カカオマス",
+        "カカオバター",
+        "砂糖",
+        "乳成分"
+      ],
+      "answer": "カカオマス",
+      "hints": [],
+      "keypad": false,
+      "explanation": "ふつうのチョコの茶色は、カカオ豆をすりつぶした「カカオマス」の色。ホワイトチョコは、カカオマスを使わず、カカオの油分「カカオバター」で作るので白い。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.meiji.co.jp/hello-chocolate/basic/04.html"
+    },
+    {
+      "id": "zatu-0119",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "アーモンドは、何の木の近いなかま？",
+      "choices": [
+        "モモ",
+        "クルミ",
+        "クリ",
+        "オリーブ"
+      ],
+      "answer": "モモ",
+      "hints": [],
+      "keypad": false,
+      "explanation": "バラ科サクラ属で、モモにとても近い。アーモンドは実の果肉ではなく、種の中身（仁）を食べている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.alrc.tottori-u.ac.jp/plant/plant_child/Prunus_dulcis.html ／ https://www.sekisuihouse.co.jp/planting/almond_book.pdf"
+    },
+    {
+      "id": "zatu-0120",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "イチジクの花は、どこに咲く？",
+      "choices": [
+        "実のように見えるものの内側",
+        "葉のつけ根",
+        "枝の先",
+        "根もと"
+      ],
+      "answer": "実のように見えるものの内側",
+      "hints": [],
+      "keypad": false,
+      "explanation": "実のように見えるもの（花のう）の内側に、小さな花がたくさん咲く。外から花が見えないので「無花果」と書く。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.sekisuihouse.co.jp/planting/ichijiku_book.pdf"
+    },
+    {
+      "id": "zatu-0121",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "common",
+      "question": "マンゴー、カシューナッツ、ピスタチオに共通するのは？",
+      "choices": [
+        "ウルシ科の植物",
+        "ミカン科の植物",
+        "ヤシ科の植物",
+        "木ではなく草になる"
+      ],
+      "answer": "ウルシ科の植物",
+      "hints": [],
+      "keypad": false,
+      "explanation": "どれもウルシ科。漆器に使う「ウルシ」と同じなかまの植物。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://en.wikipedia.org/wiki/Anacardiaceae ／ https://plantour-pearl.vercel.app/en/plants/mango/"
+    },
+    {
+      "id": "zatu-0122",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "中華料理として知られる「天津飯」。どこで生まれた料理？",
+      "choices": [
+        "日本",
+        "中国の天津",
+        "台湾",
+        "香港"
+      ],
+      "answer": "日本",
+      "hints": [],
+      "keypad": false,
+      "explanation": "かに玉をごはんにのせた料理で、日本の中華料理店で生まれたとされる。中国の天津には、この名前の料理はない。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://news.allabout.co.jp/articles/o/85642/ ／ https://tabelog.com/matome/17733/"
+    },
+    {
+      "id": "zatu-0123",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「ポン酢」の「ポン」。もとは何語？",
+      "choices": [
+        "オランダ語",
+        "ポルトガル語",
+        "中国語",
+        "英語"
+      ],
+      "answer": "オランダ語",
+      "hints": [],
+      "keypad": false,
+      "explanation": "オランダ語の「ポンス」（かんきつ類の果汁を使った飲み物）から。「ス」に「酢」の字をあてた。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.weblio.jp/content/Pons ／ https://macaro-ni.jp/27503"
+    },
+    {
+      "id": "zatu-0124",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "あんパンを売り出して広めた、東京・銀座のパン屋は？",
+      "choices": [
+        "木村屋",
+        "中村屋",
+        "文明堂",
+        "風月堂"
+      ],
+      "answer": "木村屋",
+      "hints": [],
+      "keypad": false,
+      "explanation": "明治時代に木村屋（いまの木村屋總本店）が売り出し、評判になった。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.gov-online.go.jp/hlj/ja/august_2025/august_2025-01.html ／ https://www.nippon.com/en/guide-to-japan/cs00023/"
+    },
+    {
+      "id": "zatu-0125",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "「シーザーサラダ」の名前の由来は？",
+      "choices": [
+        "メキシコで店を開いていた料理人の名前",
+        "古代ローマの英雄カエサル",
+        "ドレッシングを作った会社の名前",
+        "イタリアの地名"
+      ],
+      "answer": "メキシコで店を開いていた料理人の名前",
+      "hints": [],
+      "keypad": false,
+      "explanation": "1920年代に、メキシコのティファナでレストランを開いていたシーザー・カルディーニの名前から。古代ローマのカエサル（英語読みでシーザー）とは関係ない。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.nationalgeographic.com/travel/article/story-behind-caesar-salad ／ https://www.britannica.com/video/237959/caesar-salad-Caesar-Cardini"
+    },
+    {
+      "id": "zatu-0126",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "おかしの「バウムクーヘン」はドイツ語。どんな意味？",
+      "choices": [
+        "木のケーキ",
+        "年輪のパン",
+        "焼いたおかし",
+        "丸いケーキ"
+      ],
+      "answer": "木のケーキ",
+      "hints": [],
+      "keypad": false,
+      "explanation": "「バウム」は木、「クーヘン」はケーキ。切り口が木の年輪のように見える。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://en.wikipedia.org/wiki/Baumkuchen ／ https://allabout.co.jp/gm/gc/422949"
+    },
+    {
+      "id": "zatu-0127",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "hint",
+      "question": "このおかしの名前は？",
+      "choices": [
+        "モンブラン",
+        "ミルフィーユ",
+        "タルト・タタン",
+        "オペラ"
+      ],
+      "answer": "モンブラン",
+      "hints": [
+        "名前はフランス語で「白い山」という意味",
+        "アルプス山脈でいちばん高い山と同じ名前",
+        "栗のクリームを細くしぼって、山の形にする"
+      ],
+      "keypad": false,
+      "explanation": "フランスとイタリアの国境にあるアルプスの最高峰「モンブラン（白い山）」から。上にかけた白いものは、山の雪を表しているといわれる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://delishkitchen.tv/articles/2063 ／ https://serai.jp/gourmet/1089174"
+    },
+    {
+      "id": "zatu-0128",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "おかしの「エクレア」は、フランス語で何という意味？",
+      "choices": [
+        "稲妻",
+        "小さな船",
+        "雲",
+        "指"
+      ],
+      "answer": "稲妻",
+      "hints": [],
+      "keypad": false,
+      "explanation": "フランス語の「エクレール（稲妻）」から。名前の理由には、表面のつやが光るからなど、いくつかの説がある。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://ja.wiktionary.org/wiki/%C3%A9clair ／ https://www.walkerplus.com/article/1168049/"
+    },
+    {
+      "id": "zatu-0129",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "緑茶・ウーロン茶・紅茶。この3つのちがいは、おもに何？",
+      "choices": [
+        "葉を発酵（酸化）させる度合い",
+        "使う茶の木の種類",
+        "葉をつむ季節",
+        "育てる国の気候"
+      ],
+      "answer": "葉を発酵（酸化）させる度合い",
+      "hints": [],
+      "keypad": false,
+      "explanation": "どれも同じチャノキの葉から作る。緑茶は発酵させず、ウーロン茶は途中まで、紅茶はしっかり発酵させる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.suntory.co.jp/customer/faq/001870.html ／ https://www.mlit.go.jp/tagengo-db/en/R2-01976.html"
+    },
+    {
+      "id": "zatu-0130",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "イソギンチャクと暮らす魚のクマノミ。群れでいちばん体の大きい1匹は？",
+      "choices": [
+        "メス",
+        "オス",
+        "子ども",
+        "決まっていない"
+      ],
+      "answer": "メス",
+      "hints": [],
+      "keypad": false,
+      "explanation": "群れでいちばん大きいのがメス、2番目がオス。メスがいなくなると、オスがメスに変わる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/clown-anemonefish/ ／ https://www.spf.org/opri/newsletter/567_1.html"
+    },
+    {
+      "id": "zatu-0131",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "カエルがえさを飲みこむとき、助けに使う体の部分は？",
+      "choices": [
+        "目玉",
+        "耳",
+        "前あし",
+        "しっぽ"
+      ],
+      "answer": "目玉",
+      "hints": [],
+      "keypad": false,
+      "explanation": "目玉を口の中のほうへ引っこめて、えさをのどの奥へ押しこむ。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.discovermagazine.com/frogs-use-their-eyes-to-push-food-down-while-swallowing-1818"
+    },
+    {
+      "id": "zatu-0132",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "ニホンウナギが卵を産む場所は？",
+      "choices": [
+        "太平洋のマリアナ諸島の近くの海",
+        "日本の川の上流",
+        "日本の近くの浅い海",
+        "インド洋のサンゴ礁"
+      ],
+      "answer": "太平洋のマリアナ諸島の近くの海",
+      "hints": [],
+      "keypad": false,
+      "explanation": "マリアナ諸島の西の海。2009年に、天然のウナギの卵がそこで初めて見つかった。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.aori.u-tokyo.ac.jp/research/news/2011/files/JapaneseRelease.pdf ／ https://www.affrc.maff.go.jp/docs/10topics/2011/attach/pdf/2011-9.pdf"
+    },
+    {
+      "id": "zatu-0133",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "イルカの眠り方として知られているのは？",
+      "choices": [
+        "脳の半分ずつを交代で眠らせる",
+        "海の底でじっと動かずに眠る",
+        "水面にあお向けに浮かんで眠る",
+        "1年に一度だけ長く眠る"
+      ],
+      "answer": "脳の半分ずつを交代で眠らせる",
+      "hints": [],
+      "keypad": false,
+      "explanation": "脳の半分ずつが交代で眠るので、眠りながら泳いだり、息つぎをしたりできる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.livescience.com/44822-how-do-dolphins-sleep.html ／ https://nazology.kusuguru.co.jp/zukan/ikimono/iruka"
+    },
+    {
+      "id": "zatu-0134",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "トラの毛を全部そったら、皮ふはどう見える？",
+      "choices": [
+        "皮ふにもしまもようがある",
+        "全体が真っ白",
+        "全体がうすいピンク",
+        "全体が黒っぽい"
+      ],
+      "answer": "皮ふにもしまもようがある",
+      "hints": [],
+      "keypad": false,
+      "explanation": "毛のしまもようと同じように、皮ふにもしまもようがある。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.nationalgeographic.com/news/2017/03/animals-skin-colors-zebras-big-cats/ ／ https://karapaia.com/archives/52241901.html"
+    },
+    {
+      "id": "zatu-0135",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "ジャイアントパンダの赤ちゃん。生まれたときの体重はおよそ？",
+      "choices": [
+        "100〜200グラム",
+        "1〜2キログラム",
+        "5キログラムくらい",
+        "20グラムくらい"
+      ],
+      "answer": "100〜200グラム",
+      "hints": [],
+      "keypad": false,
+      "explanation": "生まれたときはピンク色で目も見えず、母親とくらべてとても小さい。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.nationalgeographic.com/animals/article/born-pink-blind-entirely-helpless-heres-how-giant-pandas-grow-up ／ https://nazology.kusuguru.co.jp/zukan/ikimono/panda"
+    },
+    {
+      "id": "zatu-0136",
+      "genre": "zatu",
+      "level": 3,
+      "type": "input",
+      "style": "normal",
+      "question": "キリンの頭にある、皮ふと毛におおわれた角のようなものを何という？",
+      "choices": [],
+      "answer": [
+        "オシコーン"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "ふつうの動物の角とちがい、皮ふと毛におおわれている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.city.akita.lg.jp/zoo/milve/1003681/1026905.html ／ https://www.city.sendai.jp/zoo/sns/blog/20261017_giraffehorn.html"
+    },
+    {
+      "id": "zatu-0137",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "ゾウの長い鼻には、骨がどのくらいある？",
+      "choices": [
+        "骨はない",
+        "1本",
+        "8本",
+        "30本くらい"
+      ],
+      "answer": "骨はない",
+      "hints": [],
+      "keypad": false,
+      "explanation": "鼻には骨がなく、たくさんの筋肉でできている。だから自由に曲げたり、物をつかんだりできる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.city.sendai.jp/zoo/sns/documents/20240710_zouhanahonenashi.pdf ／ https://zoo.city.kyoto.lg.jp/zoo/uploads/image/anoneq0060.pdf"
+    },
+    {
+      "id": "zatu-0138",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "アゲハチョウのメスは、卵を産む葉を選ぶとき、体のどこで葉の味を確かめる？",
+      "choices": [
+        "前あし",
+        "口",
+        "触角",
+        "羽"
+      ],
+      "answer": "前あし",
+      "hints": [],
+      "keypad": false,
+      "explanation": "前あしの先で葉をたたいて味を感じとり、幼虫が食べられる葉かどうかを確かめる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.brh.co.jp/upload/journal/82/ozaki_lab_c.pdf ／ https://www.kyushu-u.ac.jp/f/1316/2011_11_10.pdf"
+    },
+    {
+      "id": "zatu-0139",
+      "genre": "zatu",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "カッコウのように、ほかの鳥の巣に卵を産んで、ひなを育てさせることを何という？",
+      "choices": [],
+      "answer": [
+        "托卵",
+        "たくらん"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "カッコウはオオヨシキリやモズなどの巣に卵を産む。卵の色やもようを相手の卵に似せている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://global.canon/ja/environment/bird-branch/photo-gallery/kakko/ ／ https://www.yamakei-online.com/yama-ya/detail.php?id=2217"
+    },
+    {
+      "id": "zatu-0140",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "サメの骨格は、何でできている？",
+      "choices": [
+        "軟骨",
+        "かたい骨",
+        "貝のようなから",
+        "ゴムのような皮"
+      ],
+      "answer": "軟骨",
+      "hints": [],
+      "keypad": false,
+      "explanation": "サメやエイは、骨格がすべて軟骨でできた「軟骨魚類」。かたい骨の魚より体が軽くなる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://nazology.kusuguru.co.jp/zukan/ikimono/same ／ https://www.seto.kyoto-u.ac.jp/shirahama_aqua/wp-content/uploads/2023/03/same-ei.pdf"
+    },
+    {
+      "id": "zatu-0141",
+      "genre": "zatu",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "ウシの胃はいくつある？（数字で）",
+      "choices": [],
+      "answer": [
+        "4"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "焼き肉でいうミノ（第1胃）、ハチノス（第2胃）、センマイ（第3胃）、ギアラ（第4胃）の4つ。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.maff.go.jp/j/pr/aff/1608/spe2_03.html"
+    },
+    {
+      "id": "zatu-0142",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "カタツムリの体のしくみとして正しいのは？",
+      "choices": [
+        "1匹がオスとメスの両方の働きを持つ",
+        "すべてメスで、オスはいない",
+        "生まれたときはオスで、大きくなるとメスになる",
+        "季節によってオスとメスが入れかわる"
+      ],
+      "answer": "1匹がオスとメスの両方の働きを持つ",
+      "hints": [],
+      "keypad": false,
+      "explanation": "「雌雄同体（しゆうどうたい）」という。同じ種類の2匹が出会うと、両方が卵を産む。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://kids.rurubu.jp/article/183583/ ／ https://global.honda/jp/philanthropy/hondawoods/forest/library/013/"
+    },
+    {
+      "id": "zatu-0143",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "野生のペンギンがすんでいないのは？",
+      "choices": [
+        "北極",
+        "南極",
+        "赤道近くのガラパゴス諸島",
+        "ニュージーランド"
+      ],
+      "answer": "北極",
+      "hints": [],
+      "keypad": false,
+      "explanation": "ペンギンは南半球で生まれ育ったなかま。いちばん北にすむガラパゴスペンギンも、赤道をこえて少し北にいるだけ。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.nipr.ac.jp/science-museum/archive/special/ouchi/kikaku2019SMMR/pdf/manabou03.pdf ／ https://nazology.kusuguru.co.jp/zukan/ikimono/pengin"
+    },
+    {
+      "id": "zatu-0144",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "サクラのソメイヨシノは、ふつうどうやって増やされる？",
+      "choices": [
+        "接ぎ木などで、枝から増やす",
+        "落ちた種をまいて育てる",
+        "球根を分けて植える",
+        "葉を土にさして根を出させる"
+      ],
+      "answer": "接ぎ木などで、枝から増やす",
+      "hints": [],
+      "keypad": false,
+      "explanation": "ソメイヨシノの種からは、ソメイヨシノは育たない。全国の木は、もとの木から増やしたクローンで性質が同じなので、同じ条件だといっせいに咲く。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/030/754/c.pdf ／ https://www.sekisuihouse.co.jp/planting/someiyoshino_book.pdf"
+    },
+    {
+      "id": "zatu-0145",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "タマネギの、ふだん食べている部分は植物のどこ？",
+      "choices": [
+        "葉",
+        "根",
+        "茎",
+        "実"
+      ],
+      "answer": "葉",
+      "hints": [],
+      "keypad": false,
+      "explanation": "葉のつけ根がぶあつくなって、何枚も重なったもの（鱗茎）を食べている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.city.sapporo.jp/museum/ouchimuseum/documents/answer2.pdf ／ https://www.higashiyama.city.nagoya.jp/document/education/selfguide_botanical8.pdf"
+    },
+    {
+      "id": "zatu-0146",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "desuga",
+      "question": "サツマイモは根がふくらんだものですが、ではジャガイモは植物のどこがふくらんだもの？",
+      "choices": [
+        "茎",
+        "根",
+        "葉",
+        "実"
+      ],
+      "answer": "茎",
+      "hints": [],
+      "keypad": false,
+      "explanation": "ジャガイモは土の中の茎（地下茎）の先がふくらんだもの。だから芽が出るくぼみがある。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.higashiyama.city.nagoya.jp/document/education/selfguide_botanical8.pdf ／ https://www.maff.go.jp/j/syokuiku/s_edufarm/kyouzai/pdf/sai_k_10.pdf"
+    },
+    {
+      "id": "zatu-0147",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "マンホールのふたが丸い理由として、よく知られているのは？",
+      "choices": [
+        "どの向きにしても穴に落ちないから",
+        "雨水が流れやすいから",
+        "道路の白線とぶつからないから",
+        "昔の法律で決められたから"
+      ],
+      "answer": "どの向きにしても穴に落ちないから",
+      "hints": [],
+      "keypad": false,
+      "explanation": "円はどの向きでもはばが同じなので、ふたがななめになっても穴に落ちない。向きを合わせずにはめられる良さもある。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://trafficnews.jp/post/654327 ／ https://en.wikipedia.org/wiki/Manhole_cover"
+    },
+    {
+      "id": "zatu-0148",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "炭酸飲料のペットボトルの底が、花びらのようなでこぼこの形をしている理由は？",
+      "choices": [
+        "中からの圧力にたえるため",
+        "すべりにくくするため",
+        "冷えやすくするため",
+        "最後まで注ぎやすくするため"
+      ],
+      "answer": "中からの圧力にたえるため",
+      "hints": [],
+      "keypad": false,
+      "explanation": "炭酸のガスが中から押す力に、底がたえられるようにした形。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.suntory.co.jp/customer/faq/001961.html"
+    },
+    {
+      "id": "zatu-0149",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "1円玉にえがかれている「若木」は、何の木？",
+      "choices": [
+        "特定の木ではない",
+        "イチョウ",
+        "サクラ",
+        "マツ"
+      ],
+      "answer": "特定の木ではない",
+      "hints": [],
+      "keypad": false,
+      "explanation": "一般から募集したデザインで、特定の種類の木ではない。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://gendai.media/articles/-/51406 ／ https://www.weblio.jp/content/%E4%B8%80%E5%86%86%E7%A1%AC%E8%B2%A8"
+    },
+    {
+      "id": "zatu-0150",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "5円玉の「稲穂」「歯車」「水」の図がらが表しているのは？",
+      "choices": [
+        "農業・工業・水産業",
+        "米・鉄・塩",
+        "春・夏・冬",
+        "明治・大正・昭和"
+      ],
+      "answer": "農業・工業・水産業",
+      "hints": [],
+      "keypad": false,
+      "explanation": "稲穂は農業、穴のまわりの歯車は工業、下の横線の水は水産業を表している。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.boj.or.jp/note_tfjgs/note/valid/past_issue/pcoin_5.htm ／ https://www.mof.go.jp/policy/currency/coin/general_coin/list.htm"
+    },
+    {
+      "id": "zatu-0151",
+      "genre": "zatu",
+      "level": 2,
+      "type": "input",
+      "style": "desuga",
+      "question": "東京タワーの高さは333メートルですが、では東京スカイツリーの高さは何メートル？",
+      "choices": [],
+      "answer": [
+        "634"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "東京のあたりの昔の国の名前「武蔵（むさし）」の読みにかけて、634メートルにした。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://en.wikipedia.org/wiki/Tokyo_Skytree ／ https://www.japan.travel/ko/spot/1680/"
+    },
+    {
+      "id": "zatu-0152",
+      "genre": "zatu",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "ゴルフボールの表面にある、たくさんの小さなくぼみを何という？",
+      "choices": [],
+      "answer": [
+        "ディンプル"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "くぼみがあると、ボールのまわりの空気の流れが変わり、表面がつるつるのボールより遠くまで飛ぶ。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.psu.edu/news/research/story/probing-question-how-do-dimples-make-golf-balls-travel-farther ／ https://www.scientificamerican.com/article/how-do-dimples-in-golf-ba/"
+    },
+    {
+      "id": "zatu-0153",
+      "genre": "zatu",
+      "level": 3,
+      "type": "input",
+      "style": "normal",
+      "question": "バドミントンの羽根のシャトル。ルールで決められている羽根の数は何枚？（数字で）",
+      "choices": [],
+      "answer": [
+        "16"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "羽根を使うシャトルは、16枚の羽根を台にさしたものとルールで決められている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.towerhamlets.gov.uk/lgnl/leisure_and_culture/sport_and_physical_activity/Choose_a_sport/Badminton/Laws-of-Badminton.aspx ／ https://worldbadminton.com/laws/index.html"
+    },
+    {
+      "id": "zatu-0154",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "ボードゲームの「オセロ」。考えて1973年に発売した人は、どこの国の人？",
+      "choices": [
+        "日本",
+        "アメリカ",
+        "フランス",
+        "ドイツ"
+      ],
+      "answer": "日本",
+      "hints": [],
+      "keypad": false,
+      "explanation": "日本の長谷川五郎が考え、1973年に発売された。白と黒の石を裏返しあうゲーム。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.4gamer.net/games/999/G999905/20230314010/ ／ https://en.wikipedia.org/wiki/Reversi"
+    },
+    {
+      "id": "zatu-0155",
+      "genre": "zatu",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "日本の点字は、1マスがいくつの点の組み合わせでできている？（数字で）",
+      "choices": [],
+      "answer": [
+        "6"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "たて3つ・横2列の6つの点で、ふくらんだ点の組み合わせで文字を表す。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.pref.osaka.lg.jp/chikikyoiku/dokusyojyoho/tenjinosikumi.html"
+    },
+    {
+      "id": "zatu-0156",
+      "genre": "zatu",
+      "level": 3,
+      "type": "input",
+      "style": "normal",
+      "question": "囲碁の正式な碁盤（19路盤）。石を置ける線の交わる点は、全部でいくつ？（数字で）",
+      "choices": [],
+      "answer": [
+        "361"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "縦と横に19本ずつ線があり、その交わる点に石を置く。19×19＝361。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://kotobank.jp/word/%E7%A2%81"
+    },
+    {
+      "id": "zatu-0157",
+      "genre": "zatu",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "お米などの量の単位。1升は何合？（数字で）",
+      "choices": [],
+      "answer": [
+        "10"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "1合は約180ミリリットル、1升は約1.8リットル。「一升瓶」は1.8リットル入る。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.nippon.com/ja/japan-data/h01488/ ／ https://www.ndl.go.jp/exposition/s3/doryou.html"
+    },
+    {
+      "id": "zatu-0158",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "重さの単位「1ポンド」は、およそ何グラム？",
+      "choices": [
+        "約454グラム",
+        "約500グラム",
+        "約375グラム",
+        "約28グラム"
+      ],
+      "answer": "約454グラム",
+      "hints": [],
+      "keypad": false,
+      "explanation": "正確には453.59237グラムと決められている。アメリカやイギリスで使われる単位。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://simple.wikipedia.org/wiki/Pound_(mass)"
     }
   ]
 }
