@@ -38,6 +38,9 @@ window.Quiz = window.Quiz || {};
   function toMenu(message) {
     $('menu-name').textContent = Q.save.getNickname();
     $('menu-message').textContent = message || '';
+    $('btn-endless').textContent = Q.endless.title();
+    $('endless-note').textContent = Q.endless.noteText();
+    $('endless-best').textContent = Q.endless.bestText();
     const n = Q.report.count();
     $('btn-reports').hidden = n === 0;
     $('btn-reports').textContent = '報告した問題（' + n + '件）';
@@ -128,6 +131,8 @@ window.Quiz = window.Quiz || {};
     tap.classList.remove('is-loading');
   }
 
+  let lastMode = 'practice'; // 結果画面の「もう一度」で同じモードを始めるため
+
   function setup() {
     const max = 10;
 
@@ -151,10 +156,22 @@ window.Quiz = window.Quiz || {};
 
     // メニュー
     $('btn-practice').addEventListener('click', function () {
+      lastMode = 'practice';
       const msg = Q.game.startPractice();
       if (msg) $('menu-message').textContent = msg;
     });
+    $('btn-endless').addEventListener('click', function () {
+      lastMode = 'endless';
+      const msg = Q.endless.start();
+      if (msg) $('menu-message').textContent = msg;
+    });
     $('btn-rename').addEventListener('click', toNameScreen);
+
+    // 遊んでいるあいだの「やめる」
+    $('btn-quit').addEventListener('click', function () {
+      if (Q.endless.isActive()) Q.endless.quit();
+      else Q.game.quit();
+    });
     $('btn-reports').addEventListener('click', toReports);
 
     // 報告した問題の一覧
@@ -169,7 +186,7 @@ window.Quiz = window.Quiz || {};
 
     // 結果
     $('btn-again').addEventListener('click', function () {
-      const msg = Q.game.startPractice();
+      const msg = lastMode === 'endless' ? Q.endless.start() : Q.game.startPractice();
       if (msg) toMenu(msg);
     });
     $('btn-to-menu').addEventListener('click', function () { toMenu(); });
@@ -180,6 +197,7 @@ window.Quiz = window.Quiz || {};
     Q.report.setupDialog();
 
     Q.game.init(ctx);
+    Q.endless.init(ctx);
     load();
   }
 

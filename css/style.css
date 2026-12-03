@@ -123,6 +123,7 @@ button { font-family: inherit; touch-action: manipulation; }
 }
 .h-round { font-weight: bold; }
 .h-score b, .h-streak b { font-size: 17px; }
+.h-life { color: #d0464b; font-size: 17px; letter-spacing: 1px; white-space: nowrap; }
 .btn-quit {
   margin-left: auto;
   min-height: 44px;
@@ -362,3 +363,9 @@ button { font-family: inherit; touch-action: manipulation; }
   cursor: pointer;
 }
 .report-copy-area { font-size: 15px; margin-bottom: 4px; }
+
+/* ===== エンドレス ===== */
+.btn-endless { margin-top: 18px; }
+.endless-best { font-weight: bold; color: var(--ink); }
+.fb-life { margin: 4px 0; color: #d0464b; font-weight: bold; }
+.result-note { white-space: pre-line; text-align: center; font-weight: bold; margin: 0 0 10px; }

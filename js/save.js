@@ -1,4 +1,4 @@
-// 自分の記録を端末（ブラウザの保存領域）に保存する。段階1ではニックネームだけ
+// 自分の記録を端末（ブラウザの保存領域）に保存する。ニックネームと、エンドレスの自己ベスト
 window.Quiz = window.Quiz || {};
 (function (Q) {
   'use strict';
@@ -6,7 +6,7 @@ window.Quiz = window.Quiz || {};
   const KEY = 'quizgame.save';
   let memory = null; // 保存領域が使えないブラウザでも、開いているあいだは覚えておく
 
-  function empty() { return { version: 1, nickname: '' }; }
+  function empty() { return { version: 1, nickname: '', endlessBest: {} }; }
 
   function load() {
     try {
@@ -30,6 +30,20 @@ window.Quiz = window.Quiz || {};
       const s = load();
       s.nickname = name;
       return write(s);
+    },
+    // エンドレスの自己ベスト（正解数と点数を、それぞれいちばんよかった値で残す）
+    getEndlessBest: function (genre) {
+      const b = (load().endlessBest || {})[genre] || {};
+      return { correct: b.correct || 0, score: b.score || 0 };
+    },
+    setEndlessBest: function (genre, correct, score) {
+      const s = load();
+      s.endlessBest = s.endlessBest || {};
+      const b = s.endlessBest[genre] || {};
+      const nb = { correct: Math.max(b.correct || 0, correct), score: Math.max(b.score || 0, score) };
+      s.endlessBest[genre] = nb;
+      write(s);
+      return nb;
     }
   };
 })(window.Quiz);

@@ -12,7 +12,12 @@ window.Quiz = window.Quiz || {};
     return e;
   }
 
-  function show(set, ctx) {
+  // extra：{ title, note }。練習のときはなし
+  function show(set, ctx, extra) {
+    extra = extra || {};
+    $('r-head').textContent = extra.title ? extra.title + 'の結果' : '結果';
+    $('r-note').textContent = extra.note || '';
+    $('r-note').hidden = !extra.note;
     const correct = set.history.filter(function (h) { return h.correct; }).length;
     $('r-score').textContent = set.score + '点';
     $('r-correct').textContent = correct + ' / ' + set.history.length;

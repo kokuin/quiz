@@ -22,5 +22,9 @@
   },
   "nickname": {
     "maxLength": 10
+  },
+  "endless": {
+    "genre": "zatu",
+    "lives": 3
   }
 }

@@ -16,7 +16,6 @@ window.Quiz = window.Quiz || {};
 
   function init(c) {
     ctx = c;
-    $('btn-quit').addEventListener('click', quit);
   }
 
   // 出してよい問題：データの形にまちがいのないもの
@@ -121,5 +120,5 @@ window.Quiz = window.Quiz || {};
     });
   }
 
-  Q.game = { init: init, startPractice: startPractice };
+  Q.game = { init: init, startPractice: startPractice, quit: quit };
 })(window.Quiz);
