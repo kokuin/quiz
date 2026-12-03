@@ -1,0 +1,223 @@
+{
+  "genre": "zatu",
+  "questions": [
+    {
+      "id": "zatu-0001",
+      "genre": "zatu",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "「サンドイッチ」の名前の由来は？",
+      "choices": [
+        "イギリスの伯爵の呼び名",
+        "考えたパン職人の名前",
+        "「はさむ」という意味の古い英語",
+        "料理を広めた船の名前"
+      ],
+      "answer": "イギリスの伯爵の呼び名",
+      "hints": [],
+      "keypad": false,
+      "explanation": "18世紀のイギリスの貴族、サンドイッチ伯爵の名前から。カードゲームをしながら食べたという話は、言い伝えとされる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典・英語辞典の「サンドイッチ（sandwich）」の項",
+      "checked": false
+    },
+    {
+      "id": "zatu-0002",
+      "genre": "zatu",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "1グロスは何個？",
+      "choices": [],
+      "answer": [
+        "144"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "1ダース（12個）が12あつまって1グロス（12×12＝144）。えんぴつなどを数えるときに使われてきた。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「グロス」の項",
+      "checked": false
+    },
+    {
+      "id": "zatu-0003",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "家電メーカー「シャープ」の社名の由来になった発明品は？",
+      "choices": [
+        "シャープペンシル",
+        "電卓",
+        "ラジオ",
+        "包丁"
+      ],
+      "answer": "シャープペンシル",
+      "hints": [],
+      "keypad": false,
+      "explanation": "創業者の早川徳次が改良した、繰り出し式の鉛筆「シャープペンシル」から社名がついた。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "シャープ株式会社の会社案内・社史",
+      "checked": false
+    },
+    {
+      "id": "zatu-0004",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "common",
+      "question": "イチゴ、リンゴ、ナシ、ビワに共通するのは？",
+      "choices": [
+        "バラ科の植物",
+        "ミカン科の植物",
+        "ウリ科の植物",
+        "ツツジ科の植物"
+      ],
+      "answer": "バラ科の植物",
+      "hints": [],
+      "keypad": false,
+      "explanation": "果物にはバラのなかまが多い。モモやサクランボもバラ科。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "植物図鑑",
+      "checked": false
+    },
+    {
+      "id": "zatu-0005",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「ランドセル」は、もともと何語から来た言葉？",
+      "choices": [
+        "オランダ語",
+        "ドイツ語",
+        "フランス語",
+        "ポルトガル語"
+      ],
+      "answer": "オランダ語",
+      "hints": [],
+      "keypad": false,
+      "explanation": "背負いかばんを意味するオランダ語「ランセル」から。江戸時代の終わりごろ、兵隊の荷物入れとして入ってきた。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「ランドセル」の項",
+      "checked": false
+    },
+    {
+      "id": "zatu-0006",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "イカやカニを、食べ物として売るときの数え方は？",
+      "choices": [
+        "杯",
+        "匹",
+        "尾",
+        "羽"
+      ],
+      "answer": "杯",
+      "hints": [],
+      "keypad": false,
+      "explanation": "胴の形が入れ物（杯）に似ていることからとされる。生きているときは「匹」で数えることが多い。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "数え方の辞典、国語辞典の「杯」の項",
+      "checked": false
+    },
+    {
+      "id": "zatu-0007",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「パンダ」という名前で、最初に呼ばれていた動物は？",
+      "choices": [
+        "レッサーパンダ",
+        "ジャイアントパンダ",
+        "アライグマ",
+        "ツキノワグマ"
+      ],
+      "answer": "レッサーパンダ",
+      "hints": [],
+      "keypad": false,
+      "explanation": "先にヨーロッパで知られたのはレッサーパンダで、「パンダ」と呼ばれていた。あとでジャイアントパンダが知られ、区別するため「レッサー（小さいほうの）」がついた。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "動物図鑑、動物園の動物解説",
+      "checked": false
+    },
+    {
+      "id": "zatu-0008",
+      "genre": "zatu",
+      "level": 1,
+      "type": "input",
+      "style": "normal",
+      "question": "1円玉1枚の重さは何グラム？",
+      "choices": [],
+      "answer": [
+        "1"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "1円玉はアルミニウムでできていて、重さはちょうど1グラム、直径は2センチメートル。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "造幣局の貨幣の案内",
+      "checked": false
+    },
+    {
+      "id": "zatu-0009",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "日本で売られているアイスクリームのパッケージに、書かなくてもよいことになっているのは？",
+      "choices": [
+        "賞味期限",
+        "原材料名",
+        "内容量",
+        "製造者"
+      ],
+      "answer": "賞味期限",
+      "hints": [],
+      "keypad": false,
+      "explanation": "アイスクリームは冷凍で保存すれば品質がほとんど変わらないため、賞味期限を書かなくてもよい。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "消費者庁の食品表示基準、日本アイスクリーム協会の解説",
+      "checked": false
+    },
+    {
+      "id": "zatu-0010",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "hint",
+      "question": "このパンの名前は？",
+      "choices": [
+        "クロワッサン",
+        "ブリオッシュ",
+        "バゲット",
+        "ベーグル"
+      ],
+      "answer": "クロワッサン",
+      "hints": [
+        "名前はフランス語で「三日月」という意味",
+        "生地にバターを何層もおりこんで焼く",
+        "朝食によく食べられる、三日月の形をしたパン"
+      ],
+      "keypad": false,
+      "explanation": "フランス語で「三日月」という意味。バターを生地に何度もおりこむので、うすい層が重なった食感になる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「クロワッサン」の項、パンの事典",
+      "checked": false
+    }
+  ]
+}

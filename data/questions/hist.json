@@ -1,0 +1,230 @@
+{
+  "genre": "hist",
+  "questions": [
+    {
+      "id": "hist-0001",
+      "genre": "hist",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "鎌倉幕府を開いた人物は？",
+      "choices": [
+        "源頼朝",
+        "足利尊氏",
+        "徳川家康",
+        "平清盛"
+      ],
+      "answer": "源頼朝",
+      "hints": [],
+      "keypad": false,
+      "explanation": "足利尊氏は室町幕府、徳川家康は江戸幕府を開いた。平清盛は、頼朝より前に力をもった平氏の中心人物。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "日本史の教科書・資料集",
+      "checked": false
+    },
+    {
+      "id": "hist-0002",
+      "genre": "hist",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "関ヶ原の戦いが起きたのは西暦何年？",
+      "choices": [],
+      "answer": [
+        "1600"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "3年後の1603年に、徳川家康が江戸幕府を開く。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "日本史の教科書・資料集",
+      "checked": false
+    },
+    {
+      "id": "hist-0003",
+      "genre": "hist",
+      "level": 3,
+      "type": "choice",
+      "style": "desuga",
+      "question": "日本でいちばん長い川は信濃川ですが、では2番目に長い川は？",
+      "choices": [
+        "利根川",
+        "石狩川",
+        "北上川",
+        "天塩川"
+      ],
+      "answer": "利根川",
+      "hints": [],
+      "keypad": false,
+      "explanation": "利根川は長さ約322kmで2番目。流域面積（雨が集まってくる範囲）は日本一。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国土交通省の一級河川のデータ",
+      "checked": false
+    },
+    {
+      "id": "hist-0004",
+      "genre": "hist",
+      "level": 2,
+      "type": "input",
+      "style": "hint",
+      "question": "この人物はだれ？",
+      "choices": [],
+      "answer": [
+        "伊能忠敬",
+        "いのうただたか",
+        "伊能",
+        "いのう"
+      ],
+      "hints": [
+        "江戸時代の人物",
+        "50歳をすぎてから天文学や測量を学んだ",
+        "全国を歩いて測量し、正確な日本地図を作った"
+      ],
+      "keypad": false,
+      "explanation": "伊能忠敬の測量をもとにした日本地図は、本人が亡くなったあとに完成した。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "日本史の教科書・資料集、国土地理院の伊能図の解説",
+      "checked": false
+    },
+    {
+      "id": "hist-0005",
+      "genre": "hist",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "オーストラリアの首都は？",
+      "choices": [
+        "キャンベラ",
+        "シドニー",
+        "メルボルン",
+        "パース"
+      ],
+      "answer": "キャンベラ",
+      "hints": [],
+      "keypad": false,
+      "explanation": "首都をシドニーとメルボルンのどちらにするかで争いになり、その間に新しく首都キャンベラが作られた。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "外務省の国・地域の情報（オーストラリア）",
+      "checked": false
+    },
+    {
+      "id": "hist-0006",
+      "genre": "hist",
+      "level": 2,
+      "type": "choice",
+      "style": "desuga",
+      "question": "日本でいちばん面積が大きい都道府県は北海道ですが、では2番目は？",
+      "choices": [
+        "岩手県",
+        "福島県",
+        "長野県",
+        "新潟県"
+      ],
+      "answer": "岩手県",
+      "hints": [],
+      "keypad": false,
+      "explanation": "岩手県は本州でいちばん面積が大きい県。3番目は福島県。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国土地理院「全国都道府県市区町村別面積調」",
+      "checked": false
+    },
+    {
+      "id": "hist-0007",
+      "genre": "hist",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "645年、中大兄皇子とともに蘇我氏をたおした人物は？",
+      "choices": [
+        "中臣鎌足",
+        "聖徳太子",
+        "小野妹子",
+        "蘇我入鹿"
+      ],
+      "answer": "中臣鎌足",
+      "hints": [],
+      "keypad": false,
+      "explanation": "このできごとを乙巳の変（いっしのへん）という。中臣鎌足はのちに「藤原」の姓をあたえられ、藤原氏の祖となった。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "日本史の教科書・資料集",
+      "checked": false
+    },
+    {
+      "id": "hist-0008",
+      "genre": "hist",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "フランス革命が始まったのは何年？",
+      "choices": [
+        "1789年",
+        "1776年",
+        "1804年",
+        "1848年"
+      ],
+      "answer": "1789年",
+      "hints": [],
+      "keypad": false,
+      "explanation": "パリの民衆がバスティーユ牢獄をおそった1789年7月14日が始まりとされる。この日はフランスの祝日になっている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "世界史の教科書・資料集",
+      "checked": false
+    },
+    {
+      "id": "hist-0009",
+      "genre": "hist",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "世界遺産「白川郷・五箇山の合掌造り集落」がある県の組み合わせは？",
+      "choices": [
+        "岐阜県と富山県",
+        "岐阜県と長野県",
+        "富山県と石川県",
+        "長野県と新潟県"
+      ],
+      "answer": "岐阜県と富山県",
+      "hints": [],
+      "keypad": false,
+      "explanation": "白川郷は岐阜県、五箇山は富山県にある。1995年に世界遺産に登録された。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "文化庁・ユネスコ（日本ユネスコ協会連盟）の世界遺産の一覧",
+      "checked": false
+    },
+    {
+      "id": "hist-0010",
+      "genre": "hist",
+      "level": 2,
+      "type": "choice",
+      "style": "hint",
+      "question": "この国はどこ？",
+      "choices": [
+        "エクアドル",
+        "コロンビア",
+        "ペルー",
+        "チリ"
+      ],
+      "answer": "エクアドル",
+      "hints": [
+        "南アメリカにある国",
+        "国の名前はスペイン語で「赤道」という意味",
+        "ガラパゴス諸島がある"
+      ],
+      "keypad": false,
+      "explanation": "国の上を赤道が通っていることから名づけられた。ガラパゴス諸島は、めずらしい生き物が多い島々として知られる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "外務省の国・地域の情報（エクアドル）",
+      "checked": false
+    }
+  ]
+}

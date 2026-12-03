@@ -1,0 +1,6 @@
+# Claude Code の作業用設定（ゲームには関係ない）
+.claude/
+
+# Windows が自動で作るファイル
+Thumbs.db
+desktop.ini

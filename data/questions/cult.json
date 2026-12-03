@@ -1,0 +1,225 @@
+{
+  "genre": "cult",
+  "questions": [
+    {
+      "id": "cult-0001",
+      "genre": "cult",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "サッカーで、試合中に1チームがフィールドに出る人数は？",
+      "choices": [
+        "11人",
+        "9人",
+        "10人",
+        "12人"
+      ],
+      "answer": "11人",
+      "hints": [],
+      "keypad": false,
+      "explanation": "ゴールキーパーをふくめて11人。7人より少なくなると、試合を続けることができない。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "日本サッカー協会「サッカー競技規則」",
+      "checked": false
+    },
+    {
+      "id": "cult-0002",
+      "genre": "cult",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "絵画「ゲルニカ」をかいた画家は？",
+      "choices": [],
+      "answer": [
+        "ピカソ",
+        "パブロピカソ"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "1937年のパリ万国博覧会のスペイン館のためにかかれた、横の長さが7メートルをこえる大作。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "美術の教科書・資料集、ソフィア王妃芸術センター（所蔵館）の案内",
+      "checked": false
+    },
+    {
+      "id": "cult-0003",
+      "genre": "cult",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "詩集『月に吠える』の作者は？",
+      "choices": [
+        "萩原朔太郎",
+        "中原中也",
+        "北原白秋",
+        "石川啄木"
+      ],
+      "answer": "萩原朔太郎",
+      "hints": [],
+      "keypad": false,
+      "explanation": "話し言葉で書いた自由詩（口語自由詩）の代表作のひとつ。1917年に出版された。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語の資料集（文学史）",
+      "checked": false
+    },
+    {
+      "id": "cult-0004",
+      "genre": "cult",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "小説『吾輩は猫である』の作者は？",
+      "choices": [
+        "夏目漱石",
+        "森鷗外",
+        "芥川龍之介",
+        "太宰治"
+      ],
+      "answer": "夏目漱石",
+      "hints": [],
+      "keypad": false,
+      "explanation": "夏目漱石の最初の長編小説。名前のない猫の目から、人間たちのようすをえがいている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語の資料集（文学史）",
+      "checked": false
+    },
+    {
+      "id": "cult-0005",
+      "genre": "cult",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "「第九」として知られる、合唱付きの交響曲第9番を作曲したのは？",
+      "choices": [
+        "ベートーヴェン",
+        "モーツァルト",
+        "バッハ",
+        "ブラームス"
+      ],
+      "answer": "ベートーヴェン",
+      "hints": [],
+      "keypad": false,
+      "explanation": "日本では年末に演奏されることが多い。作曲したころ、ベートーヴェンは耳がほとんど聞こえなくなっていた。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "音楽の教科書・資料集",
+      "checked": false
+    },
+    {
+      "id": "cult-0006",
+      "genre": "cult",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "楽器の「ピアノ」の名前は、イタリア語の「ピアノ」という言葉から来ている。この言葉の意味は？",
+      "choices": [
+        "弱く（静かに）",
+        "鍵盤",
+        "美しい音",
+        "木の箱"
+      ],
+      "answer": "弱く（静かに）",
+      "hints": [],
+      "keypad": false,
+      "explanation": "もとの名前は「弱い音も強い音も出せるチェンバロ」という意味の長いもので、それが短くなった。楽譜の「p（ピアノ）」も「弱く」の意味。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "音楽の教科書・資料集、楽器の事典",
+      "checked": false
+    },
+    {
+      "id": "cult-0007",
+      "genre": "cult",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "6人制のバレーボールで、1つのチームが相手にボールを返すまでにさわれるのは何回まで？（ブロックはのぞく）",
+      "choices": [],
+      "answer": [
+        "3"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "4回目にさわると反則（フォアヒット）になる。ブロックでさわった分は回数に数えない。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "日本バレーボール協会「6人制競技規則」",
+      "checked": false
+    },
+    {
+      "id": "cult-0008",
+      "genre": "cult",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "テニスで、得点が0点のことを何という？",
+      "choices": [
+        "ラブ",
+        "ゼロ",
+        "ニル",
+        "デュース"
+      ],
+      "answer": "ラブ",
+      "hints": [],
+      "keypad": false,
+      "explanation": "「ラブ」の由来にはいくつかの説がある。40対40の同点は「デュース」という。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "日本テニス協会「テニスルールブック」",
+      "checked": false
+    },
+    {
+      "id": "cult-0009",
+      "genre": "cult",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "歌舞伎で、役者が見せ場で動きを止め、にらむようなポーズをとることを何という？",
+      "choices": [
+        "見得",
+        "隈取",
+        "花道",
+        "黒衣"
+      ],
+      "answer": "見得",
+      "hints": [],
+      "keypad": false,
+      "explanation": "「見得を切る」という言葉のもと。隈取は顔の化粧、花道は客席の中を通る舞台への通路、黒衣は舞台を手伝う黒い服の人。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「見得」の項、歌舞伎の解説（日本芸術文化振興会など）",
+      "checked": false
+    },
+    {
+      "id": "cult-0010",
+      "genre": "cult",
+      "level": 2,
+      "type": "input",
+      "style": "hint",
+      "question": "この画家はだれ？",
+      "choices": [],
+      "answer": [
+        "ゴッホ",
+        "ファンゴッホ",
+        "フィンセントファンゴッホ",
+        "ヴァンゴッホ",
+        "バンゴッホ"
+      ],
+      "hints": [
+        "19世紀に活躍した、オランダ生まれの画家",
+        "日本の浮世絵に強いえいきょうを受けた",
+        "「ひまわり」の絵を何枚もえがいた"
+      ],
+      "keypad": false,
+      "explanation": "ゴッホは浮世絵を集め、まねてえがいた作品もある。「ひまわり」は、花びんにいけたひまわりを何枚もえがいた連作。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "美術の教科書・資料集",
+      "checked": false
+    }
+  ]
+}

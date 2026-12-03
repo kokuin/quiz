@@ -1,0 +1,213 @@
+{
+  "genre": "lang",
+  "questions": [
+    {
+      "id": "lang-0001",
+      "genre": "lang",
+      "level": 1,
+      "type": "input",
+      "style": "normal",
+      "question": "「紅葉」は「もみじ」のほかに何と読む？",
+      "choices": [],
+      "answer": [
+        "こうよう"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「こうよう」は葉が赤や黄色に色づくこと。「もみじ」はカエデのなかまを指すことも多い。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「紅葉」の項",
+      "checked": false
+    },
+    {
+      "id": "lang-0002",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「情けは人のためならず」の本来の意味は？",
+      "choices": [
+        "人に親切にすれば、めぐりめぐって自分にもどってくる",
+        "親切にしすぎると、相手のためにならない",
+        "親切は、相手を選んでするべきだ",
+        "人に親切にされたら、必ず返すべきだ"
+      ],
+      "answer": "人に親切にすれば、めぐりめぐって自分にもどってくる",
+      "hints": [],
+      "keypad": false,
+      "explanation": "「人のためではなく、自分のため」という意味。「相手のためにならない」とまちがえる人が多い。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "文化庁「国語に関する世論調査」、国語辞典",
+      "checked": false
+    },
+    {
+      "id": "lang-0003",
+      "genre": "lang",
+      "level": 3,
+      "type": "input",
+      "style": "normal",
+      "question": "「強ち」の読みは？",
+      "choices": [],
+      "answer": [
+        "あながち"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「あながち〜ない」（必ずしも〜とは言えない）の形で使うことが多い。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「あながち」の項",
+      "checked": false
+    },
+    {
+      "id": "lang-0004",
+      "genre": "lang",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "「心太」の読みは？",
+      "choices": [],
+      "answer": [
+        "ところてん"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "海藻のテングサを煮て固めた食べ物。昔の呼び名「こころぶと」がなまって「ところてん」になったと言われる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「ところてん」の項",
+      "checked": false
+    },
+    {
+      "id": "lang-0005",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「役不足」の本来の意味は？",
+      "choices": [
+        "その人の力に対して、役目が軽すぎること",
+        "その人の力に対して、役目が重すぎること",
+        "役目をこなす人数が足りないこと",
+        "役目に必要な準備が足りないこと"
+      ],
+      "answer": "その人の力に対して、役目が軽すぎること",
+      "hints": [],
+      "keypad": false,
+      "explanation": "力のある人に軽い役をあてるときに使う。力が足りないことは「力不足」という。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "文化庁「国語に関する世論調査」、国語辞典",
+      "checked": false
+    },
+    {
+      "id": "lang-0006",
+      "genre": "lang",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "「姑息」の本来の意味は？",
+      "choices": [
+        "一時しのぎであること",
+        "卑怯であること",
+        "けちであること",
+        "ずるがしこいこと"
+      ],
+      "answer": "一時しのぎであること",
+      "hints": [],
+      "keypad": false,
+      "explanation": "「姑」は「しばらく」、「息」は「休む」という意味で、その場をしのぐこと。「卑怯」の意味で使う人が多いが、本来の意味ではない。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "文化庁「国語に関する世論調査」、国語辞典",
+      "checked": false
+    },
+    {
+      "id": "lang-0007",
+      "genre": "lang",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "「猫に小判」と似た意味のことわざは？",
+      "choices": [
+        "豚に真珠",
+        "猫の手も借りたい",
+        "犬も歩けば棒に当たる",
+        "泣きっ面に蜂"
+      ],
+      "answer": "豚に真珠",
+      "hints": [],
+      "keypad": false,
+      "explanation": "どちらも、価値の分からない人に貴重なものをあたえてもむだ、という意味。「豚に真珠」は聖書の言葉がもとになっている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "ことわざ辞典",
+      "checked": false
+    },
+    {
+      "id": "lang-0008",
+      "genre": "lang",
+      "level": 1,
+      "type": "input",
+      "style": "normal",
+      "question": "四字熟語「温故□新」の□に入る漢字1字は？",
+      "choices": [],
+      "answer": [
+        "知"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「故（ふる）きを温（たず）ねて新しきを知る」。昔のことを学んで、新しい考えを得ること。『論語』の言葉。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典・四字熟語辞典の「温故知新」の項",
+      "checked": false
+    },
+    {
+      "id": "lang-0009",
+      "genre": "lang",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "カタカナ語「エビデンス」の意味に近いのは？",
+      "choices": [
+        "根拠・証拠",
+        "目標・目的",
+        "予算・費用",
+        "手順・方法"
+      ],
+      "answer": "根拠・証拠",
+      "hints": [],
+      "keypad": false,
+      "explanation": "英語の evidence から。仕事や科学の分野で「そう言える根拠」の意味でよく使われる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典・カタカナ語辞典の「エビデンス」の項",
+      "checked": false
+    },
+    {
+      "id": "lang-0010",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "common",
+      "question": "「秋桜」「向日葵」「紫陽花」「蒲公英」に共通するのは？",
+      "choices": [
+        "花の名前",
+        "魚の名前",
+        "鳥の名前",
+        "虫の名前"
+      ],
+      "answer": "花の名前",
+      "hints": [],
+      "keypad": false,
+      "explanation": "順に、コスモス、ひまわり、あじさい、たんぽぽ。漢字で書くと読みにくい花の名前。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の各項",
+      "checked": false
+    }
+  ]
+}

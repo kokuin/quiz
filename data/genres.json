@@ -1,0 +1,24 @@
+{
+  "genres": [
+    { "id": "joshiki", "name": "常識", "color": "#2e9e5b", "textColor": "#ffffff" },
+    { "id": "zatu", "name": "雑学", "color": "#ec7a1c", "textColor": "#ffffff" },
+    { "id": "hira", "name": "ひらめき", "color": "#1fa9c9", "textColor": "#ffffff" },
+    { "id": "lang", "name": "言葉", "color": "#8a56c2", "textColor": "#ffffff" },
+    { "id": "hist", "name": "歴史・地理", "color": "#d4433a", "textColor": "#ffffff" },
+    { "id": "sci", "name": "科学", "color": "#3567d1", "textColor": "#ffffff" },
+    { "id": "cult", "name": "文化・スポーツ", "color": "#e3b10e", "textColor": "#2b2200" }
+  ],
+  "formats": {
+    "choice": "4択",
+    "input": "入力"
+  },
+  "styles": {
+    "normal": "ふつう",
+    "desuga": "ですが問題",
+    "common": "共通点",
+    "hint": "段階ヒント",
+    "kanji": "漢字パズル",
+    "number": "数のきまり",
+    "nazo": "なぞとき"
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "genre": "sci",
+  "questions": [
+    {
+      "id": "sci-0001",
+      "genre": "sci",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "植物が光合成で取り入れる気体は？",
+      "choices": [
+        "二酸化炭素",
+        "酸素",
+        "窒素",
+        "水素"
+      ],
+      "answer": "二酸化炭素",
+      "hints": [],
+      "keypad": false,
+      "explanation": "光のエネルギーを使い、二酸化炭素と水から養分を作る。このときにできた酸素を外に出している。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "理科の教科書・資料集",
+      "checked": false
+    },
+    {
+      "id": "sci-0002",
+      "genre": "sci",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "ナトリウムの元素記号は？（アルファベットで）",
+      "choices": [],
+      "answer": [
+        "Na"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "ラテン語の名前「ナトリウム（natrium）」から。「N」は窒素の記号。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "理科の資料集の周期表",
+      "checked": false
+    },
+    {
+      "id": "sci-0003",
+      "genre": "sci",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "大人の人の骨は、およそ何本？",
+      "choices": [
+        "約206本",
+        "約106本",
+        "約306本",
+        "約406本"
+      ],
+      "answer": "約206本",
+      "hints": [],
+      "keypad": false,
+      "explanation": "赤ちゃんのころはもっと多く、成長とともにくっついて数が減る。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "理科の資料集、人体の図鑑",
+      "checked": false
+    },
+    {
+      "id": "sci-0004",
+      "genre": "sci",
+      "level": 2,
+      "type": "choice",
+      "style": "desuga",
+      "question": "太陽系でいちばん大きい惑星は木星ですが、2番目に大きい惑星は？",
+      "choices": [
+        "土星",
+        "天王星",
+        "海王星",
+        "地球"
+      ],
+      "answer": "土星",
+      "hints": [],
+      "keypad": false,
+      "explanation": "木星と土星は、おもにガスでできた大きな惑星。土星の環は、氷や岩のつぶでできている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国立天文台の太陽系の解説",
+      "checked": false
+    },
+    {
+      "id": "sci-0005",
+      "genre": "sci",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "富士山の山頂で水を沸かすと、およそ何℃で沸騰する？",
+      "choices": [
+        "約87℃",
+        "約95℃",
+        "約100℃",
+        "約105℃"
+      ],
+      "answer": "約87℃",
+      "hints": [],
+      "keypad": false,
+      "explanation": "高い山の上は気圧が低いので、水が低い温度で沸騰する。そのため、ふつうに炊くとごはんに芯が残りやすい。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "理科の資料集の「沸点と気圧」",
+      "checked": false
+    },
+    {
+      "id": "sci-0006",
+      "genre": "sci",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "血液の中で、酸素を運ぶはたらきをするのは？",
+      "choices": [
+        "赤血球",
+        "白血球",
+        "血小板",
+        "血しょう"
+      ],
+      "answer": "赤血球",
+      "hints": [],
+      "keypad": false,
+      "explanation": "赤血球にふくまれるヘモグロビンが酸素と結びつく。血液が赤く見えるのもヘモグロビンのため。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "理科の教科書・資料集",
+      "checked": false
+    },
+    {
+      "id": "sci-0007",
+      "genre": "sci",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "光が1秒間に進む距離は、地球を約何周する長さ？",
+      "choices": [
+        "約7周半",
+        "約3周",
+        "約15周",
+        "約1周半"
+      ],
+      "answer": "約7周半",
+      "hints": [],
+      "keypad": false,
+      "explanation": "光の速さは秒速約30万km。地球1周は約4万kmなので、約7周半になる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "理科の資料集、国立天文台の解説",
+      "checked": false
+    },
+    {
+      "id": "sci-0008",
+      "genre": "sci",
+      "level": 3,
+      "type": "choice",
+      "style": "common",
+      "question": "水銀と臭素に共通するのは？",
+      "choices": [
+        "ふつうの温度で液体の元素",
+        "人工的に作られた元素",
+        "空気にふくまれている元素",
+        "磁石につく元素"
+      ],
+      "answer": "ふつうの温度で液体の元素",
+      "hints": [],
+      "keypad": false,
+      "explanation": "ふつうの温度（約25℃）で液体の元素は、この2つだけ。水銀は金属、臭素は金属ではない元素。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "理科の資料集の周期表、元素の事典",
+      "checked": false
+    },
+    {
+      "id": "sci-0009",
+      "genre": "sci",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "タコの心臓はいくつある？",
+      "choices": [],
+      "answer": [
+        "3"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "体全体に血液を送る心臓が1つと、えらに血液を送る心臓が2つある。タコの血液は青い色をしている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "動物図鑑、水族館の解説",
+      "checked": false
+    },
+    {
+      "id": "sci-0010",
+      "genre": "sci",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "虹の色で、いちばん外側にある色は？",
+      "choices": [
+        "赤",
+        "紫",
+        "青",
+        "緑"
+      ],
+      "answer": "赤",
+      "hints": [],
+      "keypad": false,
+      "explanation": "光は色によって曲がり方がちがうので、外側が赤、内側が紫に並ぶ。外側にうすく見える「副虹」は、色の並びが逆になる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "気象庁・理科の資料集の虹の解説",
+      "checked": false
+    }
+  ]
+}
