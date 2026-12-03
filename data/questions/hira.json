@@ -181,6 +181,97 @@
       "timeSensitive": false,
       "asOf": "",
       "source": "外務省の国・地域の情報、国語辞典の「アルゼンチン」の項"
+    },
+    {
+      "id": "hira-0011",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "number",
+      "question": "1, 4, 9, 16, 25, □ に入る数は？",
+      "choices": [],
+      "answer": [
+        "36"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "1×1、2×2、3×3…と、同じ数をかけた数が並んでいる。6×6＝36。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0012",
+      "genre": "hira",
+      "level": 3,
+      "type": "input",
+      "style": "number",
+      "question": "2, 6, 12, 20, 30, □ に入る数は？",
+      "choices": [],
+      "answer": [
+        "42"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "1×2、2×3、3×4、4×5、5×6…と、となりの数をかけた数。次は6×7＝42。差が4、6、8、10、12と2ずつふえる、と考えてもよい。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0013",
+      "genre": "hira",
+      "level": 1,
+      "type": "input",
+      "style": "kanji",
+      "question": "□に共通して入る漢字1字は？「□話」「□車」「□気」「□池」",
+      "choices": [],
+      "answer": [
+        "電"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "電話、電車、電気、電池。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0014",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "kanji",
+      "question": "漢字の足し算。「言」＋「寺」＝？（漢字1字）",
+      "choices": [],
+      "answer": [
+        "詩"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "ごんべん（言）に寺で「詩」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "漢字辞典で確かめられる"
+    },
+    {
+      "id": "hira-0015",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "nazo",
+      "question": "「あ」を1、「い」を2…と、五十音の順に番号をつけると、「あさ」は「1・11」になる。では「3・12」になる動物は？",
+      "choices": [],
+      "answer": [
+        "うし",
+        "牛"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「う」は3番目、「し」は12番目（あいうえお・かきくけこ・さし…）なので「うし」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "五十音表で確かめられる"
     }
   ]
 }

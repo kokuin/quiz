@@ -209,6 +209,209 @@
       "timeSensitive": false,
       "asOf": "",
       "source": "国語辞典の「海里」の項、計量単位の解説"
+    },
+    {
+      "id": "joshiki-0011",
+      "genre": "joshiki",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "結婚のお祝いの祝儀袋に、ちょう結びの水引を使わないのはなぜ？",
+      "choices": [
+        "ちょう結びは何度も結び直せるので「くり返す」意味になるから",
+        "ちょう結びは、お悔やみのときだけに使う結び方だから",
+        "ちょう結びは、目上の人から目下の人に贈るときの結び方だから",
+        "ちょう結びは、お金を包まない贈り物だけに使う結び方だから"
+      ],
+      "answer": "ちょう結びは何度も結び直せるので「くり返す」意味になるから",
+      "hints": [],
+      "keypad": false,
+      "explanation": "結婚のように一度きりがよいお祝いには、ほどけない「結び切り」を使う。出産や入学など、何度あってもよいお祝いにはちょう結びを使う。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "冠婚葬祭のマナーの本"
+    },
+    {
+      "id": "joshiki-0012",
+      "genre": "joshiki",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "和室で、いちばんの上座（目上の人やお客さまがすわる席）とされるのは？",
+      "choices": [
+        "床の間の前",
+        "出入り口のそば",
+        "窓ぎわ",
+        "部屋のまん中"
+      ],
+      "answer": "床の間の前",
+      "hints": [],
+      "keypad": false,
+      "explanation": "床の間に近い奥の席が上座、出入り口に近い席が下座。お客さまを上座に案内する。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "ビジネスマナー・冠婚葬祭のマナーの本"
+    },
+    {
+      "id": "joshiki-0013",
+      "genre": "joshiki",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "国民の祝日「建国記念の日」は何月何日？",
+      "choices": [
+        "2月11日",
+        "2月23日",
+        "4月29日",
+        "11月3日"
+      ],
+      "answer": "2月11日",
+      "hints": [],
+      "keypad": false,
+      "explanation": "「国民の祝日に関する法律」で2月11日と決められている。2月23日は天皇誕生日、4月29日は昭和の日、11月3日は文化の日。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国民の祝日に関する法律、内閣府の「国民の祝日」の案内"
+    },
+    {
+      "id": "joshiki-0014",
+      "genre": "joshiki",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "面積の単位「1ヘクタール」は何平方メートル？",
+      "choices": [],
+      "answer": [
+        "10000"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "1ヘクタールは、たて100メートル×よこ100メートルの正方形の広さ（10000平方メートル）。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計量法、国語辞典の「ヘクタール」の項"
+    },
+    {
+      "id": "joshiki-0015",
+      "genre": "joshiki",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「源泉徴収」とはどんなしくみ？",
+      "choices": [
+        "給料などを支払う側が、前もって税を差し引いて納めるしくみ",
+        "働く人が、1年分の税を自分で計算して納めるしくみ",
+        "会社の利益に対して、会社が税を納めるしくみ",
+        "買い物をしたときに、代金といっしょに税を払うしくみ"
+      ],
+      "answer": "給料などを支払う側が、前もって税を差し引いて納めるしくみ",
+      "hints": [],
+      "keypad": false,
+      "explanation": "会社員の給料からは、所得税などが前もって差し引かれている。払いすぎや不足は、年末調整や確定申告で調整する。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国税庁の「源泉徴収」の案内"
+    },
+    {
+      "id": "joshiki-0016",
+      "genre": "joshiki",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "預けたお金（元金）だけでなく、ついた利息にもまた利息がつく計算のしかたを何という？",
+      "choices": [],
+      "answer": [
+        "複利",
+        "ふくり"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "元金だけに利息がつくのは「単利」。複利では利息が利息を生むので、長く預けるほど差が大きくなる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "金融広報の資料の「単利と複利」"
+    },
+    {
+      "id": "joshiki-0017",
+      "genre": "joshiki",
+      "level": 1,
+      "type": "input",
+      "style": "normal",
+      "question": "二十四節気で、日本で1年のうちいちばん昼の時間が長い日のころを何という？",
+      "choices": [],
+      "answer": [
+        "夏至",
+        "げし"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "6月21日ごろ。いちばん昼が短いのは冬至（12月22日ごろ）。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国立天文台の暦の案内、国語辞典の「夏至」の項"
+    },
+    {
+      "id": "joshiki-0018",
+      "genre": "joshiki",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "お月見の「十五夜」は、もともとどの暦の何月15日の夜？",
+      "choices": [
+        "旧暦の8月15日",
+        "旧暦の9月15日",
+        "今の暦の9月15日",
+        "旧暦の7月15日"
+      ],
+      "answer": "旧暦の8月15日",
+      "hints": [],
+      "keypad": false,
+      "explanation": "旧暦8月15日の月を「中秋の名月」という。今の暦では9月中ごろから10月はじめになり、年によって日がちがう。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国立天文台の暦の案内、国語辞典の「十五夜」の項"
+    },
+    {
+      "id": "joshiki-0019",
+      "genre": "joshiki",
+      "level": 2,
+      "type": "choice",
+      "style": "desuga",
+      "question": "1月を昔の呼び方で「睦月（むつき）」といいますが、では3月は？",
+      "choices": [
+        "弥生",
+        "如月",
+        "卯月",
+        "皐月"
+      ],
+      "answer": "弥生",
+      "hints": [],
+      "keypad": false,
+      "explanation": "2月は如月、3月は弥生、4月は卯月、5月は皐月。弥生は草木が「いよいよ生い茂る」月という意味とされる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「弥生」の項（和風月名）"
+    },
+    {
+      "id": "joshiki-0020",
+      "genre": "joshiki",
+      "level": 3,
+      "type": "choice",
+      "style": "common",
+      "question": "「人日（じんじつ）」「上巳（じょうし）」「端午」「七夕」「重陽（ちょうよう）」に共通するのは？",
+      "choices": [
+        "五節句",
+        "二十四節気",
+        "雑節",
+        "国民の祝日"
+      ],
+      "answer": "五節句",
+      "hints": [],
+      "keypad": false,
+      "explanation": "1月7日、3月3日、5月5日、7月7日、9月9日の五つの節句。人日は七草がゆ、上巳はひな祭り、重陽は菊の節句。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「五節句」の項"
     }
   ]
 }

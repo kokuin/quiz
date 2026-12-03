@@ -208,6 +208,375 @@
       "timeSensitive": false,
       "asOf": "",
       "source": "国語辞典の「クロワッサン」の項、パンの事典"
+    },
+    {
+      "id": "zatu-0011",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "desuga",
+      "question": "「アルバイト」はドイツ語から来た言葉ですが、では「イクラ」は何語から来た言葉？",
+      "choices": [
+        "ロシア語",
+        "アイヌ語",
+        "フランス語",
+        "オランダ語"
+      ],
+      "answer": "ロシア語",
+      "hints": [],
+      "keypad": false,
+      "explanation": "ロシア語の「イクラ」は魚の卵のこと。日本ではサケの卵を指すようになった。「アルバイト」はドイツ語で「仕事」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「イクラ」「アルバイト」の項"
+    },
+    {
+      "id": "zatu-0012",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "長さの単位「1インチ」は何センチメートル？",
+      "choices": [
+        "2.54センチメートル",
+        "2.24センチメートル",
+        "3.03センチメートル",
+        "2.86センチメートル"
+      ],
+      "answer": "2.54センチメートル",
+      "hints": [],
+      "keypad": false,
+      "explanation": "1インチはちょうど2.54センチメートルと決められている。テレビの画面の大きさ（対角線の長さ）などに使われる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「インチ」の項、計量の単位の資料"
+    },
+    {
+      "id": "zatu-0013",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "海にすむ「タツノオトシゴ」は、何のなかま？",
+      "choices": [
+        "魚",
+        "貝",
+        "エビやカニ",
+        "ウニやヒトデ"
+      ],
+      "answer": "魚",
+      "hints": [],
+      "keypad": false,
+      "explanation": "見た目は変わっているが、えらで呼吸してひれで泳ぐ魚のなかま。オスがおなかの袋で卵を守り、子を産むように出す。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "図鑑の「タツノオトシゴ」の項"
+    },
+    {
+      "id": "zatu-0014",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "英語の「パイナップル」という名前は、2つのものを合わせてできた。その2つは？",
+      "choices": [
+        "松ぼっくりとりんご",
+        "パイとりんご",
+        "パイプとりんご",
+        "松の葉とりんご"
+      ],
+      "answer": "松ぼっくりとりんご",
+      "hints": [],
+      "keypad": false,
+      "explanation": "実の形が松ぼっくり（パインコーン）に似ていることから。英語の「アップル」は、昔は果物全体を指すこともあった。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "英和辞典・国語辞典の「パイナップル」の項"
+    },
+    {
+      "id": "zatu-0015",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "バナナは、植物の分け方では何にあたる？",
+      "choices": [
+        "草",
+        "木",
+        "つる植物",
+        "シダ植物"
+      ],
+      "answer": "草",
+      "hints": [],
+      "keypad": false,
+      "explanation": "高さが数メートルになるが、幹のように見える部分は葉のつけねが重なったもので、植物の分け方では大きな草（多年草）。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "植物図鑑の「バナナ」の項"
+    },
+    {
+      "id": "zatu-0016",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "ラッカセイ（ピーナッツ）の実は、どこにできる？",
+      "choices": [
+        "土の中",
+        "枝の先",
+        "葉のつけね",
+        "根のこぶ"
+      ],
+      "answer": "土の中",
+      "hints": [],
+      "keypad": false,
+      "explanation": "花が咲いたあと、花のつけねから柄がのびて土にもぐり、土の中で実がふくらむ。「落花生」という名前もここから。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "植物図鑑の「ラッカセイ」の項"
+    },
+    {
+      "id": "zatu-0017",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "タイヤメーカー「ブリヂストン」の社名の由来は？",
+      "choices": [
+        "創業者の名字「石橋」を英語にして入れかえた",
+        "創業の地にあった石の橋の名前",
+        "最初のタイヤを作った技術者の名前",
+        "イギリスの古い町の名前"
+      ],
+      "answer": "創業者の名字「石橋」を英語にして入れかえた",
+      "hints": [],
+      "keypad": false,
+      "explanation": "石橋（ストーン・ブリッジ）を入れかえて「ブリッジストーン」とした。創業者は石橋正二郎。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "ブリヂストンの会社案内（社名の由来）"
+    },
+    {
+      "id": "zatu-0018",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "カメラメーカー「キヤノン」の社名の由来になったものは？",
+      "choices": [
+        "観音さま",
+        "大砲（キャノン）",
+        "創業者の名字",
+        "ラテン語の「光」"
+      ],
+      "answer": "観音さま",
+      "hints": [],
+      "keypad": false,
+      "explanation": "最初に試作したカメラの名前「カンノン（観音）」がもと。そこから、英語で「聖典」「基準」という意味もある「キヤノン」にした。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "キヤノンの会社案内（社名の由来）"
+    },
+    {
+      "id": "zatu-0019",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "common",
+      "question": "「パン」「カッパ（雨がっぱ）」「タバコ」「カルタ」に共通するのは？",
+      "choices": [
+        "ポルトガル語から来た言葉",
+        "オランダ語から来た言葉",
+        "スペイン語から来た言葉",
+        "フランス語から来た言葉"
+      ],
+      "answer": "ポルトガル語から来た言葉",
+      "hints": [],
+      "keypad": false,
+      "explanation": "戦国時代から江戸時代のはじめに、ポルトガルの人たちと一緒に日本へ入ってきた言葉。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の各語の項（語源）"
+    },
+    {
+      "id": "zatu-0020",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "えんぴつの芯の濃さを表す「B」は、何という英語の頭文字？",
+      "choices": [
+        "ブラック（黒い）",
+        "ボールド（太い）",
+        "ブラウン（茶色い）",
+        "ベース（基本）"
+      ],
+      "answer": "ブラック（黒い）",
+      "hints": [],
+      "keypad": false,
+      "explanation": "Bはブラック（黒い）、Hはハード（かたい）。Bの数字が大きいほど、芯がやわらかく濃くなる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「エッチビー（HB）」の項、えんぴつメーカーの案内"
+    },
+    {
+      "id": "zatu-0021",
+      "genre": "zatu",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "シャンプーの容器の横についている、ギザギザのきざみは何のため？",
+      "choices": [
+        "さわっただけでリンスと区別できるように",
+        "手がぬれていてもすべらないように",
+        "中身の残りの量を見る目盛り",
+        "容器をじょうぶにするため"
+      ],
+      "answer": "さわっただけでリンスと区別できるように",
+      "hints": [],
+      "keypad": false,
+      "explanation": "目の不自由な人や、目をつぶって髪を洗っているときでも区別できるようにつけられた。いまは規格で決められている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "日本産業規格（JIS S 0021）、日用品メーカーの案内"
+    },
+    {
+      "id": "zatu-0022",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "「たんす」を数えるときの言葉は？",
+      "choices": [
+        "棹（さお）",
+        "膳（ぜん）",
+        "脚（きゃく）",
+        "基（き）"
+      ],
+      "answer": "棹（さお）",
+      "hints": [],
+      "keypad": false,
+      "explanation": "昔はたんすに棹（棒）を通して運んだことから「ひと棹、ふた棹」と数える。ようかんも「棹」で数える。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "数え方の辞典、国語辞典の「棹」の項"
+    },
+    {
+      "id": "zatu-0023",
+      "genre": "zatu",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "キリンの首の骨（頸椎）はいくつ？",
+      "choices": [],
+      "answer": [
+        "7"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "あんなに首が長くても、首の骨の数は人と同じ7つ。1つ1つの骨がとても長い。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "動物図鑑の「キリン」の項"
+    },
+    {
+      "id": "zatu-0024",
+      "genre": "zatu",
+      "level": 2,
+      "type": "input",
+      "style": "hint",
+      "question": "この生き物は何？",
+      "choices": [],
+      "answer": [
+        "ジンベエザメ",
+        "ジンベイザメ",
+        "ジンベエ",
+        "ジンベイ"
+      ],
+      "hints": [
+        "世界でいちばん大きな魚",
+        "体は大きいが、おもに小さなプランクトンを食べる",
+        "名前は、背中のもようが和服の「甚兵衛」に似ていることから"
+      ],
+      "keypad": false,
+      "explanation": "世界最大の魚。背中のもようが、和服の「甚兵衛（じんべえ）」に似ていることから名前がついたとされる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "魚類図鑑の「ジンベエザメ」の項"
+    },
+    {
+      "id": "zatu-0025",
+      "genre": "zatu",
+      "level": 3,
+      "type": "input",
+      "style": "normal",
+      "question": "白い六角形と黒い五角形を組み合わせた、昔ながらのサッカーボール。黒い五角形はいくつ？",
+      "choices": [],
+      "answer": [
+        "12"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "黒い五角形が12枚、白い六角形が20枚、合わせて32枚の面でできている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "サッカーボールの形（切頂二十面体）の資料"
+    },
+    {
+      "id": "zatu-0026",
+      "genre": "zatu",
+      "level": 3,
+      "type": "input",
+      "style": "normal",
+      "question": "トランプ（ジョーカーをのぞく）の数字を全部足すといくつ？（Aは1、Jは11、Qは12、Kは13とする）",
+      "choices": [],
+      "answer": [
+        "364"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "1から13までを足すと91。4つのマークがあるので91×4＝364。1年の日数（365日）に近い。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "zatu-0027",
+      "genre": "zatu",
+      "level": 3,
+      "type": "input",
+      "style": "normal",
+      "question": "靴ひもの先についている、ほどけないようにかためた部分を何という？（カタカナで）",
+      "choices": [],
+      "answer": [
+        "アグレット",
+        "エイグレット"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "英語で「アグレット」。ひもの先がほつれるのを防ぎ、靴の穴に通しやすくする。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "英和辞典の「aglet」の項"
+    },
+    {
+      "id": "zatu-0028",
+      "genre": "zatu",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "料理の「ハンバーグ」の名前の由来になった、ドイツの都市は？",
+      "choices": [],
+      "answer": [
+        "ハンブルク",
+        "ハンブルグ"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "ドイツの港町ハンブルクで食べられていたひき肉料理から、こう呼ばれるようになった。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「ハンバーグ」の項"
     }
   ]
 }

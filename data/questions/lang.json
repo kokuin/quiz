@@ -198,6 +198,105 @@
       "timeSensitive": false,
       "asOf": "",
       "source": "国語辞典の各項"
+    },
+    {
+      "id": "lang-0011",
+      "genre": "lang",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "「時雨」の読みは？",
+      "choices": [],
+      "answer": [
+        "しぐれ"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "秋の終わりから冬のはじめに、降ったりやんだりする雨のこと。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「時雨」の項"
+    },
+    {
+      "id": "lang-0012",
+      "genre": "lang",
+      "level": 3,
+      "type": "input",
+      "style": "normal",
+      "question": "「欠伸」の読みは？",
+      "choices": [],
+      "answer": [
+        "あくび"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "ねむいときや退屈なときに出る「あくび」。「欠」の字は、人が口を大きく開けた形からできたとされる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「欠伸」の項"
+    },
+    {
+      "id": "lang-0013",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「確信犯」の本来の意味は？",
+      "choices": [
+        "正しいと信じて行う犯罪",
+        "悪いと分かっていながら、わざと行うこと",
+        "前もって計画を立てて行う犯罪",
+        "何度もくり返して行う犯罪"
+      ],
+      "answer": "正しいと信じて行う犯罪",
+      "hints": [],
+      "keypad": false,
+      "explanation": "政治や宗教などの信念から、自分は正しいと信じて行う犯罪のこと。「悪いと分かっていてわざとする」の意味で使う人も多い。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "文化庁「国語に関する世論調査」、国語辞典の「確信犯」の項"
+    },
+    {
+      "id": "lang-0014",
+      "genre": "lang",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "ことわざ「石の上にも三年」の意味は？",
+      "choices": [
+        "つらくてもがまんして続ければ、いつか報われる",
+        "石のようにかたい決心は、三年は変わらない",
+        "何ごとも三年たたないと、良さは分からない",
+        "同じ場所に三年いると、そこになじむ"
+      ],
+      "answer": "つらくてもがまんして続ければ、いつか報われる",
+      "hints": [],
+      "keypad": false,
+      "explanation": "冷たい石でも三年すわり続ければ温まる、ということから。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典・ことわざ辞典の「石の上にも三年」の項"
+    },
+    {
+      "id": "lang-0015",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「気が置けない人」の本来の意味は？",
+      "choices": [
+        "えんりょや気づかいをしなくてよい、親しい人",
+        "油断できない、気をゆるせない人",
+        "落ち着きがなく、そわそわしている人",
+        "気配りが行きとどいている人"
+      ],
+      "answer": "えんりょや気づかいをしなくてよい、親しい人",
+      "hints": [],
+      "keypad": false,
+      "explanation": "「気を置く（気をつかう）必要がない」という意味。「油断できない」の意味だとまちがえる人も多い。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "文化庁「国語に関する世論調査」、国語辞典の「気が置けない」の項"
     }
   ]
 }

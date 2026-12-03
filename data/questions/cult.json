@@ -210,6 +210,87 @@
       "timeSensitive": false,
       "asOf": "",
       "source": "美術の教科書・資料集"
+    },
+    {
+      "id": "cult-0011",
+      "genre": "cult",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "『源氏物語』の作者は？",
+      "choices": [
+        "紫式部",
+        "清少納言",
+        "和泉式部",
+        "小野小町"
+      ],
+      "answer": "紫式部",
+      "hints": [],
+      "keypad": false,
+      "explanation": "平安時代の中ごろに書かれた長い物語。同じころ、清少納言は随筆『枕草子』を書いた。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語・日本史の事典の「源氏物語」の項"
+    },
+    {
+      "id": "cult-0012",
+      "genre": "cult",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "茶道で、お茶をたてて客をもてなす側の人を何という？",
+      "choices": [
+        "亭主",
+        "正客",
+        "宗匠",
+        "主賓"
+      ],
+      "answer": "亭主",
+      "hints": [],
+      "keypad": false,
+      "explanation": "もてなす側は「亭主」、客の中でいちばん上座にすわる人は「正客（しょうきゃく）」という。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "茶道の入門書、国語辞典の「亭主」の項"
+    },
+    {
+      "id": "cult-0013",
+      "genre": "cult",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "オリンピックのマーク（5つの輪）の色に入っていないのは？",
+      "choices": [
+        "紫",
+        "青",
+        "黄",
+        "緑"
+      ],
+      "answer": "紫",
+      "hints": [],
+      "keypad": false,
+      "explanation": "5つの輪の色は、青・黄・黒・緑・赤。白い地の色とあわせると、世界の多くの国旗の色をあらわせるといわれる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "オリンピック憲章（オリンピック・シンボル）"
+    },
+    {
+      "id": "cult-0014",
+      "genre": "cult",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "将棋で、対局を始めるときに1人が持っている駒は何枚？",
+      "choices": [],
+      "answer": [
+        "20"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "王将（玉将）1、飛車1、角行1、金将2、銀将2、桂馬2、香車2、歩兵9で、合わせて20枚。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "将棋のルールの本"
     }
   ]
 }

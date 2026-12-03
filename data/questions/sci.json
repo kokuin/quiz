@@ -204,6 +204,87 @@
       "timeSensitive": false,
       "asOf": "",
       "source": "気象庁・理科の資料集の虹の解説"
+    },
+    {
+      "id": "sci-0011",
+      "genre": "sci",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "地球の空気（大気）で、いちばん多くふくまれている気体は？",
+      "choices": [
+        "窒素",
+        "酸素",
+        "二酸化炭素",
+        "アルゴン"
+      ],
+      "answer": "窒素",
+      "hints": [],
+      "keypad": false,
+      "explanation": "乾いた空気の約78%が窒素、約21%が酸素。二酸化炭素はほんのわずか。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "理科の教科書・理科年表"
+    },
+    {
+      "id": "sci-0012",
+      "genre": "sci",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "音が空気の中を伝わる速さは、1秒間におよそ何メートル？",
+      "choices": [
+        "約340メートル",
+        "約34メートル",
+        "約3400メートル",
+        "約34万メートル"
+      ],
+      "answer": "約340メートル",
+      "hints": [],
+      "keypad": false,
+      "explanation": "気温15℃くらいで秒速約340メートル。気温が高いほど少し速くなる。光は秒速約30万キロメートルで、音よりずっと速い。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "理科の教科書・理科年表"
+    },
+    {
+      "id": "sci-0013",
+      "genre": "sci",
+      "level": 2,
+      "type": "choice",
+      "style": "common",
+      "question": "ダイヤモンドと、えんぴつの芯の材料の黒鉛に共通するのは？",
+      "choices": [
+        "炭素だけでできている",
+        "ケイ素だけでできている",
+        "電気をよく通す",
+        "地下の深いところでしかできない"
+      ],
+      "answer": "炭素だけでできている",
+      "hints": [],
+      "keypad": false,
+      "explanation": "どちらも炭素の原子だけでできているが、原子のつながり方がちがうので、かたさや色がまったくちがう。電気をよく通すのは黒鉛だけ。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "理科の教科書・化学の事典"
+    },
+    {
+      "id": "sci-0014",
+      "genre": "sci",
+      "level": 2,
+      "type": "input",
+      "style": "desuga",
+      "question": "水の化学式は H2O ですが、では二酸化炭素の化学式は？（アルファベットと数字で）",
+      "choices": [],
+      "answer": [
+        "CO2"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "C（炭素）1つと、O（酸素）2つでできているのでCO2。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "理科の教科書"
     }
   ]
 }

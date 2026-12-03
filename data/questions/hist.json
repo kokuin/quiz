@@ -215,6 +215,89 @@
       "timeSensitive": false,
       "asOf": "",
       "source": "外務省の国・地域の情報（エクアドル）"
+    },
+    {
+      "id": "hist-0011",
+      "genre": "hist",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "カナダの首都は？",
+      "choices": [
+        "オタワ",
+        "トロント",
+        "バンクーバー",
+        "モントリオール"
+      ],
+      "answer": "オタワ",
+      "hints": [],
+      "keypad": false,
+      "explanation": "カナダでいちばん人口が多い都市はトロントだが、首都はオタワ。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "外務省の国・地域の基礎データ"
+    },
+    {
+      "id": "hist-0012",
+      "genre": "hist",
+      "level": 2,
+      "type": "choice",
+      "style": "desuga",
+      "question": "日本でいちばん大きい湖は琵琶湖ですが、では2番目に大きい湖は？",
+      "choices": [
+        "霞ヶ浦",
+        "サロマ湖",
+        "猪苗代湖",
+        "中海"
+      ],
+      "answer": "霞ヶ浦",
+      "hints": [],
+      "keypad": false,
+      "explanation": "霞ヶ浦は茨城県にある湖。3番目は北海道のサロマ湖、4番目は福島県の猪苗代湖。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国土地理院「全国都道府県市区町村別面積調」の湖沼の面積"
+    },
+    {
+      "id": "hist-0013",
+      "genre": "hist",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "1867年、政治をおこなう権利を朝廷に返す「大政奉還」をおこなった将軍は？",
+      "choices": [
+        "徳川慶喜",
+        "徳川家茂",
+        "徳川家康",
+        "徳川吉宗"
+      ],
+      "answer": "徳川慶喜",
+      "hints": [],
+      "keypad": false,
+      "explanation": "江戸幕府の15代（最後）の将軍。大政奉還で、260年あまり続いた江戸幕府の政治が終わった。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "日本史の教科書・事典の「大政奉還」の項"
+    },
+    {
+      "id": "hist-0014",
+      "genre": "hist",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "オランダ語の医学書を訳して『解体新書』を出した中心人物の一人で、のちに『蘭学事始』を書いたのは？",
+      "choices": [],
+      "answer": [
+        "杉田玄白",
+        "すぎたげんぱく",
+        "杉田"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "前野良沢らと協力して訳し、1774年に『解体新書』を出した。『蘭学事始』は、そのころの苦労を書きのこしたもの。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "日本史の教科書・事典の「杉田玄白」の項"
     }
   ]
 }
