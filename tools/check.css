@@ -92,6 +92,7 @@ table.sum td.num { text-align: right; }
   border-radius: 8px;
 }
 .card-errors { margin: 8px 0 0; padding-left: 1.4em; }
+.report-note { margin: 8px 0 0; padding: 6px 10px; background: #fbe9e6; border-radius: 8px; color: #8a2d22; font-weight: bold; }
 
 .toast {
   position: fixed;

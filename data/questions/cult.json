@@ -20,8 +20,7 @@
       "explanation": "ゴールキーパーをふくめて11人。7人より少なくなると、試合を続けることができない。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "日本サッカー協会「サッカー競技規則」",
-      "checked": false
+      "source": "日本サッカー協会「サッカー競技規則」"
     },
     {
       "id": "cult-0002",
@@ -40,8 +39,7 @@
       "explanation": "1937年のパリ万国博覧会のスペイン館のためにかかれた、横の長さが7メートルをこえる大作。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "美術の教科書・資料集、ソフィア王妃芸術センター（所蔵館）の案内",
-      "checked": false
+      "source": "美術の教科書・資料集、ソフィア王妃芸術センター（所蔵館）の案内"
     },
     {
       "id": "cult-0003",
@@ -62,8 +60,7 @@
       "explanation": "話し言葉で書いた自由詩（口語自由詩）の代表作のひとつ。1917年に出版された。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "国語の資料集（文学史）",
-      "checked": false
+      "source": "国語の資料集（文学史）"
     },
     {
       "id": "cult-0004",
@@ -84,8 +81,7 @@
       "explanation": "夏目漱石の最初の長編小説。名前のない猫の目から、人間たちのようすをえがいている。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "国語の資料集（文学史）",
-      "checked": false
+      "source": "国語の資料集（文学史）"
     },
     {
       "id": "cult-0005",
@@ -106,8 +102,7 @@
       "explanation": "日本では年末に演奏されることが多い。作曲したころ、ベートーヴェンは耳がほとんど聞こえなくなっていた。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "音楽の教科書・資料集",
-      "checked": false
+      "source": "音楽の教科書・資料集"
     },
     {
       "id": "cult-0006",
@@ -128,8 +123,7 @@
       "explanation": "もとの名前は「弱い音も強い音も出せるチェンバロ」という意味の長いもので、それが短くなった。楽譜の「p（ピアノ）」も「弱く」の意味。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "音楽の教科書・資料集、楽器の事典",
-      "checked": false
+      "source": "音楽の教科書・資料集、楽器の事典"
     },
     {
       "id": "cult-0007",
@@ -147,8 +141,7 @@
       "explanation": "4回目にさわると反則（フォアヒット）になる。ブロックでさわった分は回数に数えない。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "日本バレーボール協会「6人制競技規則」",
-      "checked": false
+      "source": "日本バレーボール協会「6人制競技規則」"
     },
     {
       "id": "cult-0008",
@@ -169,8 +162,7 @@
       "explanation": "「ラブ」の由来にはいくつかの説がある。40対40の同点は「デュース」という。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "日本テニス協会「テニスルールブック」",
-      "checked": false
+      "source": "日本テニス協会「テニスルールブック」"
     },
     {
       "id": "cult-0009",
@@ -191,8 +183,7 @@
       "explanation": "「見得を切る」という言葉のもと。隈取は顔の化粧、花道は客席の中を通る舞台への通路、黒衣は舞台を手伝う黒い服の人。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "国語辞典の「見得」の項、歌舞伎の解説（日本芸術文化振興会など）",
-      "checked": false
+      "source": "国語辞典の「見得」の項、歌舞伎の解説（日本芸術文化振興会など）"
     },
     {
       "id": "cult-0010",
@@ -218,8 +209,7 @@
       "explanation": "ゴッホは浮世絵を集め、まねてえがいた作品もある。「ひまわり」は、花びんにいけたひまわりを何枚もえがいた連作。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "美術の教科書・資料集",
-      "checked": false
+      "source": "美術の教科書・資料集"
     }
   ]
 }

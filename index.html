@@ -9,8 +9,6 @@
 </head>
 <body>
 <div id="app">
-  <div id="test-banner" class="test-banner" hidden>テスト用：未確認の問題も出ています</div>
-
   <!-- 遊んでいるあいだの上の帯 -->
   <header id="play-header" class="play-header" hidden>
     <span id="h-round" class="h-round"></span>
@@ -44,10 +42,26 @@
   <section id="screen-menu" class="screen" hidden>
     <p class="hello"><span id="menu-name"></span> さん</p>
     <button type="button" id="btn-practice" class="btn btn-primary btn-big">練習</button>
-    <p class="note">確認済みの問題から、ランダムに出ます。</p>
+    <p class="note">問題がランダムに出ます。</p>
     <p id="menu-message" class="error-text"></p>
     <div class="menu-sub">
+      <button type="button" id="btn-reports" class="btn" hidden></button>
       <button type="button" id="btn-rename" class="btn btn-sub">ニックネームを変える</button>
+    </div>
+  </section>
+
+  <!-- 報告した問題の一覧 -->
+  <section id="screen-reports" class="screen" hidden>
+    <h2 class="screen-head">報告した問題</h2>
+    <p class="note">「コピー」を押して、Claude Code に貼りつけてください（スマホからはLINEなどで送ってください）。直してもらったら「全部消す」で一覧を空にできます。</p>
+    <ul id="report-list" class="report-list"></ul>
+    <p id="report-empty" class="note" hidden>報告した問題はありません。</p>
+    <textarea id="report-copy-area" class="text-input report-copy-area" rows="6" readonly hidden aria-label="コピーする文"></textarea>
+    <p id="report-copy-msg" class="note"></p>
+    <div class="result-actions">
+      <button type="button" id="btn-report-copy" class="btn btn-primary">コピー</button>
+      <button type="button" id="btn-report-clear" class="btn">全部消す</button>
+      <button type="button" id="btn-report-back" class="btn btn-sub">メニューへ</button>
     </div>
   </section>
 
@@ -98,11 +112,28 @@
       </div>
     </div>
   </div>
+
+  <!-- 「この問題、変かも」の小窓 -->
+  <div id="report" class="confirm-back report-back" hidden>
+    <div class="confirm-box" role="dialog" aria-modal="true" aria-labelledby="report-title">
+      <p id="report-title" class="confirm-text">この問題、どこが変ですか？</p>
+      <p id="report-id" class="report-id"></p>
+      <div id="report-reasons" class="report-reasons"></div>
+      <label for="report-memo" class="report-memo-label">ひとことメモ（なくてもよい）</label>
+      <textarea id="report-memo" class="text-input report-memo" rows="2" maxlength="100"></textarea>
+      <p id="report-error" class="error-text"></p>
+      <div class="confirm-actions">
+        <button type="button" id="report-cancel" class="btn">やめる</button>
+        <button type="button" id="report-send" class="btn btn-primary">報告する</button>
+      </div>
+    </div>
+  </div>
 </div>
 
 <script src="js/data.js" defer></script>
 <script src="js/validate.js" defer></script>
 <script src="js/save.js" defer></script>
+<script src="js/report.js" defer></script>
 <script src="js/answer.js" defer></script>
 <script src="js/score.js" defer></script>
 <script src="js/panel.js" defer></script>

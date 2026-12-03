@@ -57,7 +57,6 @@ window.Quiz = window.Quiz || {};
     if (typeof q.explanation !== 'string' || !q.explanation.trim()) err('解説がありません');
     if (typeof q.source !== 'string' || !q.source.trim()) warn('確認のヒント（source）がありません');
     if (q.timeSensitive && !q.asOf) err('時がたつと変わる問題なのに、いつの時点か（asOf）がありません');
-    if (typeof q.checked !== 'boolean') err('checked が true / false になっていません');
 
     return { errors: errors, warnings: warnings };
   }

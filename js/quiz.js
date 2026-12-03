@@ -274,6 +274,18 @@ window.Quiz = window.Quiz || {};
     next.addEventListener('click', onNext);
     box.appendChild(next);
 
+    // 「この問題、変かも」：報告はこの端末に保存される
+    const report = el('button', 'btn btn-report');
+    report.type = 'button';
+    const setReportLabel = function () {
+      const done = Q.report.has(q.id);
+      report.textContent = done ? '報告しました（書きなおす）' : 'この問題、変かも';
+      report.classList.toggle('is-done', done);
+    };
+    setReportLabel();
+    report.addEventListener('click', function () { Q.report.open(q, setReportLabel); });
+    box.appendChild(report);
+
     box.hidden = false;
     setTimeout(function () {
       box.scrollIntoView({ block: 'nearest', behavior: 'smooth' });

@@ -17,14 +17,11 @@ window.Quiz = window.Quiz || {};
   function init(c) {
     ctx = c;
     $('btn-quit').addEventListener('click', quit);
-    $('confirm-yes').addEventListener('click', function () { closeConfirm(true); });
-    $('confirm-no').addEventListener('click', function () { closeConfirm(false); });
   }
 
-  // 出してよい問題：確認済み（テスト用のときは未確認も）で、データにまちがいのないもの
+  // 出してよい問題：データの形にまちがいのないもの
   function playablePool() {
     return ctx.state.questions.filter(function (q) {
-      if (q.checked !== true && !ctx.testMode) return false;
       return Q.validate.checkQuestion(q, ctx.state, q.genre).errors.length === 0;
     });
   }
@@ -39,7 +36,7 @@ window.Quiz = window.Quiz || {};
       const parts = [];
       if (chk.lackAll) parts.push('あと ' + chk.lackAll + ' 問');
       if (chk.lackMain) parts.push(mainNames + 'があと ' + chk.lackMain + ' 問');
-      return '確認済みの問題が足りません。問題チェック画面で、' + parts.join('、') + ' 確認してください。';
+      return '問題が足りないため、始められません（' + parts.join('、') + ' 必要です）。';
     }
     set = {
       rounds: Q.panel.build(pool, b),
@@ -113,20 +110,15 @@ window.Quiz = window.Quiz || {};
     }
   }
 
-  // 「やめる」：画面の中の小窓で確かめる（ブラウザの確認窓は使えない場所があるため）
+  // 「やめる」：画面の中の小窓で確かめる
   function quit() {
-    $('confirm-text').textContent = 'この挑戦をやめて、メニューにもどりますか？';
-    $('confirm').hidden = false;
-    $('confirm-no').focus();
-  }
-
-  function closeConfirm(doQuit) {
-    $('confirm').hidden = true;
-    if (!doQuit || !set) return;
-    Q.quiz.stop();
-    set = null;
-    $('play-header').hidden = true;
-    ctx.toMenu();
+    ctx.confirm('この挑戦をやめて、メニューにもどりますか？', 'やめる', function () {
+      if (!set) return;
+      Q.quiz.stop();
+      set = null;
+      $('play-header').hidden = true;
+      ctx.toMenu();
+    });
   }
 
   Q.game = { init: init, startPractice: startPractice };

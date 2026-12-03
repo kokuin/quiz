@@ -17,8 +17,7 @@
       "explanation": "「立」と「日」で「音」、その下に「心」で「意」。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "漢和辞典の「意」の項",
-      "checked": false
+      "source": "漢和辞典の「意」の項"
     },
     {
       "id": "hira-0002",
@@ -36,8 +35,7 @@
       "explanation": "生花、花束、花見、花瓶。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "国語辞典",
-      "checked": false
+      "source": "国語辞典"
     },
     {
       "id": "hira-0003",
@@ -55,8 +53,7 @@
       "explanation": "前の2つの数を足すと次の数になる（5＋8＝13）。フィボナッチ数列という。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "数学の事典の「フィボナッチ数列」の項",
-      "checked": false
+      "source": "数学の事典の「フィボナッチ数列」の項"
     },
     {
       "id": "hira-0004",
@@ -74,8 +71,7 @@
       "explanation": "上手、手口、手足、拍手。「上手」は「じょうず」「うわて」「かみて」と、読み方で意味が変わる。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "国語辞典の「上手」の項",
-      "checked": false
+      "source": "国語辞典の「上手」の項"
     },
     {
       "id": "hira-0005",
@@ -93,8 +89,7 @@
       "explanation": "「木」と「目」で「相」、その下に「心」で「想」。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "漢和辞典の「想」の項",
-      "checked": false
+      "source": "漢和辞典の「想」の項"
     },
     {
       "id": "hira-0006",
@@ -112,8 +107,7 @@
       "explanation": "天然、自然、全然、必然。「然」は「そのとおりのようす」を表す字。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "国語辞典、漢和辞典の「然」の項",
-      "checked": false
+      "source": "国語辞典、漢和辞典の「然」の項"
     },
     {
       "id": "hira-0007",
@@ -131,8 +125,7 @@
       "explanation": "1とその数でしか割り切れない数（素数）が、小さい順に並んでいる。13の次の素数は17。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "数学の事典の「素数」の項",
-      "checked": false
+      "source": "数学の事典の「素数」の項"
     },
     {
       "id": "hira-0008",
@@ -150,8 +143,7 @@
       "explanation": "×2、×3、×4、×5と、かける数が1つずつ増えている。120×6＝720。1から順にかけた数で「階乗」という。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "数学の事典の「階乗」の項",
-      "checked": false
+      "source": "数学の事典の「階乗」の項"
     },
     {
       "id": "hira-0009",
@@ -170,8 +162,7 @@
       "explanation": "「き」の1つ前は「か」、「く」の1つ前は「き」なので、もとは「かき」。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "五十音表",
-      "checked": false
+      "source": "五十音表"
     },
     {
       "id": "hira-0010",
@@ -189,8 +180,7 @@
       "explanation": "アルゼンチンは南アメリカの国で、首都はブエノスアイレス。国の名前はラテン語の「銀」から来ている。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "外務省の国・地域の情報、国語辞典の「アルゼンチン」の項",
-      "checked": false
+      "source": "外務省の国・地域の情報、国語辞典の「アルゼンチン」の項"
     }
   ]
 }

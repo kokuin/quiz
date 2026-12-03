@@ -20,8 +20,7 @@
       "explanation": "光のエネルギーを使い、二酸化炭素と水から養分を作る。このときにできた酸素を外に出している。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "理科の教科書・資料集",
-      "checked": false
+      "source": "理科の教科書・資料集"
     },
     {
       "id": "sci-0002",
@@ -39,8 +38,7 @@
       "explanation": "ラテン語の名前「ナトリウム（natrium）」から。「N」は窒素の記号。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "理科の資料集の周期表",
-      "checked": false
+      "source": "理科の資料集の周期表"
     },
     {
       "id": "sci-0003",
@@ -61,8 +59,7 @@
       "explanation": "赤ちゃんのころはもっと多く、成長とともにくっついて数が減る。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "理科の資料集、人体の図鑑",
-      "checked": false
+      "source": "理科の資料集、人体の図鑑"
     },
     {
       "id": "sci-0004",
@@ -83,8 +80,7 @@
       "explanation": "木星と土星は、おもにガスでできた大きな惑星。土星の環は、氷や岩のつぶでできている。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "国立天文台の太陽系の解説",
-      "checked": false
+      "source": "国立天文台の太陽系の解説"
     },
     {
       "id": "sci-0005",
@@ -105,8 +101,7 @@
       "explanation": "高い山の上は気圧が低いので、水が低い温度で沸騰する。そのため、ふつうに炊くとごはんに芯が残りやすい。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "理科の資料集の「沸点と気圧」",
-      "checked": false
+      "source": "理科の資料集の「沸点と気圧」"
     },
     {
       "id": "sci-0006",
@@ -127,8 +122,7 @@
       "explanation": "赤血球にふくまれるヘモグロビンが酸素と結びつく。血液が赤く見えるのもヘモグロビンのため。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "理科の教科書・資料集",
-      "checked": false
+      "source": "理科の教科書・資料集"
     },
     {
       "id": "sci-0007",
@@ -149,8 +143,7 @@
       "explanation": "光の速さは秒速約30万km。地球1周は約4万kmなので、約7周半になる。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "理科の資料集、国立天文台の解説",
-      "checked": false
+      "source": "理科の資料集、国立天文台の解説"
     },
     {
       "id": "sci-0008",
@@ -171,8 +164,7 @@
       "explanation": "ふつうの温度（約25℃）で液体の元素は、この2つだけ。水銀は金属、臭素は金属ではない元素。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "理科の資料集の周期表、元素の事典",
-      "checked": false
+      "source": "理科の資料集の周期表、元素の事典"
     },
     {
       "id": "sci-0009",
@@ -190,8 +182,7 @@
       "explanation": "体全体に血液を送る心臓が1つと、えらに血液を送る心臓が2つある。タコの血液は青い色をしている。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "動物図鑑、水族館の解説",
-      "checked": false
+      "source": "動物図鑑、水族館の解説"
     },
     {
       "id": "sci-0010",
@@ -212,8 +203,7 @@
       "explanation": "光は色によって曲がり方がちがうので、外側が赤、内側が紫に並ぶ。外側にうすく見える「副虹」は、色の並びが逆になる。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "気象庁・理科の資料集の虹の解説",
-      "checked": false
+      "source": "気象庁・理科の資料集の虹の解説"
     }
   ]
 }

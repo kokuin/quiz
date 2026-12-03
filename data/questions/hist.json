@@ -20,8 +20,7 @@
       "explanation": "足利尊氏は室町幕府、徳川家康は江戸幕府を開いた。平清盛は、頼朝より前に力をもった平氏の中心人物。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "日本史の教科書・資料集",
-      "checked": false
+      "source": "日本史の教科書・資料集"
     },
     {
       "id": "hist-0002",
@@ -39,8 +38,7 @@
       "explanation": "3年後の1603年に、徳川家康が江戸幕府を開く。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "日本史の教科書・資料集",
-      "checked": false
+      "source": "日本史の教科書・資料集"
     },
     {
       "id": "hist-0003",
@@ -61,8 +59,7 @@
       "explanation": "利根川は長さ約322kmで2番目。流域面積（雨が集まってくる範囲）は日本一。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "国土交通省の一級河川のデータ",
-      "checked": false
+      "source": "国土交通省の一級河川のデータ"
     },
     {
       "id": "hist-0004",
@@ -87,8 +84,7 @@
       "explanation": "伊能忠敬の測量をもとにした日本地図は、本人が亡くなったあとに完成した。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "日本史の教科書・資料集、国土地理院の伊能図の解説",
-      "checked": false
+      "source": "日本史の教科書・資料集、国土地理院の伊能図の解説"
     },
     {
       "id": "hist-0005",
@@ -109,8 +105,7 @@
       "explanation": "首都をシドニーとメルボルンのどちらにするかで争いになり、その間に新しく首都キャンベラが作られた。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "外務省の国・地域の情報（オーストラリア）",
-      "checked": false
+      "source": "外務省の国・地域の情報（オーストラリア）"
     },
     {
       "id": "hist-0006",
@@ -131,8 +126,7 @@
       "explanation": "岩手県は本州でいちばん面積が大きい県。3番目は福島県。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "国土地理院「全国都道府県市区町村別面積調」",
-      "checked": false
+      "source": "国土地理院「全国都道府県市区町村別面積調」"
     },
     {
       "id": "hist-0007",
@@ -153,8 +147,7 @@
       "explanation": "このできごとを乙巳の変（いっしのへん）という。中臣鎌足はのちに「藤原」の姓をあたえられ、藤原氏の祖となった。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "日本史の教科書・資料集",
-      "checked": false
+      "source": "日本史の教科書・資料集"
     },
     {
       "id": "hist-0008",
@@ -175,8 +168,7 @@
       "explanation": "パリの民衆がバスティーユ牢獄をおそった1789年7月14日が始まりとされる。この日はフランスの祝日になっている。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "世界史の教科書・資料集",
-      "checked": false
+      "source": "世界史の教科書・資料集"
     },
     {
       "id": "hist-0009",
@@ -197,8 +189,7 @@
       "explanation": "白川郷は岐阜県、五箇山は富山県にある。1995年に世界遺産に登録された。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "文化庁・ユネスコ（日本ユネスコ協会連盟）の世界遺産の一覧",
-      "checked": false
+      "source": "文化庁・ユネスコ（日本ユネスコ協会連盟）の世界遺産の一覧"
     },
     {
       "id": "hist-0010",
@@ -223,8 +214,7 @@
       "explanation": "国の上を赤道が通っていることから名づけられた。ガラパゴス諸島は、めずらしい生き物が多い島々として知られる。",
       "timeSensitive": false,
       "asOf": "",
-      "source": "外務省の国・地域の情報（エクアドル）",
-      "checked": false
+      "source": "外務省の国・地域の情報（エクアドル）"
     }
   ]
 }

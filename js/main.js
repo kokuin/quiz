@@ -1,4 +1,4 @@
-// 起動と画面の切り替え、タイトル・ニックネーム・メニュー
+// 起動と画面の切り替え、タイトル・ニックネーム・メニュー・報告した問題の一覧
 window.Quiz = window.Quiz || {};
 (function (Q) {
   'use strict';
@@ -7,10 +7,9 @@ window.Quiz = window.Quiz || {};
 
   const ctx = {
     state: null,
-    // アドレスの最後に ?test=1 をつけたときだけ、未確認の問題も出す（開発の確認用）
-    testMode: new URLSearchParams(location.search).get('test') === '1',
     show: show,
-    toMenu: toMenu
+    toMenu: toMenu,
+    confirm: askConfirm
   };
 
   function show(id) {
@@ -18,9 +17,30 @@ window.Quiz = window.Quiz || {};
     window.scrollTo(0, 0);
   }
 
+  // ---------- 確認の小窓（ブラウザの確認窓は使えない場所があるため、画面の中に出す） ----------
+  let confirmYes = null;
+  function askConfirm(text, yesLabel, onYes, noLabel) {
+    $('confirm-text').textContent = text;
+    $('confirm-yes').textContent = yesLabel;
+    $('confirm-no').textContent = noLabel || '続ける';
+    confirmYes = onYes;
+    $('confirm').hidden = false;
+    $('confirm-no').focus();
+  }
+  function closeConfirm(yes) {
+    $('confirm').hidden = true;
+    const f = confirmYes;
+    confirmYes = null;
+    if (yes && f) f();
+  }
+
+  // ---------- メニュー・ニックネーム ----------
   function toMenu(message) {
     $('menu-name').textContent = Q.save.getNickname();
     $('menu-message').textContent = message || '';
+    const n = Q.report.count();
+    $('btn-reports').hidden = n === 0;
+    $('btn-reports').textContent = '報告した問題（' + n + '件）';
     show('screen-menu');
   }
 
@@ -32,6 +52,65 @@ window.Quiz = window.Quiz || {};
     setTimeout(function () { input.focus(); }, 50);
   }
 
+  // ---------- 報告した問題の一覧 ----------
+  function toReports() {
+    const items = Q.report.list();
+    const ul = $('report-list');
+    ul.textContent = '';
+    items.forEach(function (r) {
+      const li = document.createElement('li');
+      li.className = 'report-item';
+      const head = document.createElement('span');
+      head.className = 'r-head';
+      head.textContent = r.id + '・' + Q.report.reasonLabel(r.reason);
+      const del = document.createElement('button');
+      del.type = 'button';
+      del.className = 'r-del';
+      del.textContent = '消す';
+      del.addEventListener('click', function () {
+        Q.report.remove(r.id);
+        toReports();
+      });
+      const qText = document.createElement('span');
+      qText.className = 'r-q';
+      qText.textContent = r.question;
+      li.appendChild(head);
+      li.appendChild(del);
+      li.appendChild(qText);
+      if (r.memo) {
+        const memo = document.createElement('span');
+        memo.className = 'r-memo';
+        memo.textContent = 'メモ：' + r.memo;
+        li.appendChild(memo);
+      }
+      ul.appendChild(li);
+    });
+    $('report-empty').hidden = items.length > 0;
+    $('btn-report-copy').hidden = items.length === 0;
+    $('btn-report-clear').hidden = items.length === 0;
+    $('report-copy-area').hidden = true;
+    $('report-copy-msg').textContent = '';
+    show('screen-reports');
+  }
+
+  async function copyReports() {
+    const text = Q.report.toText();
+    if (!text) return;
+    try {
+      await navigator.clipboard.writeText(text);
+      $('report-copy-msg').textContent = 'コピーしました。Claude Code に貼りつけてください。';
+    } catch (e) {
+      // 自動でコピーできないときは、文を出して選んでもらう
+      const area = $('report-copy-area');
+      area.value = text;
+      area.hidden = false;
+      area.focus();
+      area.select();
+      $('report-copy-msg').textContent = '自動でコピーできませんでした。上の文を長押し（PCは Ctrl＋C）でコピーしてください。';
+    }
+  }
+
+  // ---------- 起動 ----------
   async function load() {
     const tap = $('tap-start');
     tap.textContent = '読みこみ中…';
@@ -50,7 +129,6 @@ window.Quiz = window.Quiz || {};
   }
 
   function setup() {
-    $('test-banner').hidden = !ctx.testMode;
     const max = 10;
 
     // タイトル：最初のタップ（音を鳴らせるようになるのはこのあと。音は段階5で入れる）
@@ -67,7 +145,7 @@ window.Quiz = window.Quiz || {};
       const name = $('name-input').value.trim().replace(/\s+/g, ' ');
       if (!name) { $('name-error').textContent = 'ニックネームを入れてください。'; return; }
       if (name.length > limit) { $('name-error').textContent = limit + '文字までにしてください。'; return; }
-      if (!Q.save.setNickname(name)) { $('name-error').textContent = '保存できませんでした。ブラウザの設定を確かめてください。'; return; }
+      Q.save.setNickname(name);
       toMenu();
     });
 
@@ -77,6 +155,17 @@ window.Quiz = window.Quiz || {};
       if (msg) $('menu-message').textContent = msg;
     });
     $('btn-rename').addEventListener('click', toNameScreen);
+    $('btn-reports').addEventListener('click', toReports);
+
+    // 報告した問題の一覧
+    $('btn-report-copy').addEventListener('click', copyReports);
+    $('btn-report-clear').addEventListener('click', function () {
+      askConfirm('報告した問題を全部消しますか？（直してもらったあとに消してください）', '全部消す', function () {
+        Q.report.clearAll();
+        toReports();
+      }, '消さない');
+    });
+    $('btn-report-back').addEventListener('click', function () { toMenu(); });
 
     // 結果
     $('btn-again').addEventListener('click', function () {
@@ -84,6 +173,11 @@ window.Quiz = window.Quiz || {};
       if (msg) toMenu(msg);
     });
     $('btn-to-menu').addEventListener('click', function () { toMenu(); });
+
+    // 小窓
+    $('confirm-yes').addEventListener('click', function () { closeConfirm(true); });
+    $('confirm-no').addEventListener('click', function () { closeConfirm(false); });
+    Q.report.setupDialog();
 
     Q.game.init(ctx);
     load();

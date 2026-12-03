@@ -72,18 +72,6 @@ button { font-family: inherit; touch-action: manipulation; }
 .btn-big { min-height: 64px; font-size: 22px; }
 .btn-sub { background: transparent; color: var(--sub); font-weight: normal; }
 
-/* ===== テスト用の帯 ===== */
-.test-banner {
-  background: var(--bad);
-  color: #fff;
-  font-weight: bold;
-  text-align: center;
-  border-radius: 8px;
-  padding: 4px 8px;
-  margin-bottom: 8px;
-  font-size: 15px;
-}
-
 /* ===== タイトル ===== */
 .screen-title {
   min-height: calc(100dvh - 60px);
@@ -272,7 +260,7 @@ button { font-family: inherit; touch-action: manipulation; }
 .fb-explain { margin: 10px 0; padding: 10px 12px; background: #f6f2ea; border-radius: 10px; }
 .fb-points { width: 100%; border-collapse: collapse; margin: 6px 0 12px; font-size: 16px; }
 .fb-points td { padding: 2px 0; }
-.fb-points td.num { text-align: right; font-weight: bold; }
+.fb-points td.num { text-align: right; font-weight: bold; white-space: nowrap; padding-left: 8px; }
 .fb-points tr.total td { border-top: 1px solid var(--line); padding-top: 4px; font-size: 18px; }
 
 /* ===== 結果 ===== */
@@ -321,3 +309,56 @@ button { font-family: inherit; touch-action: manipulation; }
 }
 .confirm-text { margin: 0 0 14px; font-weight: bold; }
 .confirm-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+
+/* ===== 「この問題、変かも」 ===== */
+.menu-sub { display: grid; gap: 10px; }
+.btn-report {
+  margin-top: 10px;
+  min-height: 44px;
+  font-size: 16px;
+  font-weight: normal;
+  color: var(--sub);
+  background: transparent;
+}
+.btn-report.is-done { color: var(--good); border-color: #bfe3cd; }
+/* キーボードで隠れないよう、報告の小窓は上に寄せる */
+.report-back { align-items: flex-start; padding-top: calc(env(safe-area-inset-top, 0px) + 24px); overflow-y: auto; }
+.report-id { margin: -8px 0 10px; font-size: 14px; color: var(--sub); }
+.report-reasons { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
+.report-reason {
+  min-height: 52px;
+  padding: 6px 8px;
+  border: 2px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--ink);
+  font-size: 16px;
+  cursor: pointer;
+}
+.report-reason.is-on { border-color: var(--primary); background: #e6efff; font-weight: bold; }
+.report-memo-label { display: block; font-size: 15px; color: var(--sub); margin-bottom: 4px; }
+.report-memo { min-height: 64px; font-size: 16px; resize: vertical; }
+.report-list { list-style: none; padding: 0; margin: 12px 0; display: grid; gap: 8px; }
+.report-item {
+  background: var(--card);
+  border-radius: 10px;
+  padding: 10px 12px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 4px 8px;
+  align-items: start;
+}
+.report-item .r-head { font-weight: bold; font-size: 15px; }
+.report-item .r-q { grid-column: 1 / -1; font-size: 15px; color: var(--sub); }
+.report-item .r-memo { grid-column: 1 / -1; font-size: 15px; }
+.report-item .r-del {
+  min-height: 44px;
+  min-width: 56px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: transparent;
+  color: var(--sub);
+  font-size: 15px;
+  cursor: pointer;
+}
+.report-copy-area { font-size: 15px; margin-bottom: 4px; }
