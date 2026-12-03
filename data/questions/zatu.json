@@ -5324,6 +5324,1035 @@
       "timeSensitive": false,
       "asOf": "",
       "source": "https://www.etymonline.com/word/marathon ／ https://www.britannica.com/sports/marathon-race"
+    },
+    {
+      "id": "zatu-0259",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「とても大きい」という意味で使う「ジャンボ」。もとは何の名前？",
+      "choices": [
+        "19世紀に人気だったゾウの名前",
+        "大型飛行機の名前",
+        "アフリカの山の名前",
+        "巨人が出てくる物語の主人公"
+      ],
+      "answer": "19世紀に人気だったゾウの名前",
+      "hints": [],
+      "keypad": false,
+      "explanation": "ロンドンの動物園で人気だったゾウ「ジャンボ」がアメリカのサーカスに買われ、その大きさが大評判になったことから。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.etymonline.com/jp/word/jumbo ／ https://www.npr.org/2006/04/20/5294962/jumbos-big-adventure-popularizes-a-new-word"
+    },
+    {
+      "id": "zatu-0260",
+      "genre": "zatu",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "「ベビーカー」は和製英語。アメリカ英語では何と言う？",
+      "choices": [
+        "stroller",
+        "baby car",
+        "baby cart",
+        "kid wagon"
+      ],
+      "answer": "stroller",
+      "hints": [],
+      "keypad": false,
+      "explanation": "英語で baby car と言うと、子どもが乗って遊ぶおもちゃの車のように聞こえる。イギリスでは pushchair などと言う。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://eikaiwa.weblio.jp/column/knowledge/unnatural_english/baby-car-is-japlish ／ https://jp.berlitz.com/wm/06/0119.htm"
+    },
+    {
+      "id": "zatu-0261",
+      "genre": "zatu",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "「ノートパソコン」は、英語では何と言うのがふつう？",
+      "choices": [
+        "laptop",
+        "note PC",
+        "note computer",
+        "book PC"
+      ],
+      "answer": "laptop",
+      "hints": [],
+      "keypad": false,
+      "explanation": "lap は「ひざ」。ひざの上（lap＋top）で使えるパソコンという意味。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://eikaiwa.dmm.com/uknow/questions/36840 ／ https://www.weblio.jp/content/laptop"
+    },
+    {
+      "id": "zatu-0262",
+      "genre": "zatu",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "細長く切って揚げた「フライドポテト」。アメリカでは何と言う？",
+      "choices": [
+        "French fries",
+        "fried potatoes",
+        "potato sticks",
+        "potato fry"
+      ],
+      "answer": "French fries",
+      "hints": [],
+      "keypad": false,
+      "explanation": "フライドポテトは和製英語。イギリスでは chips と言う。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://eikaiwa.weblio.jp/column/knowledge/unnatural_english/fried-potato-is-japlish ／ https://delishkitchen.tv/articles/1055"
+    },
+    {
+      "id": "zatu-0263",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「シャープペンシル」は和製英語。アメリカ英語では何と言う？",
+      "choices": [
+        "mechanical pencil",
+        "sharp pencil",
+        "sharp pen",
+        "lead pen"
+      ],
+      "answer": "mechanical pencil",
+      "hints": [],
+      "keypad": false,
+      "explanation": "sharp pencil や sharp pen では、シャープペンシルの意味にならない。イギリスでは propelling pencil とも言う。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://jp.berlitz.com/wm/04/1025.htm ／ https://oggi.jp/6047026"
+    },
+    {
+      "id": "zatu-0264",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「シュークリーム」の「シュー」は、フランス語で何という意味？",
+      "choices": [
+        "キャベツ",
+        "くつ",
+        "雲",
+        "あわ"
+      ],
+      "answer": "キャベツ",
+      "hints": [],
+      "keypad": false,
+      "explanation": "焼いた生地の形がキャベツに似ていることから。フランス語では「シュー・ア・ラ・クレーム」、英語では cream puff と言う。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://oggi.jp/6464478 ／ https://macaro-ni.jp/34672"
+    },
+    {
+      "id": "zatu-0265",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「サインペン」は、もとはある文房具メーカーの商品名。どこの会社？",
+      "choices": [
+        "ぺんてる",
+        "パイロット",
+        "三菱鉛筆",
+        "ゼブラ"
+      ],
+      "answer": "ぺんてる",
+      "hints": [],
+      "keypad": false,
+      "explanation": "1963年に発売された水性ペン。商品名が広まり、今では水性ペンのよび名のようになっている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.itmedia.co.jp/business/spv/1704/24/news029.html ／ https://www.walkerplus.com/article/1127888"
+    },
+    {
+      "id": "zatu-0266",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "将棋の「王将」と「玉将」。ふつう、どう使い分ける？",
+      "choices": [
+        "格上の人が王将、格下の人が玉将",
+        "先手が王将、後手が玉将",
+        "王将のほうが強い動きをする",
+        "昔の将棋と今の将棋で名前がちがう"
+      ],
+      "answer": "格上の人が王将、格下の人が玉将",
+      "hints": [],
+      "keypad": false,
+      "explanation": "動きは同じ。上位の人が王将を使うのがならわしになっている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://news.allabout.co.jp/articles/o/72069/ ／ https://ja.wikibooks.org/wiki/%E5%B0%86%E6%A3%8B/%E5%B0%86%E6%A3%8B%E3%81%A8%E3%81%AF"
+    },
+    {
+      "id": "zatu-0267",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "歌舞伎で、全身黒い衣装を着た「黒衣（くろご）」。お客にとっては、どんなもの？",
+      "choices": [
+        "見えないもの、という約束",
+        "悪役のしるし",
+        "幽霊の役",
+        "いちばん位の高い役者"
+      ],
+      "answer": "見えないもの、という約束",
+      "hints": [],
+      "keypad": false,
+      "explanation": "役者に小道具を渡したりする裏方。雪の場面では白、海の場面では青の衣装になることもある。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://allabout.co.jp/gm/gc/427074 ／ https://www.mlit.go.jp/tagengo-db/en/H30-00448.html"
+    },
+    {
+      "id": "zatu-0268",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "ハリネズミの背中の針は、もとは何が変化したもの？",
+      "choices": [
+        "毛",
+        "うろこ",
+        "つめ",
+        "骨"
+      ],
+      "answer": "毛",
+      "hints": [],
+      "keypad": false,
+      "explanation": "毛と同じケラチンというたんぱく質でできていて、中は空洞になっている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.howitworksdaily.com/what-are-hedgehog-spines-made-of/ ／ https://www.wildlifeonline.me.uk/animals/article/european-hedgehog-size-appearance"
+    },
+    {
+      "id": "zatu-0269",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "アリクイの口の中にないものは？",
+      "choices": [
+        "歯",
+        "舌",
+        "だ液",
+        "のど"
+      ],
+      "answer": "歯",
+      "hints": [],
+      "keypad": false,
+      "explanation": "歯がなく、長くねばねばした舌で、アリやシロアリをなめとって食べる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.britannica.com/animal/anteater ／ https://honcierge.jp/articles/shelf_story/6101"
+    },
+    {
+      "id": "zatu-0270",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "遺伝子の研究で、クジラにいちばん近いなかまとされる動物は？",
+      "choices": [
+        "カバ",
+        "ゾウ",
+        "ウマ",
+        "サイ"
+      ],
+      "answer": "カバ",
+      "hints": [],
+      "keypad": false,
+      "explanation": "クジラはウシやカバと同じなかま（鯨偶蹄目）で、今いる動物ではカバがいちばん近いと考えられている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.cbsnews.com/news/study-hippos-whales-related ／ https://rom.on.ca/fr/node/23913"
+    },
+    {
+      "id": "zatu-0271",
+      "genre": "zatu",
+      "level": 2,
+      "type": "input",
+      "style": "hint",
+      "question": "この動物は何？",
+      "choices": [],
+      "answer": [
+        "オランウータン"
+      ],
+      "hints": [
+        "東南アジアの島の森にすむ",
+        "長い腕と、オレンジがかった茶色の毛",
+        "名前はマレー語で「森の人」という意味"
+      ],
+      "keypad": false,
+      "explanation": "名前はマレー語の orang（人）と hutan（森）から。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.dictionary.com/browse/orangutan ／ https://theconversation.com/orangutans-gibbons-and-mr-sooty-what-the-origins-of-words-in-southest-asia-tell-us-about-our-long-relationships-with-animals-165175"
+    },
+    {
+      "id": "zatu-0272",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "コウテイペンギン。冬の南極で卵を温めるのは？",
+      "choices": [
+        "オス",
+        "メス",
+        "オスとメスが交代で",
+        "群れの若いペンギン"
+      ],
+      "answer": "オス",
+      "hints": [],
+      "keypad": false,
+      "explanation": "メスが産んだ卵をオスが足の上にのせ、おなかの皮でおおって温める。そのあいだ、オスは何も食べずに過ごす。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.nipr.ac.jp/science-museum/archive/special/ouchi/kikaku2019SMMR/pdf/manabou18.pdf ／ https://www.whoi.edu/?p=530386"
+    },
+    {
+      "id": "zatu-0273",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "ふだん食べているウニの身は、体のどの部分？",
+      "choices": [
+        "卵巣や精巣（生殖巣）",
+        "胃",
+        "筋肉",
+        "肝臓"
+      ],
+      "answer": "卵巣や精巣（生殖巣）",
+      "hints": [],
+      "keypad": false,
+      "explanation": "体の中の消化管のまわりにある生殖巣を食べている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.seto.kyoto-u.ac.jp/shirahama_aqua/wp-content/uploads/2023/03/uni-no-karada.pdf ／ https://fish-exp.pref.shizuoka.jp/03research/bull_pdf/46/bull46_023-031.pdf"
+    },
+    {
+      "id": "zatu-0274",
+      "genre": "zatu",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "タヌキは、何のなかま？",
+      "choices": [
+        "イヌ",
+        "ネコ",
+        "アライグマ",
+        "イタチ"
+      ],
+      "answer": "イヌ",
+      "hints": [],
+      "keypad": false,
+      "explanation": "イヌ科タヌキ属。見た目の似ているアライグマはアライグマ科、アナグマはイタチ科。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.env.go.jp/guide/info/ecojin/quiz/20210519.html ／ https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/raccoon-racc_manual-files-miwakekata"
+    },
+    {
+      "id": "zatu-0275",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "ヒト以外で、世界でいちばん北にすむサルは？",
+      "choices": [
+        "ニホンザル",
+        "アカゲザル",
+        "キンシコウ",
+        "バーバリーマカク"
+      ],
+      "answer": "ニホンザル",
+      "hints": [],
+      "keypad": false,
+      "explanation": "北のはしは青森県の下北半島。「下北半島のサルおよびサル生息北限地」として天然記念物になっている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kinen_tennen_1_04.html ／ https://online.bunka.go.jp/db/heritages/detail/209430"
+    },
+    {
+      "id": "zatu-0276",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "カピバラは、何のなかまで世界最大の動物？",
+      "choices": [
+        "げっ歯類（ネズミやリスのなかま）",
+        "ブタのなかま",
+        "有袋類（カンガルーのなかま）",
+        "ウサギのなかま"
+      ],
+      "answer": "げっ歯類（ネズミやリスのなかま）",
+      "hints": [],
+      "keypad": false,
+      "explanation": "南アメリカの水辺にすむ。今いるげっ歯類の中でいちばん大きい。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.britannica.com/animal/capybara ／ https://www.nationalgeographic.com/animals/mammals/facts/capybara"
+    },
+    {
+      "id": "zatu-0277",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "足にしま模様のあるアフリカの動物「オカピ」。何のなかま？",
+      "choices": [
+        "キリン",
+        "シマウマ",
+        "ウマ",
+        "シカ"
+      ],
+      "answer": "キリン",
+      "hints": [],
+      "keypad": false,
+      "explanation": "見つかった当初はシマウマのなかまと考えられていたが、キリンのなかまだとわかった。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.britannica.com/animal/okapi ／ https://karapaia.com/?p=3941"
+    },
+    {
+      "id": "zatu-0278",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "common",
+      "question": "「トマト」「ジャガイモ」「ピーマン」の共通点は？",
+      "choices": [
+        "ナス科の植物",
+        "ウリ科の植物",
+        "アブラナ科の植物",
+        "アジア生まれの野菜"
+      ],
+      "answer": "ナス科の植物",
+      "hints": [],
+      "keypad": false,
+      "explanation": "どれもナスのなかま。同じ科なので、同じ畑で続けて育てると病気が出やすい。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.honda.co.jp/tiller/yasai/howto/planning/family/ ／ https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000082078.html"
+    },
+    {
+      "id": "zatu-0279",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "のり巻きに入れる「かんぴょう」は、何の植物の実？",
+      "choices": [
+        "ユウガオ",
+        "ヘチマ",
+        "カボチャ",
+        "トウガン"
+      ],
+      "answer": "ユウガオ",
+      "hints": [],
+      "keypad": false,
+      "explanation": "ユウガオの実を細長くむいて干したもの。ほとんどが栃木県で作られている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://alic.go.jp/koho/kikaku03_001182.html ／ https://www.nippon.com/ja/japan-topics/c15345/"
+    },
+    {
+      "id": "zatu-0280",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "こんにゃくの原料は？",
+      "choices": [
+        "こんにゃく芋（サトイモのなかま）",
+        "海藻",
+        "大豆",
+        "くず（植物の根）"
+      ],
+      "answer": "こんにゃく芋（サトイモのなかま）",
+      "hints": [],
+      "keypad": false,
+      "explanation": "サトイモ科の植物の芋を粉にして、水と固める材料を加えて作る。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.jetro.go.jp/agriportal/pickup/konjac.html ／ https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/bunrui/nousan-kakou.html"
+    },
+    {
+      "id": "zatu-0281",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "春雨は、おもに何から作られる？",
+      "choices": [
+        "でんぷん",
+        "米粉",
+        "小麦粉",
+        "こんにゃく"
+      ],
+      "answer": "でんぷん",
+      "hints": [],
+      "keypad": false,
+      "explanation": "緑豆や、じゃがいも・さつまいもなどのでんぷんで作る。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://furunavi.jp/discovery/?p=12250 ／ https://alic.go.jp/joho-s/joho08_000109.html"
+    },
+    {
+      "id": "zatu-0282",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "お麩のおもな原料は？",
+      "choices": [
+        "小麦（のたんぱく質）",
+        "米",
+        "大豆",
+        "卵の白身"
+      ],
+      "answer": "小麦（のたんぱく質）",
+      "hints": [],
+      "keypad": false,
+      "explanation": "小麦粉を練って水で洗うと残るグルテン（小麦のたんぱく質）から作る。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/bunrui/kokurui.html ／ https://www.nippon.com/ja/japan-topics/c15301/"
+    },
+    {
+      "id": "zatu-0283",
+      "genre": "zatu",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "高級な珍味「からすみ」は、もともと何という魚の卵巣？（カタカナで）",
+      "choices": [],
+      "answer": [
+        "ボラ",
+        "鯔"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "卵巣を塩漬けにして干したもの。形が中国の墨「唐墨（からすみ）」に似ていることから名づけられたといわれる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://kotobank.jp/word/%E3%81%8B%E3%82%89%E3%81%99%E3%81%BF ／ https://www.maff.go.jp/j/shokusan/gi_act/register/0132/pdf/0132_register.pdf"
+    },
+    {
+      "id": "zatu-0284",
+      "genre": "zatu",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "しらす干しの「しらす」は、おもに何の魚の子ども？",
+      "choices": [
+        "イワシ",
+        "アジ",
+        "サバ",
+        "サンマ"
+      ],
+      "answer": "イワシ",
+      "hints": [],
+      "keypad": false,
+      "explanation": "カタクチイワシやマイワシなどの、生まれて1〜2か月ほどの子ども。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.nippon.com/ja/japan-topics/c15331/ ／ https://www.pref.kanagawa.jp/docs/mx7/cnt/f430693/zukan-shirasu.html"
+    },
+    {
+      "id": "zatu-0285",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "今売られている「片栗粉」のおもな原料は？",
+      "choices": [
+        "じゃがいも",
+        "カタクリ",
+        "とうもろこし",
+        "米"
+      ],
+      "answer": "じゃがいも",
+      "hints": [],
+      "keypad": false,
+      "explanation": "もとはカタクリという植物の球根から作っていたが、少ししかとれないため、じゃがいものでんぷんに変わった。名前はそのまま残った。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://alic.go.jp/koho/kikaku03_001461.html ／ https://delishkitchen.tv/articles/1011"
+    },
+    {
+      "id": "zatu-0286",
+      "genre": "zatu",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "高級食材「キャビア」は、何という魚の卵？（カタカナで）",
+      "choices": [],
+      "answer": [
+        "チョウザメ"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "名前に「サメ」がつくが、サメのなかまではない。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://macaro-ni.jp/59593 ／ https://getnavi.jp/book/350778/"
+    },
+    {
+      "id": "zatu-0287",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "果物の「ドラゴンフルーツ」は、何の植物の実？",
+      "choices": [
+        "サボテン",
+        "ヤシ",
+        "ラン",
+        "バナナ"
+      ],
+      "answer": "サボテン",
+      "hints": [],
+      "keypad": false,
+      "explanation": "中南米生まれのサボテンのなかま。夜に花が咲く。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://botanic.jp/plants-ta/drafru.htm ／ https://agri.mynavi.jp/2020_05_07_117551/"
+    },
+    {
+      "id": "zatu-0288",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "スパイスの「シナモン」は、木のどの部分？",
+      "choices": [
+        "樹皮",
+        "根",
+        "種",
+        "葉"
+      ],
+      "answer": "樹皮",
+      "hints": [],
+      "keypad": false,
+      "explanation": "クスノキ科の木の皮をはいで乾かしたもの。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://delishkitchen.tv/articles/492 ／ https://www.ejim.mhlw.go.jp/pro/overseas/c04/12.html"
+    },
+    {
+      "id": "zatu-0289",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "ウインナーソーセージの「ウインナー」は、どこの都市の名前から？",
+      "choices": [
+        "ウィーン",
+        "ベルリン",
+        "ミュンヘン",
+        "ハンブルク"
+      ],
+      "answer": "ウィーン",
+      "hints": [],
+      "keypad": false,
+      "explanation": "ドイツ語の Wiener は「ウィーンの」という意味。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.wien.info/ja/%E3%82%B0%E3%83%AB%E3%83%A1/%E3%82%A6%E3%82%A3%E3%83%BC%E3%83%B3%E6%96%99%E7%90%86/%E3%82%A6%E3%82%A3%E3%83%BC%E3%83%B3%E3%81%AE%E3%82%BD%E3%83%BC%E3%82%BB%E3%83%BC%E3%82%B8%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89-348112 ／ https://delishkitchen.tv/articles/2533"
+    },
+    {
+      "id": "zatu-0290",
+      "genre": "zatu",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "パスタの「ボロネーゼ」。どんな意味？",
+      "choices": [
+        "ボローニャ風",
+        "肉たっぷり",
+        "おばあちゃんの味",
+        "トマト煮"
+      ],
+      "answer": "ボローニャ風",
+      "hints": [],
+      "keypad": false,
+      "explanation": "イタリアの都市ボローニャ風の、肉の煮こみソース（ラグー）のこと。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://delishkitchen.tv/articles/147 ／ https://ja.wikibooks.org/wiki/%E6%96%99%E7%90%86%E6%9C%AC/%E3%83%9C%E3%83%AD%E3%83%8D%E3%83%BC%E3%82%BC"
+    },
+    {
+      "id": "zatu-0291",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "回転ずしの1号店ができたのは、どこ？",
+      "choices": [
+        "大阪府",
+        "東京都",
+        "北海道",
+        "福岡県"
+      ],
+      "answer": "大阪府",
+      "hints": [],
+      "keypad": false,
+      "explanation": "1958年、今の東大阪市に開店。ビール工場のベルトコンベアを見て思いついたといわれる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://gendai.media/articles/-/76839 ／ https://j-net21.smrj.go.jp/special/expo1970/20231113.html"
+    },
+    {
+      "id": "zatu-0292",
+      "genre": "zatu",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "囲碁で、先に石を打つのはどちらの色？",
+      "choices": [
+        "黒",
+        "白",
+        "じゃんけんで勝ったほうが選んだ色",
+        "どちらでもよい"
+      ],
+      "answer": "黒",
+      "hints": [],
+      "keypad": false,
+      "explanation": "黒と白が交互に打つ。先に打つのは黒と決まっている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://ja.wikibooks.org/wiki/%E5%9B%B2%E7%A2%81/%E5%9B%B2%E7%A2%81%E3%81%A8%E3%81%AF ／ https://kotobank.jp/word/碁"
+    },
+    {
+      "id": "zatu-0293",
+      "genre": "zatu",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "チェスの駒は、2人分合わせて全部で何個？（数字で）",
+      "choices": [],
+      "answer": [
+        "32"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "1人16個。キング1、クイーン1、ルーク2、ビショップ2、ナイト2、ポーン8。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.chessworld.net/how-many-pieces-are-in-a-chess-set.asp ／ https://en.wikipedia.org/wiki/Chess_set"
+    },
+    {
+      "id": "zatu-0294",
+      "genre": "zatu",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "今の卓球のルールで、1ゲームは何点先取？（数字で）",
+      "choices": [],
+      "answer": [
+        "11"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "2001年に21点制から11点制に変わった。10対10になったら、2点差がつくまで続く。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.megaspin.net/articles/31/it-s-official-7-sets-11-points-2-serves ／ https://www.sportcal.com/?p=10844"
+    },
+    {
+      "id": "zatu-0295",
+      "genre": "zatu",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "今のバドミントンのルールで、1ゲームは何点先取？（数字で）",
+      "choices": [],
+      "answer": [
+        "21"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "2006年から、サーブ権がなくても点が入る「ラリーポイント制」の21点になった。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://en.wikipedia.org/wiki/Scoring_system_development_of_badminton ／ https://tokaigakuin-u.repo.nii.ac.jp/record/1930/files/KJ00008412139.pdf"
+    },
+    {
+      "id": "zatu-0296",
+      "genre": "zatu",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "日本の都道府県で、海に面していないのはいくつ？（数字で）",
+      "choices": [],
+      "answer": [
+        "8"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "栃木・群馬・埼玉・山梨・長野・岐阜・滋賀・奈良の8県。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://news.mynavi.jp/article/20240216-2862088/ ／ https://yomuno.jp/posts/144348"
+    },
+    {
+      "id": "zatu-0297",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "国旗が正方形の国は、スイスともう1つはどこ？",
+      "choices": [
+        "バチカン",
+        "モナコ",
+        "デンマーク",
+        "ネパール"
+      ],
+      "answer": "バチカン",
+      "hints": [],
+      "keypad": false,
+      "explanation": "世界の国旗はほとんどが長方形。正方形とされているのはスイスとバチカンの2か国。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.myswitzerland.com/ja/planning/about-switzerland/general-facts/facts-about-switzerland/swiss-flag/ ／ https://en.wikipedia.org/wiki/List_of_national_flags_by_design"
+    },
+    {
+      "id": "zatu-0298",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "国旗が四角形ではない、ただ1つの国は？",
+      "choices": [
+        "ネパール",
+        "ブータン",
+        "スリランカ",
+        "モンゴル"
+      ],
+      "answer": "ネパール",
+      "hints": [],
+      "keypad": false,
+      "explanation": "三角形の旗を上下に2つ重ねたような形。月と太陽がえがかれている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.britannica.com/one-good-fact/what-country-does-not-have-a-rectangular-flag ／ https://www.cnn.co.jp/fringe/35227632.html"
+    },
+    {
+      "id": "zatu-0299",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "国名「アルゼンチン」のもとになったラテン語 argentum の意味は？",
+      "choices": [
+        "銀",
+        "金",
+        "南",
+        "川"
+      ],
+      "answer": "銀",
+      "hints": [],
+      "keypad": false,
+      "explanation": "この地に銀がたくさんあると考えられたことから。近くを流れるラ・プラタ川の名前も「銀の川」という意味。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://en.wikipedia.org/wiki/Name_of_Argentina ／ https://cnnespanol.cnn.com/2023/06/06/cual-es-argentina-origen-nombre-orix"
+    },
+    {
+      "id": "zatu-0300",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "中米の国「コスタリカ」。スペイン語でどんな意味？",
+      "choices": [
+        "豊かな海岸",
+        "美しい山",
+        "小さな国",
+        "緑の森"
+      ],
+      "answer": "豊かな海岸",
+      "hints": [],
+      "keypad": false,
+      "explanation": "Costa は「海岸」、Rica は「豊かな」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.weblio.jp/content/%E3%82%B3%E3%82%B9%E3%82%BF%E3%83%AA%E3%82%AB ／ https://kotobank.jp/word/コスタリカ"
+    },
+    {
+      "id": "zatu-0301",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "国名「ニュージーランド」の「ジーランド」は、どこの国の地名から？",
+      "choices": [
+        "オランダ",
+        "デンマーク",
+        "イギリス",
+        "ドイツ"
+      ],
+      "answer": "オランダ",
+      "hints": [],
+      "keypad": false,
+      "explanation": "17世紀にオランダ人が、自国のゼーラント州にちなんで「新しいゼーラント」と名づけ、それが英語になった。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://teara.govt.nz/mi/node/20574 ／ https://www.history.com/news/whats-new-about-new-zealand"
+    },
+    {
+      "id": "zatu-0302",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "日本のいちばん東にある島は？",
+      "choices": [
+        "南鳥島",
+        "沖ノ鳥島",
+        "与那国島",
+        "父島"
+      ],
+      "answer": "南鳥島",
+      "hints": [],
+      "keypad": false,
+      "explanation": "東京都小笠原村に属する、サンゴ礁でできた小さな島。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/6698_031105_okinotori_minamitori_websitekaisetu ／ https://www.data.jma.go.jp/tokyo/shosai/chiiki/kikouhenka/html/other/minamitorishima.pdf"
+    },
+    {
+      "id": "zatu-0303",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "日本のいちばん南にある島は？",
+      "choices": [
+        "沖ノ鳥島",
+        "南鳥島",
+        "波照間島",
+        "与那国島"
+      ],
+      "answer": "沖ノ鳥島",
+      "hints": [],
+      "keypad": false,
+      "explanation": "東京都小笠原村に属する。人は住んでいない。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/6698_031105_okinotori_minamitori_websitekaisetu ／ https://www.nippon.com/ja/japan-data/h00668/"
+    },
+    {
+      "id": "zatu-0304",
+      "genre": "zatu",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "日本でいちばん深い湖は？（秋田県にある）",
+      "choices": [],
+      "answer": [
+        "田沢湖",
+        "たざわこ"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "深さは423.4m。東京タワー（333m）がすっぽり入る深さ。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.mlit.go.jp/tagengo-db/R1-02059.html ／ https://www.city.semboku.akita.jp/sightseeing/travel/nature/index.html"
+    },
+    {
+      "id": "zatu-0305",
+      "genre": "zatu",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "大陸をのぞいて、世界でいちばん大きい島は？",
+      "choices": [],
+      "answer": [
+        "グリーンランド"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "面積は200万km²以上。デンマークに属する自治領。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.britannica.com/place/Greenland ／ https://um.dk/japan/ja/info-about-denmark/greenland_site/"
+    },
+    {
+      "id": "zatu-0306",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「サハラ砂漠」の「サハラ」は、アラビア語でどんな意味？",
+      "choices": [
+        "砂漠（荒れた土地）",
+        "太陽",
+        "南の土地",
+        "大きな海"
+      ],
+      "answer": "砂漠（荒れた土地）",
+      "hints": [],
+      "keypad": false,
+      "explanation": "つまり「サハラ砂漠」は「砂漠砂漠」のような名前になっている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://kotobank.jp/word/サハラ砂漠 ／ https://www.etymonline.com/word/Sahara"
+    },
+    {
+      "id": "zatu-0307",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "ロンドンの「ビッグ・ベン」。もともとは何の名前？",
+      "choices": [
+        "時計塔の中の大きな鐘",
+        "時計塔そのもの",
+        "時計の長い針",
+        "時計を作った職人"
+      ],
+      "answer": "時計塔の中の大きな鐘",
+      "hints": [],
+      "keypad": false,
+      "explanation": "塔の正式な名前は「エリザベス・タワー」（2012年に今の名前になった）。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.britannica.com/topic/Big-Ben-clock-London ／ https://virtualtours-assets.parliament.uk/elizabeth-tower/index.html"
+    },
+    {
+      "id": "zatu-0308",
+      "genre": "zatu",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "インドの「タージ・マハル」は、何として建てられた？",
+      "choices": [
+        "亡くなった妃のお墓",
+        "王の宮殿",
+        "王の城",
+        "市場"
+      ],
+      "answer": "亡くなった妃のお墓",
+      "hints": [],
+      "keypad": false,
+      "explanation": "ムガル帝国の皇帝シャー・ジャハーンが、亡くなった妃ムムターズ・マハルのために建てた。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://y-history.net/appendix/wh0804-019.html ／ https://www.nationalgeographic.com/history/history-magazine/article/a-husbands-love-built-the-taj-mahal-but-cost-him-an-empire"
     }
   ]
 }
