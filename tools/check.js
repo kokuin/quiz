@@ -50,6 +50,7 @@
   function renderAll() {
     renderSummary();
     renderErrors();
+    renderSimilar();
     renderList();
     renderOut();
   }
@@ -93,6 +94,20 @@
     const ul = $('error-list');
     ul.textContent = '';
     withErrors.forEach(function (p) { ul.appendChild(el('li', 'err', p.id + '：' + p.errors.join('／'))); });
+  }
+
+  function renderSimilar() {
+    const pairs = Q.similar.find(state.questions);
+    $('similar-count').textContent = pairs.length ? pairs.length + ' 組あります。' : '似ている問題はありません。';
+    const ul = $('similar-list');
+    ul.textContent = '';
+    pairs.forEach(function (p) {
+      const li = el('li');
+      li.appendChild(el('p', 'sim-reason', p.reason + '（似ている度合い ' + p.like + '%）'));
+      li.appendChild(el('p', null, p.a.id + '：' + p.a.question));
+      li.appendChild(el('p', null, p.b.id + '：' + p.b.question));
+      ul.appendChild(li);
+    });
   }
 
   function renderList() {

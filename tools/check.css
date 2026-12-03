@@ -110,3 +110,9 @@ table.sum td.num { text-align: right; }
   z-index: 10;
 }
 .toast[hidden] { display: none; }
+
+/* 似ている問題 */
+.similar-list { list-style: none; padding: 0; margin: 0; }
+.similar-list li { border: 1px solid #ddd; border-radius: 8px; padding: 8px 12px; margin: 8px 0; background: #fff; }
+.similar-list p { margin: 4px 0; }
+.sim-reason { font-weight: bold; color: #b3541e; }
