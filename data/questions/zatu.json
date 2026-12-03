@@ -577,6 +577,627 @@
       "timeSensitive": false,
       "asOf": "",
       "source": "国語辞典の「ハンバーグ」の項"
+    },
+    {
+      "id": "zatu-0029",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「シャボン玉」の「シャボン」の意味は？",
+      "choices": [
+        "石けん",
+        "泡",
+        "空気",
+        "虹"
+      ],
+      "answer": "石けん",
+      "hints": [],
+      "keypad": false,
+      "explanation": "ポルトガル語で石けんのこと。石けん水をふくらませて作る玉なので「シャボン玉」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「シャボン」の項"
+    },
+    {
+      "id": "zatu-0030",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "野菜の「カボチャ」という名前は、どこの国の名前から来た？",
+      "choices": [
+        "カンボジア",
+        "ベトナム",
+        "タイ",
+        "フィリピン"
+      ],
+      "answer": "カンボジア",
+      "hints": [],
+      "keypad": false,
+      "explanation": "戦国時代に、ポルトガルの船がカンボジアから運んできたことから、こう呼ばれるようになった。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「カボチャ」の項"
+    },
+    {
+      "id": "zatu-0031",
+      "genre": "zatu",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "「ワイシャツ」の「ワイ」は、もともと何？",
+      "choices": [
+        "英語の「ホワイト（白）」",
+        "えりの形が「Y」の字に似ているから",
+        "英語の「ワイド（広い）」",
+        "最初に作った店の名前"
+      ],
+      "answer": "英語の「ホワイト（白）」",
+      "hints": [],
+      "keypad": false,
+      "explanation": "英語の「ホワイトシャツ（白いシャツ）」が「ワイシャツ」と聞こえたことから。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「ワイシャツ」の項"
+    },
+    {
+      "id": "zatu-0032",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "カード遊びの「トランプ」。英語の「トランプ（trump）」のもともとの意味は？",
+      "choices": [
+        "切り札",
+        "カード",
+        "遊び",
+        "王様"
+      ],
+      "answer": "切り札",
+      "hints": [],
+      "keypad": false,
+      "explanation": "英語ではカードそのものは「プレイング・カード」という。遊んでいるときの「切り札！」という言葉を、カードの名前とまちがえたといわれる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "英和辞典の「trump」の項、国語辞典の「トランプ」の項"
+    },
+    {
+      "id": "zatu-0033",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "乳酸菌飲料「ヤクルト」の名前は、ある言語で「ヨーグルト」を意味する言葉から。何語？",
+      "choices": [
+        "エスペラント語",
+        "ラテン語",
+        "ギリシャ語",
+        "スワヒリ語"
+      ],
+      "answer": "エスペラント語",
+      "hints": [],
+      "keypad": false,
+      "explanation": "エスペラント語でヨーグルトを意味する「ヤフルト」から作った名前。エスペラント語は、世界の人が使えるように作られた言語。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "ヤクルト本社の案内（商品名の由来）"
+    },
+    {
+      "id": "zatu-0034",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "飲み物「カルピス」の名前の「カル」は何から来ている？",
+      "choices": [
+        "カルシウム",
+        "開発した人の名前",
+        "「軽い」という言葉",
+        "カルタ"
+      ],
+      "answer": "カルシウム",
+      "hints": [],
+      "keypad": false,
+      "explanation": "「カルシウム」の「カル」と、サンスクリット語で味の段階を表す言葉「サルピス」の「ピス」を合わせた名前。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "アサヒ飲料の案内（カルピスの名前の由来）"
+    },
+    {
+      "id": "zatu-0035",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "菓子メーカー「グリコ」の名前の由来になった、カキ（貝）に多くふくまれる栄養素は？",
+      "choices": [
+        "グリコーゲン",
+        "グルコース",
+        "グルタミン酸",
+        "グリシン"
+      ],
+      "answer": "グリコーゲン",
+      "hints": [],
+      "keypad": false,
+      "explanation": "創業者が、カキの煮汁にふくまれるグリコーゲンを入れたキャラメルを売り出したことから。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "江崎グリコの会社案内（社名の由来）"
+    },
+    {
+      "id": "zatu-0036",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "菓子メーカー「ロッテ」の社名の由来は？",
+      "choices": [
+        "ゲーテの小説に出てくる女性の名前",
+        "創業者のふるさとの町の名前",
+        "ドイツ語で「おいしい」という意味",
+        "最初に作ったガムの名前"
+      ],
+      "answer": "ゲーテの小説に出てくる女性の名前",
+      "hints": [],
+      "keypad": false,
+      "explanation": "ゲーテの小説『若きウェルテルの悩み』に出てくる「シャルロッテ」から。みんなに愛されるようにと名づけられた。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "ロッテの会社案内（社名の由来）"
+    },
+    {
+      "id": "zatu-0037",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "長さの単位「1マイル」は、およそ何キロメートル？",
+      "choices": [
+        "約1.6キロメートル",
+        "約1.2キロメートル",
+        "約2.0キロメートル",
+        "約1.0キロメートル"
+      ],
+      "answer": "約1.6キロメートル",
+      "hints": [],
+      "keypad": false,
+      "explanation": "1マイルは1609.344メートル。アメリカやイギリスでは、道路の距離などにいまも使われている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「マイル」の項、計量の単位の資料"
+    },
+    {
+      "id": "zatu-0038",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "カモノハシは哺乳類だが、ほかの多くの哺乳類とちがうところがある。それは？",
+      "choices": [
+        "卵を産む",
+        "えらで呼吸する",
+        "羽が生えている",
+        "一生、乳を飲まない"
+      ],
+      "answer": "卵を産む",
+      "hints": [],
+      "keypad": false,
+      "explanation": "カモノハシは卵を産む哺乳類。生まれた子どもは、母親の乳を飲んで育つ。ハリモグラも卵を産む。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "動物図鑑の「カモノハシ」の項"
+    },
+    {
+      "id": "zatu-0039",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "後ろ向きに飛ぶことができる鳥は？",
+      "choices": [
+        "ハチドリ",
+        "ツバメ",
+        "スズメ",
+        "ヒバリ"
+      ],
+      "answer": "ハチドリ",
+      "hints": [],
+      "keypad": false,
+      "explanation": "ハチドリは羽をとても速く動かして、空中で止まったり後ろに下がったりできる。花の前にとどまって蜜を吸う。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "鳥類図鑑の「ハチドリ」の項"
+    },
+    {
+      "id": "zatu-0040",
+      "genre": "zatu",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "今いる鳥の中で、いちばん大きな卵を産むのは？",
+      "choices": [
+        "ダチョウ",
+        "エミュー",
+        "コウテイペンギン",
+        "ハクチョウ"
+      ],
+      "answer": "ダチョウ",
+      "hints": [],
+      "keypad": false,
+      "explanation": "ダチョウの卵は、重さが1.5キログラム前後にもなり、ニワトリの卵の20〜30個分ほど。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "鳥類図鑑の「ダチョウ」の項"
+    },
+    {
+      "id": "zatu-0041",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "白く見えるホッキョクグマ。毛の下の皮ふは何色？",
+      "choices": [
+        "黒",
+        "白",
+        "ピンク",
+        "黄色"
+      ],
+      "answer": "黒",
+      "hints": [],
+      "keypad": false,
+      "explanation": "皮ふは黒く、毛には色がない（すき通っている）。光がはね返って、毛が白く見える。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "動物図鑑の「ホッキョクグマ」の項"
+    },
+    {
+      "id": "zatu-0042",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "ラクダの背中のこぶの中に入っているのは、おもに何？",
+      "choices": [
+        "脂肪",
+        "水",
+        "筋肉",
+        "空気"
+      ],
+      "answer": "脂肪",
+      "hints": [],
+      "keypad": false,
+      "explanation": "こぶには脂肪がたくわえられていて、えさが少ないときの栄養になる。水が入っているわけではない。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "動物図鑑の「ラクダ」の項"
+    },
+    {
+      "id": "zatu-0043",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "サケの身は赤っぽい色をしているが、魚の分け方では？",
+      "choices": [
+        "白身魚（赤い色は、えさの色素によるもの）",
+        "赤身魚（赤い色は、血の成分によるもの）",
+        "赤身魚（赤い色は、筋肉の成分によるもの）",
+        "どちらにも入らない"
+      ],
+      "answer": "白身魚（赤い色は、えさの色素によるもの）",
+      "hints": [],
+      "keypad": false,
+      "explanation": "サケは白身魚。身の赤い色は、えさのエビやオキアミにふくまれる「アスタキサンチン」という色素による。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "魚の事典の「サケ」の項"
+    },
+    {
+      "id": "zatu-0044",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "ケチャップで味つけしたスパゲッティ「ナポリタン」が生まれた国は？",
+      "choices": [
+        "日本",
+        "イタリア",
+        "アメリカ",
+        "フランス"
+      ],
+      "answer": "日本",
+      "hints": [],
+      "keypad": false,
+      "explanation": "名前はイタリアの都市ナポリから取っているが、日本で生まれた料理。イタリアにはもともとない。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "食の事典の「ナポリタン」の項"
+    },
+    {
+      "id": "zatu-0045",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "パプリカとピーマンの関係は？",
+      "choices": [
+        "同じ種類の植物（トウガラシのなかま）",
+        "パプリカはピーマンを品種改良した別の科の植物",
+        "まったく別の種類の植物",
+        "ピーマンはパプリカの若い葉"
+      ],
+      "answer": "同じ種類の植物（トウガラシのなかま）",
+      "hints": [],
+      "keypad": false,
+      "explanation": "どちらもトウガラシと同じ種類の植物。肉厚で甘い大きな品種がパプリカと呼ばれる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "野菜の事典の「パプリカ」「ピーマン」の項"
+    },
+    {
+      "id": "zatu-0046",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "common",
+      "question": "キャベツ、ブロッコリー、カリフラワー、ケールに共通するのは？",
+      "choices": [
+        "もとは同じ1種類の植物から作られた",
+        "すべてナス科の植物",
+        "すべて日本で生まれた野菜",
+        "すべて根を食べる野菜"
+      ],
+      "answer": "もとは同じ1種類の植物から作られた",
+      "hints": [],
+      "keypad": false,
+      "explanation": "どれも、ヨーロッパの海岸に生えていた同じ種類の植物から、葉や花のつぼみなどを食べるように品種改良されたもの。アブラナ科。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "野菜の事典の「キャベツ」の項"
+    },
+    {
+      "id": "zatu-0047",
+      "genre": "zatu",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "カニの身のように見える「カニかまぼこ」の、おもな原料は？",
+      "choices": [
+        "魚のすり身",
+        "カニのむき身",
+        "大豆",
+        "小麦粉"
+      ],
+      "answer": "魚のすり身",
+      "hints": [],
+      "keypad": false,
+      "explanation": "スケトウダラなどの白身魚のすり身に、カニの風味と色をつけて作る。日本で生まれ、世界中で食べられている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "食の事典の「カニかまぼこ」の項"
+    },
+    {
+      "id": "zatu-0048",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "お菓子の「マシュマロ」の名前の由来は？",
+      "choices": [
+        "昔、原料に使っていた植物の名前",
+        "最初に作った人の名前",
+        "フランス語で「やわらかい」という意味",
+        "生まれた町の名前"
+      ],
+      "answer": "昔、原料に使っていた植物の名前",
+      "hints": [],
+      "keypad": false,
+      "explanation": "昔は「マーシュマロウ」という植物の根から作っていたことから。今はゼラチンなどで作る。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "英和辞典の「marshmallow」の項、菓子の事典"
+    },
+    {
+      "id": "zatu-0049",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "コーヒー豆は、コーヒーの木のどの部分？",
+      "choices": [
+        "実の中の種",
+        "根",
+        "葉",
+        "花のつぼみ"
+      ],
+      "answer": "実の中の種",
+      "hints": [],
+      "keypad": false,
+      "explanation": "コーヒーの木は赤い実をつけ、その中の種を取り出して乾かし、いったものがコーヒー豆。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "食の事典の「コーヒー」の項"
+    },
+    {
+      "id": "zatu-0050",
+      "genre": "zatu",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "わさびは、植物の分け方では何科？",
+      "choices": [
+        "アブラナ科",
+        "ショウガ科",
+        "セリ科",
+        "ナス科"
+      ],
+      "answer": "アブラナ科",
+      "hints": [],
+      "keypad": false,
+      "explanation": "わさびはダイコンやキャベツと同じアブラナ科。ツンとする辛みは、すりおろしたときにできる成分による。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "植物図鑑の「ワサビ」の項"
+    },
+    {
+      "id": "zatu-0051",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "人の血を吸う蚊は？",
+      "choices": [
+        "メスだけ",
+        "オスだけ",
+        "オスとメスの両方",
+        "生まれたばかりの蚊だけ"
+      ],
+      "answer": "メスだけ",
+      "hints": [],
+      "keypad": false,
+      "explanation": "血を吸うのは、卵を産むための栄養がほしいメスだけ。オスは花の蜜や草の汁を吸う。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "昆虫図鑑の「カ」の項"
+    },
+    {
+      "id": "zatu-0052",
+      "genre": "zatu",
+      "level": 2,
+      "type": "choice",
+      "style": "hint",
+      "question": "この動物は何？",
+      "choices": [
+        "ウォンバット",
+        "コアラ",
+        "カンガルー",
+        "ワラビー"
+      ],
+      "answer": "ウォンバット",
+      "hints": [
+        "オーストラリアにすむ",
+        "おなかの袋で子どもを育てる",
+        "ふんが、サイコロのような四角い形をしている"
+      ],
+      "keypad": false,
+      "explanation": "オーストラリアにすむ有袋類（おなかの袋で子を育てる動物）。ふんがサイコロのような四角い形になることで知られる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "動物図鑑の「ウォンバット」の項"
+    },
+    {
+      "id": "zatu-0053",
+      "genre": "zatu",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "布をぬう機械「ミシン」は、英語の何という言葉がなまったもの？（カタカナで）",
+      "choices": [],
+      "answer": [
+        "マシン",
+        "マシーン",
+        "machine"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "英語の「ソーイング・マシン（ぬう機械）」の「マシン」が「ミシン」と聞こえたことから。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「ミシン」の項"
+    },
+    {
+      "id": "zatu-0054",
+      "genre": "zatu",
+      "level": 1,
+      "type": "input",
+      "style": "normal",
+      "question": "今の日本の硬貨で、穴があいているのは5円玉と何円玉？",
+      "choices": [],
+      "answer": [
+        "50"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "穴があいているのは5円玉と50円玉。ほかの硬貨と区別しやすくするためなどの理由がある。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "造幣局の貨幣の案内"
+    },
+    {
+      "id": "zatu-0055",
+      "genre": "zatu",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "日本の国鳥とされている鳥は？",
+      "choices": [],
+      "answer": [
+        "キジ",
+        "雉"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "1947年に日本鳥学会がキジを国鳥に選んだ。昔話の『桃太郎』にも出てくる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「国鳥」の項、日本鳥学会の資料"
+    },
+    {
+      "id": "zatu-0056",
+      "genre": "zatu",
+      "level": 2,
+      "type": "input",
+      "style": "desuga",
+      "question": "「たらこ」はスケトウダラの卵ですが、では「かずのこ」は何という魚の卵？",
+      "choices": [],
+      "answer": [
+        "ニシン",
+        "鰊",
+        "鯡"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "かずのこはニシンの卵。子どもがたくさん生まれるようにという願いをこめて、おせち料理に入れる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「数の子」の項"
+    },
+    {
+      "id": "zatu-0057",
+      "genre": "zatu",
+      "level": 3,
+      "type": "input",
+      "style": "normal",
+      "question": "硬式野球のボールの縫い目は、いくつ？",
+      "choices": [],
+      "answer": [
+        "108"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "2枚の革を赤い糸で108か所縫い合わせている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "野球ボールメーカーの案内"
+    },
+    {
+      "id": "zatu-0058",
+      "genre": "zatu",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "ふつうのピアノの鍵盤は、白と黒を合わせて何個？",
+      "choices": [],
+      "answer": [
+        "88"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "白い鍵盤が52個、黒い鍵盤が36個で、合わせて88個。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "楽器の事典の「ピアノ」の項"
     }
   ]
 }
