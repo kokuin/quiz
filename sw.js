@@ -4,7 +4,7 @@
 // こうすると、問題を直したときも次に開いたときに新しいほうが出る
 'use strict';
 
-const CACHE = 'quizgame-v5';
+const CACHE = 'quizgame-v6';
 const TIMEOUT_MS = 4000;
 
 // 最初に控えておくファイル（ゲームのフォルダから見た場所）

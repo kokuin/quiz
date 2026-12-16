@@ -1,7 +1,7 @@
 {
   "name": "シズク",
   "intro": "クールでやさしい科学者",
-  "ready": false,
+  "ready": true,
   "images": {
     "normal": "assets/character/science/normal.webp",
     "happy": "assets/character/science/happy.webp",

@@ -1,7 +1,7 @@
 {
   "name": "アカネ",
   "intro": "元気いっぱいの探検家",
-  "ready": false,
+  "ready": true,
   "images": {
     "normal": "assets/character/explorer/normal.webp",
     "happy": "assets/character/explorer/happy.webp",

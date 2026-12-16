@@ -1,7 +1,7 @@
 {
   "name": "ルナ",
   "intro": "ノリのよい雑学ギャル",
-  "ready": false,
+  "ready": true,
   "images": {
     "normal": "assets/character/gal/normal.webp",
     "happy": "assets/character/gal/happy.webp",

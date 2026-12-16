@@ -7,7 +7,7 @@
 
 背景や見た目はCSS、音はプログラムで作り、フォントは端末の標準フォントを使っている。
 
-- `assets/character/guide/`：案内役の絵（5枚）。依頼者がChatGPTの画像生成で作成し、切り抜いて軽くしたもの。
+- `assets/character/`：案内役4人の絵（1人5枚。`guide` コトハ、`gal` ルナ、`science` シズク、`explorer` アカネ）。依頼者がChatGPTの画像生成で作成し、切り抜いて軽くしたもの。
 - `assets/rewards/`：ごほうびイラスト（18枚と、その小さい版）。依頼者がChatGPTの画像生成で作成し、軽くしたもの。
   - 利用条件：OpenAIの利用規約で、作った絵の権利は作った人のものになる（2026-12-16 確認 https://openai.com/policies/row-terms-of-use/ ）。人が描いた絵とは書かない。
 
