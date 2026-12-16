@@ -57,6 +57,9 @@ window.Quiz = window.Quiz || {};
     $('endless-title').textContent = Q.endless.title();
     $('endless-note').textContent = Q.endless.noteText();
     $('endless-best').textContent = Q.endless.bestText();
+    $('btn-hard').disabled = !Q.hard.isOpen();
+    $('hard-note').textContent = Q.hard.noteText();
+    $('hard-score').textContent = Q.hard.scoreText();
     const missed = Q.review.count();
     $('btn-review').disabled = missed === 0;
     $('review-note').textContent = missed ? 'のこり' + missed + '問' : 'いまはありません';
@@ -107,6 +110,12 @@ window.Quiz = window.Quiz || {};
       li.appendChild(head);
       li.appendChild(del);
       li.appendChild(qText);
+      if (r.given) {
+        const given = document.createElement('span');
+        given.className = 'r-memo';
+        given.textContent = '打った答え：' + r.given;
+        li.appendChild(given);
+      }
       if (r.memo) {
         const memo = document.createElement('span');
         memo.className = 'r-memo';
@@ -204,6 +213,7 @@ window.Quiz = window.Quiz || {};
 
     // メニュー
     $('btn-stage').addEventListener('click', Q.stage.showMap);
+    $('btn-hard').addEventListener('click', Q.hard.showMap);
     onStart('btn-practice', Q.game.startPractice);
     onStart('btn-endless', Q.endless.start);
     onStart('btn-review', Q.review.start);
@@ -228,7 +238,7 @@ window.Quiz = window.Quiz || {};
 
     // 遊んでいるあいだの「やめる」
     $('btn-quit').addEventListener('click', function () {
-      const mode = [Q.stage, Q.endless, Q.review].filter(function (m) { return m.isActive(); })[0];
+      const mode = [Q.stage, Q.hard, Q.endless, Q.review].filter(function (m) { return m.isActive(); })[0];
       if (mode) mode.quit();
       else Q.game.quit();
     });
@@ -253,8 +263,8 @@ window.Quiz = window.Quiz || {};
     Q.album.setup();
     Q.game.init(ctx);
     Q.endless.init(ctx);
-    [Q.stage, Q.review, Q.zukan, Q.titles].forEach(function (m) { m.init(ctx); });
-    [Q.stage, Q.zukan, Q.titles].forEach(function (m) { m.setup(); });
+    [Q.stage, Q.hard, Q.review, Q.zukan, Q.titles].forEach(function (m) { m.init(ctx); });
+    [Q.stage, Q.hard, Q.zukan, Q.titles].forEach(function (m) { m.setup(); });
     Q.result.setup(ctx);
     load();
   }

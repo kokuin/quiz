@@ -1,4 +1,4 @@
-// 自分の記録を端末（ブラウザの保存領域）に保存する。ニックネーム、ステージの星、問題ごとの記録（図鑑・復習・出題のもと）、
+// 自分の記録を端末（ブラウザの保存領域）に保存する。ニックネーム、ステージの星、自力チャレンジの星と王冠、問題ごとの記録（図鑑・復習・出題のもと）、
 // エンドレスの自己ベスト、最高連続正解、称号、見せおわったごほうびイラストの枚数、えらんだキャラ、音のあり・なし
 window.Quiz = window.Quiz || {};
 (function (Q) {
@@ -10,7 +10,7 @@ window.Quiz = window.Quiz || {};
   function empty() {
     return {
       version: 1, nickname: '', endlessBest: {}, soundOn: true, totalCorrect: 0, picturesShown: 0, character: '',
-      stages: {}, q: {}, turn: 0, bestStreak: 0, reviewCleared: 0, title: '', titlesShown: []
+      stages: {}, hard: {}, q: {}, turn: 0, bestStreak: 0, reviewCleared: 0, title: '', titlesShown: []
     };
   }
 
@@ -83,6 +83,16 @@ window.Quiz = window.Quiz || {};
       const s = load();
       const b = s.stages[n] || { stars: 0, score: 0 };
       s.stages[n] = { stars: Math.max(b.stars, stars), score: Math.max(b.score, score) };
+      return write(s);
+    },
+
+    // ---------- 自力チャレンジ ----------
+    // hard[番号] = { stars, score, crown }（crown はヒントなしの全問正解をしたことがあるか）
+    getHard: function () { return load().hard; },
+    setHard: function (n, stars, score, crown) {
+      const s = load();
+      const b = s.hard[n] || { stars: 0, score: 0, crown: false };
+      s.hard[n] = { stars: Math.max(b.stars, stars), score: Math.max(b.score, score), crown: b.crown || crown };
       return write(s);
     },
 

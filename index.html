@@ -53,6 +53,7 @@
     <div class="hello"><button type="button" id="menu-title" class="name-title" hidden></button><span><span id="menu-name"></span> さん</span></div>
     <div id="menu-chara" class="chara-place" hidden></div>
     <button type="button" id="btn-stage" class="btn btn-primary btn-main"><span class="main-name">雑学チャレンジ</span><span id="stage-note" class="main-note"></span></button>
+    <button type="button" id="btn-hard" class="btn btn-mode btn-hard"><span class="mode-name">自力チャレンジ</span><span id="hard-note" class="mode-note"></span><span id="hard-score" class="mode-note strong"></span></button>
     <button type="button" id="btn-endless" class="btn btn-mode"><span id="endless-title" class="mode-name"></span><span id="endless-note" class="mode-note"></span><span id="endless-best" class="mode-note strong"></span></button>
     <div class="tiles">
       <button type="button" id="btn-review" class="tile"><span class="tile-name">まちがえた問題</span><span id="review-note" class="tile-note"></span></button>
@@ -76,6 +77,15 @@
     <p id="stage-total" class="album-count"></p>
     <div id="stage-areas"></div>
     <button type="button" id="btn-stage-back" class="btn">メニューへ</button>
+  </section>
+
+  <!-- 自力チャレンジ：ステージをえらぶ -->
+  <section id="screen-hard" class="screen" hidden>
+    <h2 class="screen-head">自力チャレンジ</h2>
+    <p id="hard-total" class="album-count"></p>
+    <ul id="hard-rules" class="entry-rules"></ul>
+    <div id="hard-areas"></div>
+    <button type="button" id="btn-hard-back" class="btn">メニューへ</button>
   </section>
 
   <!-- ステージの入口 -->
@@ -253,11 +263,13 @@
 <script src="js/score.js" defer></script>
 <script src="js/panel.js" defer></script>
 <script src="js/picker.js" defer></script>
+<script src="js/typed.js" defer></script>
 <script src="js/quiz.js" defer></script>
 <script src="js/result.js" defer></script>
 <script src="js/game.js" defer></script>
 <script src="js/endless.js" defer></script>
 <script src="js/stage.js" defer></script>
+<script src="js/hard.js" defer></script>
 <script src="js/review.js" defer></script>
 <script src="js/zukan.js" defer></script>
 <script src="js/titles.js" defer></script>

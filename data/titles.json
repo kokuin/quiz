@@ -23,7 +23,12 @@
     {"id": "endless-20", "name": "持久走者", "kind": "endless", "need": 20},
     {"id": "endless-50", "name": "無限の挑戦者", "kind": "endless", "need": 50},
     {"id": "review-30", "name": "負けずぎらい", "kind": "review", "need": 30},
-    {"id": "total-1000", "name": "千問の知恵", "kind": "total", "need": 1000}
+    {"id": "total-1000", "name": "千問の知恵", "kind": "total", "need": 1000},
+    {"id": "hard-1", "name": "自力の一歩", "kind": "hard", "need": 1},
+    {"id": "hard-10", "name": "記憶の達人", "kind": "hard", "need": 10},
+    {"id": "hard-20", "name": "自力王", "kind": "hard", "need": 20},
+    {"id": "crown-1", "name": "ノーヒント", "kind": "crown", "need": 1},
+    {"id": "crown-10", "name": "王冠コレクター", "kind": "crown", "need": 10}
   ],
   "kinds": {
     "stage": "ステージに{n}個合格する",
@@ -33,6 +38,8 @@
     "zukan": "雑学図鑑を{n}問集める",
     "endless": "雑学エンドレスで{n}問正解する",
     "review": "まちがえた問題を{n}問、正解しなおす",
-    "total": "合計{n}問正解する"
+    "total": "合計{n}問正解する",
+    "hard": "自力チャレンジのステージに{n}個合格する",
+    "crown": "自力チャレンジで王冠を{n}個集める"
   }
 }

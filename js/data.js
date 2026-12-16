@@ -26,6 +26,8 @@ window.Quiz = window.Quiz || {};
     state.topicMap = {};
     state.topics.forEach(function (t) { state.topicMap[t.id] = t; });
     state.stages = await getJSON(base + 'data/stages.json');
+    state.hard = await getJSON(base + 'data/hard.json');
+    state.typing = (await getJSON(base + 'data/typing.json')).answers;
     return state;
   }
 

@@ -78,6 +78,36 @@ window.Quiz = window.Quiz || {};
         }
       });
     });
+    return list.concat(checkTyping(state));
+  }
+
+  // 自力チャレンジの、打つ答えのリスト（data/typing.json）の点検
+  function checkTyping(state) {
+    const list = [];
+    const norm = Q.answer.normalize;
+    const bare = function (t) { return norm(String(t).replace(/（.*?）/g, '')); };
+    Object.keys(state.typing || {}).forEach(function (id) {
+      const t = state.typing[id];
+      const errors = [];
+      const q = state.questions.filter(function (x) { return x.id === id; })[0];
+      if (!q) errors.push('typing.json にあるのに、問題がありません');
+      else if (q.type !== 'choice') errors.push('typing.json に入れられるのは4択の問題だけです');
+      if (!Array.isArray(t.answer) || !t.answer.length) errors.push('打つ答えのリストがありません');
+      else {
+        t.answer.forEach(function (a) {
+          if (!norm(a)) errors.push('空の答えがあります');
+          if (a.length > state.balance.input.maxLength) errors.push('答え「' + a + '」が長すぎて打てません');
+          if (t.keypad && !/^\d+$/.test(a)) errors.push('数字ボタンなのに、数字でない答え「' + a + '」があります');
+        });
+        if (q && q.type === 'choice') {
+          const ok = t.answer.map(norm);
+          q.choices.forEach(function (c) {
+            if (c !== q.answer && (ok.indexOf(norm(c)) >= 0 || ok.indexOf(bare(c)) >= 0)) errors.push('まちがいの選択肢「' + c + '」が、打つ答えに入っています');
+          });
+        }
+      }
+      if (errors.length) list.push({ id: id, errors: errors, warnings: [] });
+    });
     return list;
   }
 

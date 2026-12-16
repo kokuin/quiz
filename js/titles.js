@@ -26,6 +26,7 @@ window.Quiz = window.Quiz || {};
     return {
       stage: Q.stage.clearedCount(), perfect: Q.stage.perfectCount(), stars: Q.stage.totalStars(),
       streak: s.streak, zukan: Q.zukan.count(), review: s.review, total: s.total,
+      hard: Q.hard.clearedCount(), crown: Q.hard.crownCount(),
       endless: Q.save.getEndlessBest(ctx.state.balance.endless.genre).correct
     };
   }

@@ -5,6 +5,7 @@ window.Quiz = window.Quiz || {};
 
   const KEY = 'quizgame.reports';
   const REASONS = [
+    { id: 'mine', label: '自分の答えも正解のはず' }, // 打った答えがまちがいになったときだけ出す
     { id: 'answer', label: '正解がちがうかも' },
     { id: 'question', label: '問題文が分かりにくい' },
     { id: 'choices', label: '選択肢が変' },
@@ -34,9 +35,10 @@ window.Quiz = window.Quiz || {};
     return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate());
   }
 
-  function add(q, reason, memo) {
+  function add(q, reason, memo, given) {
     const all = load();
     all[q.id] = { id: q.id, reason: reason, memo: memo, question: q.question, date: today() };
+    if (given) all[q.id].given = given;
     write(all);
   }
 
@@ -68,6 +70,7 @@ window.Quiz = window.Quiz || {};
     if (!items.length) return '';
     const lines = items.map(function (r) {
       let s = r.id + '（' + reasonLabel(r.reason) + '）';
+      if (r.given) s += '：打った答え「' + r.given + '」';
       if (r.memo) s += '：' + r.memo;
       return s + '\n　問題：' + r.question;
     });
@@ -78,12 +81,15 @@ window.Quiz = window.Quiz || {};
   let current = null;   // 報告中の問題
   let selected = '';
   let afterSend = null;
+  let answered = '';    // まちがいになった、打った答え
 
-  function open(q, onSent) {
+  function open(q, onSent, given) {
     current = q;
+    answered = given || '';
     afterSend = onSent || null;
     const old = load()[q.id];
     selected = old ? old.reason : '';
+    if (selected === 'mine' && !answered) answered = old.given || '';
     $('report-id').textContent = '問題ID：' + q.id;
     $('report-memo').value = old ? old.memo : '';
     $('report-error').textContent = '';
@@ -100,10 +106,11 @@ window.Quiz = window.Quiz || {};
     const box = $('report-reasons');
     box.textContent = '';
     REASONS.forEach(function (r) {
+      if (r.id === 'mine' && !answered) return;
       const b = document.createElement('button');
       b.type = 'button';
       b.className = 'report-reason' + (selected === r.id ? ' is-on' : '');
-      b.textContent = r.label;
+      b.textContent = r.label + (r.id === 'mine' ? '（' + answered + '）' : '');
       b.setAttribute('aria-pressed', selected === r.id ? 'true' : 'false');
       b.addEventListener('click', function () {
         selected = r.id;
@@ -118,7 +125,7 @@ window.Quiz = window.Quiz || {};
     if (!current) return;
     if (!selected) { $('report-error').textContent = 'どこが変か、1つ選んでください。'; return; }
     const memo = $('report-memo').value.trim().replace(/\s+/g, ' ');
-    add(current, selected, memo);
+    add(current, selected, memo, selected === 'mine' ? answered : '');
     const done = afterSend;
     close();
     if (done) done();

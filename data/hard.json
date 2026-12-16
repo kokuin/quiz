@@ -1,0 +1,43 @@
+{
+  "genre": "zatu",
+  "unlock": 10,
+  "perArea": 5,
+  "questions": 10,
+  "topicMax": 3,
+  "seconds": 40,
+  "lives": 3,
+  "stars": [8, 9, 10],
+  "hintRates": [0.8, 0.6, 0.3],
+  "nearMin": 3,
+  "decoys": "あうかきくけさしすちてとなにねはひふほまみめもやゆわ",
+  "areas": [
+    {
+      "name": "記憶の入り口",
+      "intro": "選択肢はもう出ない。まずは有名な雑学から。",
+      "color": "#1f7a8c",
+      "char": "guide",
+      "levels": {"1": 4, "2": 6}
+    },
+    {
+      "name": "うろ覚えの森",
+      "intro": "「あれ、何だっけ？」がふえてくる。",
+      "color": "#4b7a1f",
+      "char": "gal",
+      "levels": {"1": 2, "2": 7, "3": 1}
+    },
+    {
+      "name": "ひらめきの崖",
+      "intro": "むずかしい雑学が本気を出す。",
+      "color": "#b3472e",
+      "char": "explorer",
+      "levels": {"2": 6, "3": 4}
+    },
+    {
+      "name": "自力の頂上",
+      "intro": "ここまで来たら、本物の物知り。",
+      "color": "#46409c",
+      "char": "science",
+      "levels": {"2": 3, "3": 7}
+    }
+  ]
+}

@@ -20,13 +20,14 @@ window.Quiz = window.Quiz || {};
 
   // ---------- 開始 ----------
   // help はお助けが使えるときだけ：{ skill, left(), spend(), swap() }
-  function start(q, ctx, onAnswer, help) {
+  // rule は自力チャレンジのときだけ：{ seconds, hintRates }（見るほど点が下がるヒントと「おしい！」がつく）
+  function start(q, ctx, onAnswer, help, rule) {
     stop();
     const b = ctx.state.balance;
     const isHint = q.style === 'hint' && Array.isArray(q.hints) && q.hints.length > 0;
     const interval = b.time.hintInterval;
     const hintPhase = isHint ? (q.hints.length - 1) * interval : 0;
-    const limit = b.time[q.type];
+    const limit = rule ? rule.seconds : b.time[q.type];
     cur = {
       q: q,
       ctx: ctx,
@@ -44,7 +45,11 @@ window.Quiz = window.Quiz || {};
       keypadValue: '',
       help: help || null,
       halved: false, // 「2つ消す」を使った
-      guard: false   // 「もう一回」がきいている
+      guard: false,  // 「もう一回」がきいている
+      rule: rule || null,
+      hints: 0,        // 見たヒントの数
+      asChoice: false, // ヒントで4択に変えた
+      nearUsed: false  // 「おしい！」を出した
     };
 
     renderTags(q, ctx.state);
@@ -56,7 +61,11 @@ window.Quiz = window.Quiz || {};
     $('q-feedback').hidden = true;
     $('q-feedback').textContent = '';
     renderAnswerArea(q, b);
-    renderHelp();
+    // 自力チャレンジのヒントは、キーボードや数字ボタンで見えなくならないよう、答える場所の上に出す
+    $('screen-question').insertBefore($('q-help'), rule ? $('q-answer') : $('q-feedback'));
+    $('screen-question').classList.toggle('typed', !!rule);
+    if (rule) renderHints();
+    else renderHelp();
     Q.effect.replay($('q-text'), 'enter');
     Q.effect.replay($('q-answer'), 'enter');
     $('timer-track').classList.remove('last');
@@ -307,24 +316,79 @@ window.Quiz = window.Quiz || {};
     renderHelp('「' + given + '」はちがうみたい。もう一回！');
   }
 
+  // ---------- 自力チャレンジのヒント ----------
+  function hintRate() { return cur.hints ? cur.rule.hintRates[cur.hints - 1] : 1; }
+
+  function renderHints(message) {
+    const box = $('q-help');
+    box.textContent = '';
+    box.hidden = false;
+    const q = cur.q;
+    if (message) box.appendChild(el('p', 'help-message', message));
+    if (cur.hints && !cur.asChoice) box.appendChild(el('p', 'typed-hint', cur.hintShown));
+    if (cur.hints < Q.typed.hintCount(q)) {
+      const btn = el('button', 'btn btn-help');
+      btn.type = 'button';
+      btn.appendChild(document.createTextNode('ヒント' + (cur.hints + 1) + '：' + Q.typed.hintLabel(q, cur.hints)));
+      btn.appendChild(el('small', null, '（点は' + cur.rule.hintRates[cur.hints] * 10 + '割）'));
+      btn.addEventListener('click', takeHint);
+      box.appendChild(btn);
+    }
+  }
+
+  function takeHint() {
+    if (!cur || cur.done || cur.hints >= Q.typed.hintCount(cur.q)) return;
+    const b = cur.ctx.state.balance;
+    Q.sound.play('help');
+    cur.hints++;
+    if (cur.hints === 3) {
+      // もとの4択の問題にもどす
+      cur.asChoice = true;
+      if (cur.keyHandler) document.removeEventListener('keydown', cur.keyHandler);
+      cur.keyHandler = null;
+      $('q-text').textContent = cur.q.original.question;
+      renderAnswerArea(cur.q.original, b);
+    } else {
+      cur.hintShown = Q.typed.hintText(cur.q, cur.hints - 1, cur.ctx.state.hard.decoys);
+    }
+    renderHints();
+    const input = $('answer-input');
+    if (input) input.focus();
+  }
+
+  // 1文字ちがいのときは、1回だけ打ち直せる
+  function nearMiss(given) {
+    cur.nearUsed = true;
+    Q.sound.play('help');
+    renderHints('おしい！「' + given + '」は1文字ちがい。もう一度！');
+    const input = $('answer-input');
+    input.focus();
+    Q.effect.replay(input, 'shake');
+  }
+
   // ---------- 答えたとき ----------
   function finish(given, timedOut) {
     if (!cur || cur.done) return;
     const elapsed = (performance.now() - cur.startAt) / 1000;
     const remaining = timedOut ? 0 : Math.max(0, cur.total - elapsed);
     const q = cur.q;
-    const correct = !timedOut && (q.type === 'choice'
-      ? given === q.answer
-      : Q.answer.isCorrect(given, q.answer));
+    const form = cur.asChoice ? q.original : q; // いま答えている形
+    const correct = !timedOut && (form.type === 'choice'
+      ? given === form.answer
+      : Q.answer.isCorrect(given, form.answer));
+    if (cur.rule && !correct && !timedOut && !cur.asChoice && !cur.nearUsed && Q.typed.isNear(given, q, cur.ctx.state)) {
+      nearMiss(given);
+      return;
+    }
     if (!correct && !timedOut && cur.guard) { secondChance(given); return; }
     stop();
     $('q-help').hidden = true;
 
     // 答える場所を止めて、正解を見せる
     document.querySelectorAll('#q-answer button, #q-answer input').forEach(function (n) { n.disabled = true; });
-    if (q.type === 'choice') {
+    if (form.type === 'choice') {
       document.querySelectorAll('#q-answer .choice').forEach(function (btn) {
-        if (btn.dataset.value === q.answer) btn.classList.add('right');
+        if (btn.dataset.value === form.answer) btn.classList.add('right');
         else if (btn.dataset.value === given) btn.classList.add('wrong');
       });
     } else if (!correct && !timedOut) {
@@ -335,7 +399,7 @@ window.Quiz = window.Quiz || {};
     const active = document.activeElement;
     if (active && active.blur) active.blur(); // スマホのキーボードを閉じる
 
-    cur.onAnswer({ q: q, given: given, correct: correct, timedOut: timedOut, remaining: remaining, total: cur.total });
+    cur.onAnswer({ q: q, given: given, correct: correct, timedOut: timedOut, remaining: remaining, total: cur.total, typed: form.type === 'input', hints: cur.hints, rate: cur.rule ? hintRate() : 1 });
   }
 
   // ---------- 答え合わせの表示 ----------
@@ -385,7 +449,7 @@ window.Quiz = window.Quiz || {};
     if (opt.good) box.appendChild(el('p', 'fb-good', opt.good));
     if (res.added) box.appendChild(el('p', 'fb-good', '📖 雑学図鑑に入りました'));
 
-    const answerText = q.type === 'choice' ? q.answer : q.answer[0];
+    const answerText = q.shown || (q.type === 'choice' ? q.answer : q.answer[0]);
     const line = el('p', 'fb-line');
     line.appendChild(document.createTextNode('正解：'));
     line.appendChild(el('span', 'fb-answer', answerText));
@@ -402,6 +466,7 @@ window.Quiz = window.Quiz || {};
       addRow(table, '基本点（' + baseNote + '）', pts.base);
       addRow(table, '早さボーナス', pts.speed);
       if (pts.streakBonus > 0) addRow(table, '連続正解ボーナス（' + streak + '連続・+' + pts.streakRate + '%）', pts.streakBonus);
+      if (pts.hintCut) addRow(table, 'ヒント' + res.hints + 'つ（' + res.rate * 10 + '割になる）', -pts.hintCut);
       Q.effect.countUp(addRow(table, 'この問題の点数', pts.total, 'total'), pts.total, { from: 0, prefix: '+', suffix: '点' });
     } else {
       addRow(table, 'この問題の点数（連続正解はここで切れます）', 0, 'total');
@@ -422,7 +487,7 @@ window.Quiz = window.Quiz || {};
       report.classList.toggle('is-done', done);
     };
     setReportLabel();
-    report.addEventListener('click', function () { Q.report.open(q, setReportLabel); });
+    report.addEventListener('click', function () { Q.report.open(q, setReportLabel, res.typed && !res.correct ? res.given : ''); });
     box.appendChild(report);
 
     if (res.correct) Q.cutin.show(streak);

@@ -706,6 +706,20 @@ button { font-family: inherit; touch-action: manipulation; }
 .fb-good { margin: 4px 0; font-weight: bold; color: #7a5200; }
 .pick-skill { margin-top: 6px; padding: 2px 10px; border-radius: 999px; background: #fff5d8; color: #7a5200; font-size: 14px; font-weight: bold; }
 
+/* ===== 自力チャレンジ ===== */
+.btn-mode:disabled { background: transparent; color: var(--sub); cursor: default; }
+.btn-hard:not(:disabled) { border-color: #46409c; color: #46409c; }
+.btn-mode + .btn-mode { margin-top: 12px; }
+.stage-btn.crown { background: #fff5d8; border-color: #d8a93a; }
+.stage-crown { position: absolute; top: -14px; right: -4px; font-size: 20px; line-height: 1; transform: rotate(14deg); }
+.typed .q-help { margin: 0 0 10px; }
+.typed .btn-help { min-height: 44px; padding: 4px 8px; font-size: 16px; }
+.btn-help small { font-size: 14px; font-weight: normal; }
+.typed .help-message { margin: 0 0 8px; }
+.typed .key { min-height: 48px; }
+.typed .keypad-display { min-height: 48px; padding-top: 4px; padding-bottom: 4px; }
+.typed-hint { margin: 0 0 8px; padding: 4px 10px; border-radius: var(--radius); background: #fff5d8; color: #7a5200; text-align: center; font-size: 18px; font-weight: bold; line-height: 1.5; white-space: pre-line; overflow-wrap: anywhere; }
+
 /* ===== 結果 ===== */
 .result-stars { margin: 0 0 8px; text-align: center; font-size: 48px; line-height: 1.1; color: #cfc6b4; letter-spacing: 6px; }
 .result-stars span { display: inline-block; }
