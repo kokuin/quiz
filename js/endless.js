@@ -45,6 +45,7 @@ window.Quiz = window.Quiz || {};
       queue: shuffle(qs.slice()),
       index: 0,
       lives: conf().lives,
+      shownLives: conf().lives,
       score: 0,
       streak: 0,
       maxStreak: 0,
@@ -60,10 +61,19 @@ window.Quiz = window.Quiz || {};
 
   function updateHeader() {
     $('h-round').textContent = (run.index + 1) + '問目';
-    $('h-score').textContent = run.score;
+    Q.effect.countUp($('h-score'), run.score);
     $('h-streak').textContent = run.streak;
     const max = conf().lives;
-    $('h-life').textContent = '♥'.repeat(run.lives) + '♡'.repeat(Math.max(0, max - run.lives));
+    // ハートを並べる。いま減ったハートには「割れて消える」動きをつける
+    const box = $('h-life');
+    box.textContent = '';
+    for (let i = 0; i < max; i++) {
+      const heart = document.createElement('span');
+      heart.textContent = i < run.lives ? '♥' : '♡';
+      if (i >= run.lives && i < run.shownLives) heart.className = 'lost';
+      box.appendChild(heart);
+    }
+    run.shownLives = run.lives;
     $('h-life').setAttribute('aria-label', 'のこり' + run.lives);
   }
 
@@ -119,6 +129,7 @@ window.Quiz = window.Quiz || {};
     const best = '自己ベスト：正解 ' + after.correct + '問・' + after.score + '点';
     Q.result.show(r, ctx, {
       title: r.title,
+      celebrate: newRecord,
       note: (note ? note + '\n' : '') + (newRecord ? '自己ベスト更新！\n' : '') + best
     });
   }

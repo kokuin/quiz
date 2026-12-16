@@ -52,7 +52,7 @@ window.Quiz = window.Quiz || {};
 
   function updateHeader() {
     $('h-round').textContent = Math.min(set.index + 1, set.rounds.length) + ' / ' + set.rounds.length + '問目';
-    $('h-score').textContent = set.score;
+    Q.effect.countUp($('h-score'), set.score);
     $('h-streak').textContent = set.streak;
   }
 
@@ -103,7 +103,8 @@ window.Quiz = window.Quiz || {};
     set.index++;
     if (set.index >= set.rounds.length) {
       $('play-header').hidden = true;
-      Q.result.show(set, ctx);
+      const perfect = set.history.every(function (h) { return h.correct; });
+      Q.result.show(set, ctx, perfect ? { note: '全問正解！', celebrate: true } : null);
     } else {
       showPanels();
     }

@@ -1,4 +1,4 @@
-// 自分の記録を端末（ブラウザの保存領域）に保存する。ニックネームと、エンドレスの自己ベスト
+// 自分の記録を端末（ブラウザの保存領域）に保存する。ニックネーム、エンドレスの自己ベスト、音のあり・なし
 window.Quiz = window.Quiz || {};
 (function (Q) {
   'use strict';
@@ -6,7 +6,7 @@ window.Quiz = window.Quiz || {};
   const KEY = 'quizgame.save';
   let memory = null; // 保存領域が使えないブラウザでも、開いているあいだは覚えておく
 
-  function empty() { return { version: 1, nickname: '', endlessBest: {} }; }
+  function empty() { return { version: 1, nickname: '', endlessBest: {}, soundOn: true }; }
 
   function load() {
     try {
@@ -29,6 +29,13 @@ window.Quiz = window.Quiz || {};
     setNickname: function (name) {
       const s = load();
       s.nickname = name;
+      return write(s);
+    },
+    // 音のあり・なし（最初は「あり」）
+    getSoundOn: function () { return load().soundOn !== false; },
+    setSoundOn: function (on) {
+      const s = load();
+      s.soundOn = !!on;
       return write(s);
     },
     // エンドレスの自己ベスト（正解数と点数を、それぞれいちばんよかった値で残す）

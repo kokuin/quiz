@@ -14,6 +14,7 @@ window.Quiz = window.Quiz || {};
 
   function show(id) {
     document.querySelectorAll('.screen').forEach(function (s) { s.hidden = s.id !== id; });
+    if (id !== 'screen-result') Q.effect.stopConfetti();
     window.scrollTo(0, 0);
   }
 
@@ -44,7 +45,12 @@ window.Quiz = window.Quiz || {};
     const n = Q.report.count();
     $('btn-reports').hidden = n === 0;
     $('btn-reports').textContent = '報告した問題（' + n + '件）';
+    showSoundLabel();
     show('screen-menu');
+  }
+
+  function showSoundLabel() {
+    $('btn-sound').textContent = Q.sound.isOn() ? '音：あり' : '音：なし';
   }
 
   function toNameScreen() {
@@ -127,6 +133,8 @@ window.Quiz = window.Quiz || {};
         '\n\nゲームのフォルダで「py -m http.server 8000」を実行し、http://localhost:8000 を開いているか確かめてください。';
       return;
     }
+    Q.sound.init(ctx.state.balance.sound);
+    Q.effect.init(ctx.state.balance.effect);
     tap.textContent = 'タップしてスタート';
     tap.classList.remove('is-loading');
   }
@@ -136,9 +144,10 @@ window.Quiz = window.Quiz || {};
   function setup() {
     const max = 10;
 
-    // タイトル：最初のタップ（音を鳴らせるようになるのはこのあと。音は段階5で入れる）
+    // タイトル：最初のタップ（音を鳴らせるようになるのはこのあと）
     $('screen-title').addEventListener('click', function () {
       if (!ctx.state) return;
+      Q.sound.play('tap');
       if (Q.save.getNickname()) toMenu();
       else toNameScreen();
     });
@@ -166,6 +175,11 @@ window.Quiz = window.Quiz || {};
       if (msg) $('menu-message').textContent = msg;
     });
     $('btn-rename').addEventListener('click', toNameScreen);
+    $('btn-sound').addEventListener('click', function () {
+      Q.sound.setOn(!Q.sound.isOn());
+      Q.sound.unlock();
+      showSoundLabel();
+    });
 
     // 遊んでいるあいだの「やめる」
     $('btn-quit').addEventListener('click', function () {
@@ -196,6 +210,7 @@ window.Quiz = window.Quiz || {};
     $('confirm-no').addEventListener('click', function () { closeConfirm(false); });
     Q.report.setupDialog();
 
+    Q.sound.setup();
     Q.game.init(ctx);
     Q.endless.init(ctx);
     load();

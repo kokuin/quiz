@@ -12,14 +12,14 @@ window.Quiz = window.Quiz || {};
     return e;
   }
 
-  // extra：{ title, note }。練習のときはなし
+  // extra：{ title, note, celebrate }。celebrate は、全問正解や自己ベスト更新のお祝い
   function show(set, ctx, extra) {
     extra = extra || {};
     $('r-head').textContent = extra.title ? extra.title + 'の結果' : '結果';
     $('r-note').textContent = extra.note || '';
     $('r-note').hidden = !extra.note;
     const correct = set.history.filter(function (h) { return h.correct; }).length;
-    $('r-score').textContent = set.score + '点';
+    Q.effect.countUp($('r-score'), set.score, { from: 0, suffix: '点' });
     $('r-correct').textContent = correct + ' / ' + set.history.length;
     $('r-streak').textContent = set.maxStreak;
 
@@ -35,6 +35,8 @@ window.Quiz = window.Quiz || {};
       list.appendChild(li);
     });
     ctx.show('screen-result');
+    Q.sound.play(extra.celebrate ? 'fanfare' : 'result');
+    if (extra.celebrate) Q.effect.confetti(ctx.state.genres.map(function (g) { return g.color; }));
   }
 
   Q.result = { show: show };

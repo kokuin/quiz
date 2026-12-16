@@ -4,7 +4,7 @@
 // こうすると、問題を直したときも次に開いたときに新しいほうが出る
 'use strict';
 
-const CACHE = 'quizgame-v2';
+const CACHE = 'quizgame-v3';
 const TIMEOUT_MS = 4000;
 
 // 最初に控えておくファイル（ゲームのフォルダから見た場所）
@@ -16,6 +16,8 @@ const FILES = [
   'js/data.js',
   'js/validate.js',
   'js/save.js',
+  'js/sound.js',
+  'js/effect.js',
   'js/report.js',
   'js/answer.js',
   'js/score.js',

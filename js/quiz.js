@@ -38,6 +38,7 @@ window.Quiz = window.Quiz || {};
       shownHints: 0,
       done: false,
       timer: 0,
+      warned: 0,
       keyHandler: null,
       keypadValue: ''
     };
@@ -51,6 +52,9 @@ window.Quiz = window.Quiz || {};
     $('q-feedback').hidden = true;
     $('q-feedback').textContent = '';
     renderAnswerArea(q, b);
+    Q.effect.replay($('q-text'), 'enter');
+    Q.effect.replay($('q-answer'), 'enter');
+    $('timer-track').classList.remove('last');
     tick();
     cur.timer = setInterval(tick, 100);
   }
@@ -58,6 +62,7 @@ window.Quiz = window.Quiz || {};
   function stop() {
     if (!cur) return;
     clearInterval(cur.timer);
+    $('timer-track').classList.remove('last');
     if (cur.keyHandler) document.removeEventListener('keydown', cur.keyHandler);
     cur.keyHandler = null;
     cur.done = true;
@@ -100,6 +105,14 @@ window.Quiz = window.Quiz || {};
     bar.style.width = (ratio * 100).toFixed(1) + '%';
     bar.classList.toggle('warn', ratio <= 0.5 && ratio > 0.25);
     bar.classList.toggle('danger', ratio <= 0.25);
+
+    // 残りわずかになったら、1秒ごとに合図を出す
+    const left = Math.ceil(remaining);
+    if (left > 0 && left <= cur.ctx.state.balance.sound.warnSeconds && left !== cur.warned) {
+      cur.warned = left;
+      $('timer-track').classList.add('last');
+      Q.sound.play('tick');
+    }
 
     const text = $('timer-text');
     if (cur.isHint && cur.shownHints < cur.q.hints.length) {
@@ -225,6 +238,9 @@ window.Quiz = window.Quiz || {};
         if (btn.dataset.value === q.answer) btn.classList.add('right');
         else if (btn.dataset.value === given) btn.classList.add('wrong');
       });
+    } else if (!correct && !timedOut) {
+      const givenBox = $('answer-input') || $('keypad-display');
+      if (givenBox) givenBox.classList.add('shake');
     }
     if (cur.isHint) showHints(q.hints.length);
     const active = document.activeElement;
@@ -246,6 +262,13 @@ window.Quiz = window.Quiz || {};
     else mark = el('p', 'fb-mark bad', '× ざんねん');
     box.appendChild(mark);
 
+    Q.sound.play(res.correct ? 'correct' : 'wrong', { streak: streak });
+    const info = res.correct ? Q.effect.streakInfo(streak) : null;
+    if (info) {
+      box.appendChild(el('p', 'fb-streak' + (info.big ? ' big' : ''), info.text));
+      if (info.big) Q.sound.play('streak');
+    }
+
     const answerText = q.type === 'choice' ? q.answer : q.answer[0];
     const line = el('p', 'fb-line');
     line.appendChild(document.createTextNode('正解：'));
@@ -263,7 +286,7 @@ window.Quiz = window.Quiz || {};
       addRow(table, '基本点（' + baseNote + '）', pts.base);
       addRow(table, '早さボーナス', pts.speed);
       if (pts.streakBonus > 0) addRow(table, '連続正解ボーナス（' + streak + '連続・+' + pts.streakRate + '%）', pts.streakBonus);
-      addRow(table, 'この問題の点数', pts.total, 'total');
+      Q.effect.countUp(addRow(table, 'この問題の点数', pts.total, 'total'), pts.total, { from: 0, prefix: '+', suffix: '点' });
     } else {
       addRow(table, 'この問題の点数（連続正解はここで切れます）', 0, 'total');
     }
@@ -296,8 +319,10 @@ window.Quiz = window.Quiz || {};
   function addRow(table, label, value, cls) {
     const tr = el('tr', cls || null);
     tr.appendChild(el('td', null, label));
-    tr.appendChild(el('td', 'num', (value > 0 ? '+' : '') + value + '点'));
+    const num = el('td', 'num', (value > 0 ? '+' : '') + value + '点');
+    tr.appendChild(num);
     table.appendChild(tr);
+    return num;
   }
 
   Q.quiz = { start: start, stop: stop, showFeedback: showFeedback, setGenreColor: setGenreColor };

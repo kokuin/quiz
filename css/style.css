@@ -369,3 +369,57 @@ button { font-family: inherit; touch-action: manipulation; }
 .endless-best { font-weight: bold; color: var(--ink); }
 .fb-life { margin: 4px 0; color: #d0464b; font-weight: bold; }
 .result-note { white-space: pre-line; text-align: center; font-weight: bold; margin: 0 0 10px; }
+
+/* ===== 演出 ===== */
+/* 問題が出るとき */
+.enter { animation: enter .22s ease-out; }
+@keyframes enter { from { opacity: 0; transform: translateY(8px); } }
+/* 残りわずか */
+.timer-track.last { animation: pulse 1s ease-in-out infinite; }
+@keyframes pulse { 50% { transform: scaleY(1.5); } }
+/* 答え合わせのときもスコアとハートの動きが見えるよう、上の帯を画面の上に残す */
+.play-header {
+  position: sticky;
+  top: calc(env(safe-area-inset-top, 0px) + 6px);
+  z-index: 5;
+  gap: 7px;
+  font-size: 14px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  box-shadow: 0 -16px 0 var(--bg), 0 3px 8px rgba(60, 50, 30, .12);
+}
+.play-header .btn-quit { min-width: 48px; padding: 0 4px; }
+.q-feedback { scroll-margin-top: 70px; }
+/* 正解・まちがい */
+.fb-mark.good { transform-origin: left center; animation: bounce .45s ease-out; }
+@keyframes bounce { 0% { transform: scale(.4); opacity: 0; } 60% { transform: scale(1.18); opacity: 1; } 100% { transform: scale(1); } }
+.choice.wrong, .shake { animation: shake .35s ease-in-out; }
+@keyframes shake { 20%, 60% { transform: translateX(-5px); } 40%, 80% { transform: translateX(5px); } }
+/* 連続正解 */
+.fb-streak {
+  display: inline-block;
+  margin: 0 0 8px;
+  padding: 2px 14px;
+  border-radius: 999px;
+  background: #fff0c9;
+  color: #8a5a00;
+  font-size: 18px;
+  font-weight: bold;
+  animation: bounce .45s ease-out .08s backwards;
+}
+.fb-streak.big { background: #c2410c; color: #fff; font-size: 24px; padding: 4px 18px; animation-duration: .6s; }
+/* 減ったハート */
+.h-life span { position: relative; display: inline-block; }
+.h-life .lost::before { content: "♥"; position: absolute; left: 0; top: 0; animation: lost .7s ease-in forwards; }
+@keyframes lost {
+  0% { transform: scale(1); opacity: 1; }
+  35% { transform: scale(1.5) rotate(-14deg); opacity: 1; }
+  100% { transform: translateY(16px) scale(.5) rotate(24deg); opacity: 0; }
+}
+/* 紙ふぶき（タップのじゃまをしない） */
+.confetti { position: fixed; top: 0; z-index: 15; pointer-events: none; }
+/* 端末で「動きを減らす」設定にしている人には、動きを出さない */
+@media (prefers-reduced-motion: reduce) {
+  .enter, .timer-track.last, .fb-mark.good, .choice.wrong, .shake, .fb-streak, .q-hints li.new, .tap-start { animation: none; }
+  .h-life .lost::before { display: none; }
+}

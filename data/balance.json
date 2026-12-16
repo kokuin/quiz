@@ -26,5 +26,15 @@
   "endless": {
     "genre": "zatu",
     "lives": 3
+  },
+  "sound": {
+    "volume": 0.5,
+    "warnSeconds": 5
+  },
+  "effect": {
+    "streakFrom": 3,
+    "streakBig": [5, 10, 20, 30, 50, 100],
+    "countMs": 600,
+    "confetti": 90
   }
 }
