@@ -110,8 +110,28 @@ window.Quiz = window.Quiz || {};
     place.hidden = !box;
   }
 
+  // 絵の場所。id がなければ、いま出ているキャラ
+  function picture(id, face) {
+    const c = chars[id || nowId];
+    return c && c.ready ? c.images[face] : '';
+  }
+  function id() { return nowId; }
+  function name() { return current() ? current().name : ''; }
+  // ステージで使えるお助け（data/characters/<id>.json の skill）
+  function skill() { return (current() && current().skill) || null; }
+
   // ---------- えらぶ画面 ----------
-  function card(id, name, intro, picture, ready) {
+  let onBack = null;
+
+  // back はえらび終わったあとにもどる場所
+  function openPick(ctx, back) {
+    onBack = back;
+    renderPick();
+    ctx.show('screen-pick');
+  }
+  function closePick() { if (onBack) onBack(); }
+
+  function card(id, name, intro, picture, ready, sk) {
     const li = document.createElement('li');
     const btn = document.createElement('button');
     btn.type = 'button';
@@ -139,6 +159,12 @@ window.Quiz = window.Quiz || {};
     btn.appendChild(pic);
     btn.appendChild(n);
     btn.appendChild(t);
+    if (ready && sk) {
+      const h = document.createElement('span');
+      h.className = 'pick-skill';
+      h.textContent = 'お助け：' + sk.name;
+      btn.appendChild(h);
+    }
     btn.addEventListener('click', function () {
       choose(id);
       renderPick('picked');
@@ -154,7 +180,7 @@ window.Quiz = window.Quiz || {};
     box.textContent = '';
     index.order.forEach(function (id) {
       const c = chars[id];
-      if (c) box.appendChild(card(id, c.name, c.intro, c.images.normal, c.ready));
+      if (c) box.appendChild(card(id, c.name, c.intro, c.images.normal, c.ready, c.skill));
     });
     // 「おまかせ」は、2人以上そろってから
     if (readyIds().length > 1) box.appendChild(card(RANDOM, 'おまかせ', '毎回ちがう人が出るよ', null, true));
@@ -169,6 +195,6 @@ window.Quiz = window.Quiz || {};
 
   Q.character = {
     load: load, isReady: isReady, renew: renew, choose: choose, build: build, put: put,
-    renderPick: renderPick, buttonText: buttonText
+    picture: picture, id: id, name: name, skill: skill, openPick: openPick, closePick: closePick, buttonText: buttonText
   };
 })(window.Quiz);

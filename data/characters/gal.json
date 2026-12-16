@@ -2,6 +2,7 @@
   "name": "ルナ",
   "intro": "ノリのよい雑学ギャル",
   "ready": true,
+  "skill": {"id": "swap", "name": "問題チェンジ", "desc": "別の問題にとりかえる"},
   "images": {
     "normal": "assets/character/gal/normal.webp",
     "happy": "assets/character/gal/happy.webp",

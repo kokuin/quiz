@@ -1,4 +1,4 @@
-// 練習モード1セットの進行：パネル選び → 問題 → 答え合わせ → … → 結果
+// 「いろいろなジャンルで遊ぶ」（練習モード）1セットの進行：パネル選び → 問題 → 答え合わせ → … → 結果
 window.Quiz = window.Quiz || {};
 (function (Q) {
   'use strict';
@@ -18,17 +18,10 @@ window.Quiz = window.Quiz || {};
     ctx = c;
   }
 
-  // 出してよい問題：データの形にまちがいのないもの
-  function playablePool() {
-    return ctx.state.questions.filter(function (q) {
-      return Q.validate.checkQuestion(q, ctx.state, q.genre).errors.length === 0;
-    });
-  }
-
   // 始められなければ、理由の文を返す
   function startPractice() {
     const b = ctx.state.balance;
-    const pool = playablePool();
+    const pool = Q.picker.fresh(Q.picker.playable(ctx.state));
     const chk = Q.panel.check(pool, b);
     if (!chk.ok) {
       const mainNames = b.set.mustIncludeOneOf.map(function (id) { return ctx.state.genreMap[id].name; }).join('か');
@@ -43,7 +36,7 @@ window.Quiz = window.Quiz || {};
       score: 0,
       streak: 0,
       maxStreak: 0,
-      history: []
+      history: [], added: 0
     };
     $('play-header').hidden = false;
     showPanels();
@@ -85,17 +78,7 @@ window.Quiz = window.Quiz || {};
   }
 
   function onAnswer(res) {
-    let pts = null;
-    if (res.correct) {
-      Q.save.addCorrect();
-      set.streak++;
-      set.maxStreak = Math.max(set.maxStreak, set.streak);
-      pts = Q.score.calc(res.q, ctx.state.balance, res.remaining, res.total, set.streak);
-      set.score += pts.total;
-    } else {
-      set.streak = 0;
-    }
-    set.history.push({ q: res.q, correct: res.correct, timedOut: res.timedOut, points: pts ? pts.total : 0 });
+    const pts = Q.score.record(set, res, ctx.state.balance);
     updateHeader();
     const isLast = set.index >= set.rounds.length - 1;
     Q.quiz.showFeedback(res, pts, set.streak, isLast, next);
@@ -106,7 +89,13 @@ window.Quiz = window.Quiz || {};
     if (set.index >= set.rounds.length) {
       $('play-header').hidden = true;
       const perfect = set.history.every(function (h) { return h.correct; });
-      Q.result.show(set, ctx, perfect ? { note: '全問正解！', celebrate: true, scene: 'resultPerfect' } : null);
+      Q.result.show(set, ctx, {
+        title: 'いろいろなジャンルの結果',
+        note: perfect ? '全問正解！' : '',
+        celebrate: perfect,
+        scene: perfect ? 'resultPerfect' : null,
+        again: startPractice
+      });
     } else {
       showPanels();
     }

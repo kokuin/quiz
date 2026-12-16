@@ -1,0 +1,14 @@
+{
+  "genre": "zatu",
+  "topics": [
+    {"id": "food", "name": "食べ物・飲み物", "color": "#d9692b"},
+    {"id": "life", "name": "生き物", "color": "#3a9a4e"},
+    {"id": "word", "name": "言葉の由来", "color": "#8a56c2"},
+    {"id": "tool", "name": "道具とくらし", "color": "#5b7083"},
+    {"id": "place", "name": "世界と日本", "color": "#d4433a"},
+    {"id": "play", "name": "スポーツ・遊び", "color": "#b98a00"},
+    {"id": "cult", "name": "文化と行事", "color": "#c2458b"},
+    {"id": "sci", "name": "宇宙・科学", "color": "#3567d1"},
+    {"id": "brand", "name": "会社と商品", "color": "#0f8f9c"}
+  ]
+}

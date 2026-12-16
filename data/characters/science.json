@@ -2,6 +2,7 @@
   "name": "シズク",
   "intro": "クールでやさしい科学者",
   "ready": true,
+  "skill": {"id": "time", "name": "時間をふやす", "desc": "残り時間を10秒ふやす"},
   "images": {
     "normal": "assets/character/science/normal.webp",
     "happy": "assets/character/science/happy.webp",
@@ -42,7 +43,7 @@
       "まずは1問。小さな一歩が大切です。",
       "エンドレスは、集中力の実験に向いています。",
       "アルバムの記録は順調ですか。",
-      "練習は、確実に力になります。",
+      "復習は、確実に力になります。",
       "深呼吸を1回。では、始めましょう。",
       "あなたが来ると、研究室が少し明るくなります。"
     ],

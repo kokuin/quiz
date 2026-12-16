@@ -18,6 +18,7 @@ window.Quiz = window.Quiz || {};
       Q.effect.stopConfetti();
       Q.album.cancel();
     }
+    Q.cutin.close();
     window.scrollTo(0, 0);
   }
 
@@ -43,15 +44,25 @@ window.Quiz = window.Quiz || {};
     $('menu-name').textContent = Q.save.getNickname();
     Q.character.renew();
     Q.character.put('menu-chara', 'menu');
+    const titleName = Q.titles.nowName();
+    $('menu-title').textContent = titleName;
+    $('menu-title').hidden = !titleName;
+    $('stage-note').textContent = Q.stage.noteText();
     $('btn-pick').hidden = !Q.character.isReady();
     $('btn-pick').textContent = Q.character.buttonText();
     $('btn-album').hidden = !Q.album.isReady();
-    $('btn-album').textContent = Q.album.buttonText();
+    $('album-note').textContent = Q.album.countText();
     $('btn-album').classList.toggle('has-new', Q.album.hasNew());
     $('menu-message').textContent = message || '';
-    $('btn-endless').textContent = Q.endless.title();
+    $('endless-title').textContent = Q.endless.title();
     $('endless-note').textContent = Q.endless.noteText();
     $('endless-best').textContent = Q.endless.bestText();
+    const missed = Q.review.count();
+    $('btn-review').disabled = missed === 0;
+    $('review-note').textContent = missed ? 'のこり' + missed + '問' : 'いまはありません';
+    $('zukan-note').textContent = Q.zukan.count() + ' / ' + Q.zukan.total() + '問';
+    $('btn-titles').hidden = !Q.titles.isReady();
+    $('titles-note').textContent = Q.titles.countText();
     const n = Q.report.count();
     $('btn-reports').hidden = n === 0;
     $('btn-reports').textContent = '報告した問題（' + n + '件）';
@@ -133,6 +144,7 @@ window.Quiz = window.Quiz || {};
   async function loadExtras() {
     try { await Q.character.load(); } catch (e) { console.warn(e.message); }
     try { Q.album.init(await Q.data.getJSON('data/rewards.json')); } catch (e) { console.warn(e.message); }
+    try { Q.titles.setData(await Q.data.getJSON('data/titles.json')); } catch (e) { console.warn(e.message); }
   }
 
   // ---------- 起動 ----------
@@ -154,12 +166,19 @@ window.Quiz = window.Quiz || {};
     Q.character.put('title-chara', 'title');
     Q.sound.init(state.balance.sound);
     Q.effect.init(state.balance.effect);
+    Q.cutin.init(state.balance.cutin);
     ctx.state = state;
     tap.textContent = 'タップしてスタート';
     tap.classList.remove('is-loading');
   }
 
-  let lastMode = 'practice'; // 結果画面の「もう一度」で同じモードを始めるため
+  // ボタンを押したら始める。始められないときは、理由をメニューに出す
+  function onStart(id, start) {
+    $(id).addEventListener('click', function () {
+      const msg = start();
+      if (msg) $('menu-message').textContent = msg;
+    });
+  }
 
   function setup() {
     const max = 10;
@@ -184,26 +203,22 @@ window.Quiz = window.Quiz || {};
     });
 
     // メニュー
-    $('btn-practice').addEventListener('click', function () {
-      lastMode = 'practice';
-      const msg = Q.game.startPractice();
-      if (msg) $('menu-message').textContent = msg;
-    });
-    $('btn-endless').addEventListener('click', function () {
-      lastMode = 'endless';
-      const msg = Q.endless.start();
-      if (msg) $('menu-message').textContent = msg;
-    });
+    $('btn-stage').addEventListener('click', Q.stage.showMap);
+    onStart('btn-practice', Q.game.startPractice);
+    onStart('btn-endless', Q.endless.start);
+    onStart('btn-review', Q.review.start);
+    $('btn-zukan').addEventListener('click', Q.zukan.show);
+    $('btn-titles').addEventListener('click', Q.titles.show);
+    $('menu-title').addEventListener('click', Q.titles.show);
     $('btn-rename').addEventListener('click', toNameScreen);
     $('btn-album').addEventListener('click', function () {
       Q.album.render();
       show('screen-album');
     });
     $('btn-pick').addEventListener('click', function () {
-      Q.character.renderPick();
-      show('screen-pick');
+      Q.character.openPick(ctx, function () { toMenu(); });
     });
-    $('btn-pick-back').addEventListener('click', function () { toMenu(); });
+    $('btn-pick-back').addEventListener('click', Q.character.closePick);
     $('btn-album-back').addEventListener('click', function () { toMenu(); });
     $('btn-sound').addEventListener('click', function () {
       Q.sound.setOn(!Q.sound.isOn());
@@ -213,7 +228,8 @@ window.Quiz = window.Quiz || {};
 
     // 遊んでいるあいだの「やめる」
     $('btn-quit').addEventListener('click', function () {
-      if (Q.endless.isActive()) Q.endless.quit();
+      const mode = [Q.stage, Q.endless, Q.review].filter(function (m) { return m.isActive(); })[0];
+      if (mode) mode.quit();
       else Q.game.quit();
     });
     $('btn-reports').addEventListener('click', toReports);
@@ -228,14 +244,6 @@ window.Quiz = window.Quiz || {};
     });
     $('btn-report-back').addEventListener('click', function () { toMenu(); });
 
-    // 結果
-    $('btn-again').addEventListener('click', function () {
-      Q.character.renew();
-      const msg = lastMode === 'endless' ? Q.endless.start() : Q.game.startPractice();
-      if (msg) toMenu(msg);
-    });
-    $('btn-to-menu').addEventListener('click', function () { toMenu(); });
-
     // 小窓
     $('confirm-yes').addEventListener('click', function () { closeConfirm(true); });
     $('confirm-no').addEventListener('click', function () { closeConfirm(false); });
@@ -245,6 +253,9 @@ window.Quiz = window.Quiz || {};
     Q.album.setup();
     Q.game.init(ctx);
     Q.endless.init(ctx);
+    [Q.stage, Q.review, Q.zukan, Q.titles].forEach(function (m) { m.init(ctx); });
+    [Q.stage, Q.zukan, Q.titles].forEach(function (m) { m.setup(); });
+    Q.result.setup(ctx);
     load();
   }
 

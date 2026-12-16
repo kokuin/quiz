@@ -4,6 +4,7 @@
     {
       "id": "zatu-0001",
       "genre": "zatu",
+      "topic": "food",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -25,6 +26,7 @@
     {
       "id": "zatu-0002",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -43,6 +45,7 @@
     {
       "id": "zatu-0003",
       "genre": "zatu",
+      "topic": "brand",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -64,6 +67,7 @@
     {
       "id": "zatu-0004",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "common",
@@ -85,6 +89,7 @@
     {
       "id": "zatu-0005",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -106,6 +111,7 @@
     {
       "id": "zatu-0006",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -127,6 +133,7 @@
     {
       "id": "zatu-0007",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -148,6 +155,7 @@
     {
       "id": "zatu-0008",
       "genre": "zatu",
+      "topic": "tool",
       "level": 1,
       "type": "input",
       "style": "normal",
@@ -166,6 +174,7 @@
     {
       "id": "zatu-0009",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -187,6 +196,7 @@
     {
       "id": "zatu-0010",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "hint",
@@ -212,6 +222,7 @@
     {
       "id": "zatu-0011",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "desuga",
@@ -233,6 +244,7 @@
     {
       "id": "zatu-0012",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -254,6 +266,7 @@
     {
       "id": "zatu-0013",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -275,6 +288,7 @@
     {
       "id": "zatu-0014",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -296,6 +310,7 @@
     {
       "id": "zatu-0015",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -317,6 +332,7 @@
     {
       "id": "zatu-0016",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -338,6 +354,7 @@
     {
       "id": "zatu-0017",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -359,6 +376,7 @@
     {
       "id": "zatu-0018",
       "genre": "zatu",
+      "topic": "brand",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -380,6 +398,7 @@
     {
       "id": "zatu-0019",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "common",
@@ -401,6 +420,7 @@
     {
       "id": "zatu-0020",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -422,6 +442,7 @@
     {
       "id": "zatu-0021",
       "genre": "zatu",
+      "topic": "tool",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -443,6 +464,7 @@
     {
       "id": "zatu-0022",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -464,6 +486,7 @@
     {
       "id": "zatu-0023",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -482,6 +505,7 @@
     {
       "id": "zatu-0024",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "input",
       "style": "hint",
@@ -507,6 +531,7 @@
     {
       "id": "zatu-0025",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -525,6 +550,7 @@
     {
       "id": "zatu-0026",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -543,6 +569,7 @@
     {
       "id": "zatu-0027",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -562,6 +589,7 @@
     {
       "id": "zatu-0028",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -581,6 +609,7 @@
     {
       "id": "zatu-0029",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -602,6 +631,7 @@
     {
       "id": "zatu-0030",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -623,6 +653,7 @@
     {
       "id": "zatu-0031",
       "genre": "zatu",
+      "topic": "word",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -644,6 +675,7 @@
     {
       "id": "zatu-0032",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -665,6 +697,7 @@
     {
       "id": "zatu-0033",
       "genre": "zatu",
+      "topic": "brand",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -686,6 +719,7 @@
     {
       "id": "zatu-0034",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -707,6 +741,7 @@
     {
       "id": "zatu-0035",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -728,6 +763,7 @@
     {
       "id": "zatu-0036",
       "genre": "zatu",
+      "topic": "brand",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -749,6 +785,7 @@
     {
       "id": "zatu-0037",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -770,6 +807,7 @@
     {
       "id": "zatu-0038",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -791,6 +829,7 @@
     {
       "id": "zatu-0039",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -812,6 +851,7 @@
     {
       "id": "zatu-0040",
       "genre": "zatu",
+      "topic": "life",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -833,6 +873,7 @@
     {
       "id": "zatu-0041",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -854,6 +895,7 @@
     {
       "id": "zatu-0042",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -875,6 +917,7 @@
     {
       "id": "zatu-0043",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -896,6 +939,7 @@
     {
       "id": "zatu-0044",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -917,6 +961,7 @@
     {
       "id": "zatu-0045",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -938,6 +983,7 @@
     {
       "id": "zatu-0046",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "common",
@@ -959,6 +1005,7 @@
     {
       "id": "zatu-0047",
       "genre": "zatu",
+      "topic": "food",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -980,6 +1027,7 @@
     {
       "id": "zatu-0048",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -1001,6 +1049,7 @@
     {
       "id": "zatu-0049",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -1022,6 +1071,7 @@
     {
       "id": "zatu-0050",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -1043,6 +1093,7 @@
     {
       "id": "zatu-0051",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -1064,6 +1115,7 @@
     {
       "id": "zatu-0052",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "hint",
@@ -1089,6 +1141,7 @@
     {
       "id": "zatu-0053",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -1109,6 +1162,7 @@
     {
       "id": "zatu-0054",
       "genre": "zatu",
+      "topic": "tool",
       "level": 1,
       "type": "input",
       "style": "normal",
@@ -1127,6 +1181,7 @@
     {
       "id": "zatu-0055",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -1146,6 +1201,7 @@
     {
       "id": "zatu-0056",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "input",
       "style": "desuga",
@@ -1166,6 +1222,7 @@
     {
       "id": "zatu-0057",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -1184,6 +1241,7 @@
     {
       "id": "zatu-0058",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -1202,6 +1260,7 @@
     {
       "id": "zatu-0059",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "common",
@@ -1223,6 +1282,7 @@
     {
       "id": "zatu-0060",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -1244,6 +1304,7 @@
     {
       "id": "zatu-0061",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -1265,6 +1326,7 @@
     {
       "id": "zatu-0062",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -1286,6 +1348,7 @@
     {
       "id": "zatu-0063",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -1307,6 +1370,7 @@
     {
       "id": "zatu-0064",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -1328,6 +1392,7 @@
     {
       "id": "zatu-0065",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -1349,6 +1414,7 @@
     {
       "id": "zatu-0066",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -1370,6 +1436,7 @@
     {
       "id": "zatu-0067",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -1391,6 +1458,7 @@
     {
       "id": "zatu-0068",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -1412,6 +1480,7 @@
     {
       "id": "zatu-0069",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -1433,6 +1502,7 @@
     {
       "id": "zatu-0070",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -1454,6 +1524,7 @@
     {
       "id": "zatu-0071",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -1475,6 +1546,7 @@
     {
       "id": "zatu-0072",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -1496,6 +1568,7 @@
     {
       "id": "zatu-0073",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -1517,6 +1590,7 @@
     {
       "id": "zatu-0074",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -1538,6 +1612,7 @@
     {
       "id": "zatu-0075",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -1558,6 +1633,7 @@
     {
       "id": "zatu-0076",
       "genre": "zatu",
+      "topic": "sci",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -1579,6 +1655,7 @@
     {
       "id": "zatu-0077",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -1600,6 +1677,7 @@
     {
       "id": "zatu-0078",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -1618,6 +1696,7 @@
     {
       "id": "zatu-0079",
       "genre": "zatu",
+      "topic": "place",
       "level": 1,
       "type": "input",
       "style": "normal",
@@ -1636,6 +1715,7 @@
     {
       "id": "zatu-0080",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -1654,6 +1734,7 @@
     {
       "id": "zatu-0081",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -1675,6 +1756,7 @@
     {
       "id": "zatu-0082",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -1696,6 +1778,7 @@
     {
       "id": "zatu-0083",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -1717,6 +1800,7 @@
     {
       "id": "zatu-0084",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -1738,6 +1822,7 @@
     {
       "id": "zatu-0085",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -1756,6 +1841,7 @@
     {
       "id": "zatu-0086",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -1777,6 +1863,7 @@
     {
       "id": "zatu-0087",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -1798,6 +1885,7 @@
     {
       "id": "zatu-0088",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -1816,6 +1904,7 @@
     {
       "id": "zatu-0089",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -1837,6 +1926,7 @@
     {
       "id": "zatu-0090",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -1858,6 +1948,7 @@
     {
       "id": "zatu-0091",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -1879,6 +1970,7 @@
     {
       "id": "zatu-0092",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -1901,6 +1993,7 @@
     {
       "id": "zatu-0093",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -1922,6 +2015,7 @@
     {
       "id": "zatu-0094",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "hint",
@@ -1947,6 +2041,7 @@
     {
       "id": "zatu-0095",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -1968,6 +2063,7 @@
     {
       "id": "zatu-0096",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -1989,6 +2085,7 @@
     {
       "id": "zatu-0097",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -2010,6 +2107,7 @@
     {
       "id": "zatu-0098",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -2031,6 +2129,7 @@
     {
       "id": "zatu-0099",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -2052,6 +2151,7 @@
     {
       "id": "zatu-0100",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -2073,6 +2173,7 @@
     {
       "id": "zatu-0101",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -2094,6 +2195,7 @@
     {
       "id": "zatu-0102",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -2115,6 +2217,7 @@
     {
       "id": "zatu-0103",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -2134,6 +2237,7 @@
     {
       "id": "zatu-0104",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -2153,6 +2257,7 @@
     {
       "id": "zatu-0105",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -2174,6 +2279,7 @@
     {
       "id": "zatu-0106",
       "genre": "zatu",
+      "topic": "sci",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -2195,6 +2301,7 @@
     {
       "id": "zatu-0107",
       "genre": "zatu",
+      "topic": "sci",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -2216,6 +2323,7 @@
     {
       "id": "zatu-0108",
       "genre": "zatu",
+      "topic": "sci",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -2237,6 +2345,7 @@
     {
       "id": "zatu-0109",
       "genre": "zatu",
+      "topic": "brand",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -2258,6 +2367,7 @@
     {
       "id": "zatu-0110",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -2279,6 +2389,7 @@
     {
       "id": "zatu-0111",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -2300,6 +2411,7 @@
     {
       "id": "zatu-0112",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -2321,6 +2433,7 @@
     {
       "id": "zatu-0113",
       "genre": "zatu",
+      "topic": "brand",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -2342,6 +2455,7 @@
     {
       "id": "zatu-0114",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -2363,6 +2477,7 @@
     {
       "id": "zatu-0115",
       "genre": "zatu",
+      "topic": "brand",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -2384,6 +2499,7 @@
     {
       "id": "zatu-0116",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -2405,6 +2521,7 @@
     {
       "id": "zatu-0117",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -2424,6 +2541,7 @@
     {
       "id": "zatu-0118",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -2445,6 +2563,7 @@
     {
       "id": "zatu-0119",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -2466,6 +2585,7 @@
     {
       "id": "zatu-0120",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -2487,6 +2607,7 @@
     {
       "id": "zatu-0121",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "common",
@@ -2508,6 +2629,7 @@
     {
       "id": "zatu-0122",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -2529,6 +2651,7 @@
     {
       "id": "zatu-0123",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -2550,6 +2673,7 @@
     {
       "id": "zatu-0124",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -2571,6 +2695,7 @@
     {
       "id": "zatu-0125",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -2592,6 +2717,7 @@
     {
       "id": "zatu-0126",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -2613,6 +2739,7 @@
     {
       "id": "zatu-0127",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "hint",
@@ -2638,6 +2765,7 @@
     {
       "id": "zatu-0128",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -2659,6 +2787,7 @@
     {
       "id": "zatu-0129",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -2680,6 +2809,7 @@
     {
       "id": "zatu-0130",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -2701,6 +2831,7 @@
     {
       "id": "zatu-0131",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -2722,6 +2853,7 @@
     {
       "id": "zatu-0132",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -2743,6 +2875,7 @@
     {
       "id": "zatu-0133",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -2764,6 +2897,7 @@
     {
       "id": "zatu-0134",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -2785,6 +2919,7 @@
     {
       "id": "zatu-0135",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -2806,6 +2941,7 @@
     {
       "id": "zatu-0136",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -2824,6 +2960,7 @@
     {
       "id": "zatu-0137",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -2845,6 +2982,7 @@
     {
       "id": "zatu-0138",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -2866,6 +3004,7 @@
     {
       "id": "zatu-0139",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -2885,6 +3024,7 @@
     {
       "id": "zatu-0140",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -2906,6 +3046,7 @@
     {
       "id": "zatu-0141",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -2924,6 +3065,7 @@
     {
       "id": "zatu-0142",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -2945,6 +3087,7 @@
     {
       "id": "zatu-0143",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -2966,6 +3109,7 @@
     {
       "id": "zatu-0144",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -2987,6 +3131,7 @@
     {
       "id": "zatu-0145",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -3008,6 +3153,7 @@
     {
       "id": "zatu-0146",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "desuga",
@@ -3029,6 +3175,7 @@
     {
       "id": "zatu-0147",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -3050,6 +3197,7 @@
     {
       "id": "zatu-0148",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -3071,6 +3219,7 @@
     {
       "id": "zatu-0149",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -3092,6 +3241,7 @@
     {
       "id": "zatu-0150",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -3113,6 +3263,7 @@
     {
       "id": "zatu-0151",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "input",
       "style": "desuga",
@@ -3131,6 +3282,7 @@
     {
       "id": "zatu-0152",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -3149,6 +3301,7 @@
     {
       "id": "zatu-0153",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -3167,6 +3320,7 @@
     {
       "id": "zatu-0154",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -3188,6 +3342,7 @@
     {
       "id": "zatu-0155",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -3206,6 +3361,7 @@
     {
       "id": "zatu-0156",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -3224,6 +3380,7 @@
     {
       "id": "zatu-0157",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -3242,6 +3399,7 @@
     {
       "id": "zatu-0158",
       "genre": "zatu",
+      "topic": "sci",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -3263,6 +3421,7 @@
     {
       "id": "zatu-0159",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -3284,6 +3443,7 @@
     {
       "id": "zatu-0160",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -3305,6 +3465,7 @@
     {
       "id": "zatu-0161",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -3326,6 +3487,7 @@
     {
       "id": "zatu-0162",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -3347,6 +3509,7 @@
     {
       "id": "zatu-0163",
       "genre": "zatu",
+      "topic": "brand",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -3368,6 +3531,7 @@
     {
       "id": "zatu-0164",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -3389,6 +3553,7 @@
     {
       "id": "zatu-0165",
       "genre": "zatu",
+      "topic": "brand",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -3410,6 +3575,7 @@
     {
       "id": "zatu-0166",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -3431,6 +3597,7 @@
     {
       "id": "zatu-0167",
       "genre": "zatu",
+      "topic": "brand",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -3452,6 +3619,7 @@
     {
       "id": "zatu-0168",
       "genre": "zatu",
+      "topic": "brand",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -3470,6 +3638,7 @@
     {
       "id": "zatu-0169",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -3491,6 +3660,7 @@
     {
       "id": "zatu-0170",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -3512,6 +3682,7 @@
     {
       "id": "zatu-0171",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -3533,6 +3704,7 @@
     {
       "id": "zatu-0172",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -3554,6 +3726,7 @@
     {
       "id": "zatu-0173",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -3575,6 +3748,7 @@
     {
       "id": "zatu-0174",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -3593,6 +3767,7 @@
     {
       "id": "zatu-0175",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -3612,6 +3787,7 @@
     {
       "id": "zatu-0176",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -3633,6 +3809,7 @@
     {
       "id": "zatu-0177",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -3654,6 +3831,7 @@
     {
       "id": "zatu-0178",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -3675,6 +3853,7 @@
     {
       "id": "zatu-0179",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "input",
       "style": "hint",
@@ -3698,6 +3877,7 @@
     {
       "id": "zatu-0180",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -3719,6 +3899,7 @@
     {
       "id": "zatu-0181",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -3740,6 +3921,7 @@
     {
       "id": "zatu-0182",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -3761,6 +3943,7 @@
     {
       "id": "zatu-0183",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -3782,6 +3965,7 @@
     {
       "id": "zatu-0184",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -3803,6 +3987,7 @@
     {
       "id": "zatu-0185",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -3824,6 +4009,7 @@
     {
       "id": "zatu-0186",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -3845,6 +4031,7 @@
     {
       "id": "zatu-0187",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "common",
@@ -3866,6 +4053,7 @@
     {
       "id": "zatu-0188",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -3887,6 +4075,7 @@
     {
       "id": "zatu-0189",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -3908,6 +4097,7 @@
     {
       "id": "zatu-0190",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -3926,6 +4116,7 @@
     {
       "id": "zatu-0191",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -3944,6 +4135,7 @@
     {
       "id": "zatu-0192",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -3962,6 +4154,7 @@
     {
       "id": "zatu-0193",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -3983,6 +4176,7 @@
     {
       "id": "zatu-0194",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -4004,6 +4198,7 @@
     {
       "id": "zatu-0195",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -4025,6 +4220,7 @@
     {
       "id": "zatu-0196",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -4046,6 +4242,7 @@
     {
       "id": "zatu-0197",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -4067,6 +4264,7 @@
     {
       "id": "zatu-0198",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -4085,6 +4283,7 @@
     {
       "id": "zatu-0199",
       "genre": "zatu",
+      "topic": "sci",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -4106,6 +4305,7 @@
     {
       "id": "zatu-0200",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -4127,6 +4327,7 @@
     {
       "id": "zatu-0201",
       "genre": "zatu",
+      "topic": "sci",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -4148,6 +4349,7 @@
     {
       "id": "zatu-0202",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -4169,6 +4371,7 @@
     {
       "id": "zatu-0203",
       "genre": "zatu",
+      "topic": "cult",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -4190,6 +4393,7 @@
     {
       "id": "zatu-0204",
       "genre": "zatu",
+      "topic": "cult",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -4211,6 +4415,7 @@
     {
       "id": "zatu-0205",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -4232,6 +4437,7 @@
     {
       "id": "zatu-0206",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -4253,6 +4459,7 @@
     {
       "id": "zatu-0207",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -4274,6 +4481,7 @@
     {
       "id": "zatu-0208",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -4295,6 +4503,7 @@
     {
       "id": "zatu-0209",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -4316,6 +4525,7 @@
     {
       "id": "zatu-0210",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -4337,6 +4547,7 @@
     {
       "id": "zatu-0211",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -4358,6 +4569,7 @@
     {
       "id": "zatu-0212",
       "genre": "zatu",
+      "topic": "word",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -4379,6 +4591,7 @@
     {
       "id": "zatu-0213",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -4400,6 +4613,7 @@
     {
       "id": "zatu-0214",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -4421,6 +4635,7 @@
     {
       "id": "zatu-0215",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -4442,6 +4657,7 @@
     {
       "id": "zatu-0216",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -4463,6 +4679,7 @@
     {
       "id": "zatu-0217",
       "genre": "zatu",
+      "topic": "word",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -4484,6 +4701,7 @@
     {
       "id": "zatu-0218",
       "genre": "zatu",
+      "topic": "word",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -4505,6 +4723,7 @@
     {
       "id": "zatu-0219",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -4526,6 +4745,7 @@
     {
       "id": "zatu-0220",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -4547,6 +4767,7 @@
     {
       "id": "zatu-0221",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -4568,6 +4789,7 @@
     {
       "id": "zatu-0222",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -4589,6 +4811,7 @@
     {
       "id": "zatu-0223",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -4610,6 +4833,7 @@
     {
       "id": "zatu-0224",
       "genre": "zatu",
+      "topic": "brand",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -4631,6 +4855,7 @@
     {
       "id": "zatu-0225",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -4652,6 +4877,7 @@
     {
       "id": "zatu-0226",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -4671,6 +4897,7 @@
     {
       "id": "zatu-0227",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -4692,6 +4919,7 @@
     {
       "id": "zatu-0228",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -4713,6 +4941,7 @@
     {
       "id": "zatu-0229",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -4734,6 +4963,7 @@
     {
       "id": "zatu-0230",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -4755,6 +4985,7 @@
     {
       "id": "zatu-0231",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -4776,6 +5007,7 @@
     {
       "id": "zatu-0232",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -4797,6 +5029,7 @@
     {
       "id": "zatu-0233",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "common",
@@ -4818,6 +5051,7 @@
     {
       "id": "zatu-0234",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -4839,6 +5073,7 @@
     {
       "id": "zatu-0235",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -4860,6 +5095,7 @@
     {
       "id": "zatu-0236",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -4879,6 +5115,7 @@
     {
       "id": "zatu-0237",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -4900,6 +5137,7 @@
     {
       "id": "zatu-0238",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -4921,6 +5159,7 @@
     {
       "id": "zatu-0239",
       "genre": "zatu",
+      "topic": "food",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -4942,6 +5181,7 @@
     {
       "id": "zatu-0240",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -4963,6 +5203,7 @@
     {
       "id": "zatu-0241",
       "genre": "zatu",
+      "topic": "food",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -4984,6 +5225,7 @@
     {
       "id": "zatu-0242",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "input",
       "style": "hint",
@@ -5006,6 +5248,7 @@
     {
       "id": "zatu-0243",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5027,6 +5270,7 @@
     {
       "id": "zatu-0244",
       "genre": "zatu",
+      "topic": "tool",
       "level": 1,
       "type": "input",
       "style": "normal",
@@ -5045,6 +5289,7 @@
     {
       "id": "zatu-0245",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -5063,6 +5308,7 @@
     {
       "id": "zatu-0246",
       "genre": "zatu",
+      "topic": "play",
       "level": 1,
       "type": "input",
       "style": "normal",
@@ -5081,6 +5327,7 @@
     {
       "id": "zatu-0247",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -5102,6 +5349,7 @@
     {
       "id": "zatu-0248",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -5123,6 +5371,7 @@
     {
       "id": "zatu-0249",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5144,6 +5393,7 @@
     {
       "id": "zatu-0250",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5165,6 +5415,7 @@
     {
       "id": "zatu-0251",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -5184,6 +5435,7 @@
     {
       "id": "zatu-0252",
       "genre": "zatu",
+      "topic": "place",
       "level": 1,
       "type": "input",
       "style": "normal",
@@ -5202,6 +5454,7 @@
     {
       "id": "zatu-0253",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5223,6 +5476,7 @@
     {
       "id": "zatu-0254",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5244,6 +5498,7 @@
     {
       "id": "zatu-0255",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5265,6 +5520,7 @@
     {
       "id": "zatu-0256",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5286,6 +5542,7 @@
     {
       "id": "zatu-0257",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5307,6 +5564,7 @@
     {
       "id": "zatu-0258",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5328,6 +5586,7 @@
     {
       "id": "zatu-0259",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5349,6 +5608,7 @@
     {
       "id": "zatu-0260",
       "genre": "zatu",
+      "topic": "word",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -5370,6 +5630,7 @@
     {
       "id": "zatu-0261",
       "genre": "zatu",
+      "topic": "word",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -5391,6 +5652,7 @@
     {
       "id": "zatu-0262",
       "genre": "zatu",
+      "topic": "word",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -5412,6 +5674,7 @@
     {
       "id": "zatu-0263",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5433,6 +5696,7 @@
     {
       "id": "zatu-0264",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5454,6 +5718,7 @@
     {
       "id": "zatu-0265",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5475,6 +5740,7 @@
     {
       "id": "zatu-0266",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -5496,6 +5762,7 @@
     {
       "id": "zatu-0267",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5517,6 +5784,7 @@
     {
       "id": "zatu-0268",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5538,6 +5806,7 @@
     {
       "id": "zatu-0269",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5559,6 +5828,7 @@
     {
       "id": "zatu-0270",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -5580,6 +5850,7 @@
     {
       "id": "zatu-0271",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "input",
       "style": "hint",
@@ -5602,6 +5873,7 @@
     {
       "id": "zatu-0272",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5623,6 +5895,7 @@
     {
       "id": "zatu-0273",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5644,6 +5917,7 @@
     {
       "id": "zatu-0274",
       "genre": "zatu",
+      "topic": "life",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -5665,6 +5939,7 @@
     {
       "id": "zatu-0275",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5686,6 +5961,7 @@
     {
       "id": "zatu-0276",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5707,6 +5983,7 @@
     {
       "id": "zatu-0277",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5728,6 +6005,7 @@
     {
       "id": "zatu-0278",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "common",
@@ -5749,6 +6027,7 @@
     {
       "id": "zatu-0279",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5770,6 +6049,7 @@
     {
       "id": "zatu-0280",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5791,6 +6071,7 @@
     {
       "id": "zatu-0281",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5812,6 +6093,7 @@
     {
       "id": "zatu-0282",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5833,6 +6115,7 @@
     {
       "id": "zatu-0283",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -5852,6 +6135,7 @@
     {
       "id": "zatu-0284",
       "genre": "zatu",
+      "topic": "food",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -5873,6 +6157,7 @@
     {
       "id": "zatu-0285",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5894,6 +6179,7 @@
     {
       "id": "zatu-0286",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -5912,6 +6198,7 @@
     {
       "id": "zatu-0287",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5933,6 +6220,7 @@
     {
       "id": "zatu-0288",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5954,6 +6242,7 @@
     {
       "id": "zatu-0289",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -5975,6 +6264,7 @@
     {
       "id": "zatu-0290",
       "genre": "zatu",
+      "topic": "food",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -5996,6 +6286,7 @@
     {
       "id": "zatu-0291",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -6017,6 +6308,7 @@
     {
       "id": "zatu-0292",
       "genre": "zatu",
+      "topic": "play",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -6038,6 +6330,7 @@
     {
       "id": "zatu-0293",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -6056,6 +6349,7 @@
     {
       "id": "zatu-0294",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -6074,6 +6368,7 @@
     {
       "id": "zatu-0295",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -6092,6 +6387,7 @@
     {
       "id": "zatu-0296",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -6110,6 +6406,7 @@
     {
       "id": "zatu-0297",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -6131,6 +6428,7 @@
     {
       "id": "zatu-0298",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -6152,6 +6450,7 @@
     {
       "id": "zatu-0299",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -6173,6 +6472,7 @@
     {
       "id": "zatu-0300",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -6194,6 +6494,7 @@
     {
       "id": "zatu-0301",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -6215,6 +6516,7 @@
     {
       "id": "zatu-0302",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -6236,6 +6538,7 @@
     {
       "id": "zatu-0303",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -6257,6 +6560,7 @@
     {
       "id": "zatu-0304",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -6276,6 +6580,7 @@
     {
       "id": "zatu-0305",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -6294,6 +6599,7 @@
     {
       "id": "zatu-0306",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -6315,6 +6621,7 @@
     {
       "id": "zatu-0307",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -6336,6 +6643,7 @@
     {
       "id": "zatu-0308",
       "genre": "zatu",
+      "topic": "place",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -6357,6 +6665,7 @@
     {
       "id": "zatu-0309",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -6378,6 +6687,7 @@
     {
       "id": "zatu-0310",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -6399,6 +6709,7 @@
     {
       "id": "zatu-0311",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -6417,6 +6728,7 @@
     {
       "id": "zatu-0312",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -6438,6 +6750,7 @@
     {
       "id": "zatu-0313",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -6459,6 +6772,7 @@
     {
       "id": "zatu-0314",
       "genre": "zatu",
+      "topic": "life",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -6480,6 +6794,7 @@
     {
       "id": "zatu-0315",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -6498,6 +6813,7 @@
     {
       "id": "zatu-0316",
       "genre": "zatu",
+      "topic": "life",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -6519,6 +6835,7 @@
     {
       "id": "zatu-0317",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -6540,6 +6857,7 @@
     {
       "id": "zatu-0318",
       "genre": "zatu",
+      "topic": "food",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -6561,6 +6879,7 @@
     {
       "id": "zatu-0319",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -6582,6 +6901,7 @@
     {
       "id": "zatu-0320",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -6603,6 +6923,7 @@
     {
       "id": "zatu-0321",
       "genre": "zatu",
+      "topic": "play",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -6624,6 +6945,7 @@
     {
       "id": "zatu-0322",
       "genre": "zatu",
+      "topic": "play",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -6645,6 +6967,7 @@
     {
       "id": "zatu-0323",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -6663,6 +6986,7 @@
     {
       "id": "zatu-0324",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -6684,6 +7008,7 @@
     {
       "id": "zatu-0325",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -6705,6 +7030,7 @@
     {
       "id": "zatu-0326",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -6723,6 +7049,7 @@
     {
       "id": "zatu-0327",
       "genre": "zatu",
+      "topic": "place",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -6744,6 +7071,7 @@
     {
       "id": "zatu-0328",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -6765,6 +7093,7 @@
     {
       "id": "zatu-0329",
       "genre": "zatu",
+      "topic": "place",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -6786,6 +7115,7 @@
     {
       "id": "zatu-0330",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -6807,6 +7137,7 @@
     {
       "id": "zatu-0331",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -6828,6 +7159,7 @@
     {
       "id": "zatu-0332",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -6846,6 +7178,7 @@
     {
       "id": "zatu-0333",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -6867,6 +7200,7 @@
     {
       "id": "zatu-0334",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -6888,6 +7222,7 @@
     {
       "id": "zatu-0335",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -6909,6 +7244,7 @@
     {
       "id": "zatu-0336",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -6930,6 +7266,7 @@
     {
       "id": "zatu-0337",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -6949,6 +7286,7 @@
     {
       "id": "zatu-0338",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -6970,6 +7308,7 @@
     {
       "id": "zatu-0339",
       "genre": "zatu",
+      "topic": "place",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -6991,6 +7330,7 @@
     {
       "id": "zatu-0340",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -7012,6 +7352,7 @@
     {
       "id": "zatu-0341",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -7033,6 +7374,7 @@
     {
       "id": "zatu-0342",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -7054,6 +7396,7 @@
     {
       "id": "zatu-0343",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -7075,6 +7418,7 @@
     {
       "id": "zatu-0344",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -7096,6 +7440,7 @@
     {
       "id": "zatu-0345",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -7117,6 +7462,7 @@
     {
       "id": "zatu-0346",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -7138,6 +7484,7 @@
     {
       "id": "zatu-0347",
       "genre": "zatu",
+      "topic": "tool",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -7159,6 +7506,7 @@
     {
       "id": "zatu-0348",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -7177,6 +7525,7 @@
     {
       "id": "zatu-0349",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -7198,6 +7547,7 @@
     {
       "id": "zatu-0350",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -7219,6 +7569,7 @@
     {
       "id": "zatu-0351",
       "genre": "zatu",
+      "topic": "place",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -7240,6 +7591,7 @@
     {
       "id": "zatu-0352",
       "genre": "zatu",
+      "topic": "place",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -7261,6 +7613,7 @@
     {
       "id": "zatu-0353",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -7279,6 +7632,7 @@
     {
       "id": "zatu-0354",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -7297,6 +7651,7 @@
     {
       "id": "zatu-0355",
       "genre": "zatu",
+      "topic": "place",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -7318,6 +7673,7 @@
     {
       "id": "zatu-0356",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -7339,6 +7695,7 @@
     {
       "id": "zatu-0357",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -7360,6 +7717,7 @@
     {
       "id": "zatu-0358",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -7381,6 +7739,7 @@
     {
       "id": "zatu-0359",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -7399,6 +7758,7 @@
     {
       "id": "zatu-0360",
       "genre": "zatu",
+      "topic": "food",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -7420,6 +7780,7 @@
     {
       "id": "zatu-0361",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -7441,6 +7802,7 @@
     {
       "id": "zatu-0362",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -7462,6 +7824,7 @@
     {
       "id": "zatu-0363",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -7483,6 +7846,7 @@
     {
       "id": "zatu-0364",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -7504,6 +7868,7 @@
     {
       "id": "zatu-0365",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -7525,6 +7890,7 @@
     {
       "id": "zatu-0366",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -7546,6 +7912,7 @@
     {
       "id": "zatu-0367",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -7567,6 +7934,7 @@
     {
       "id": "zatu-0368",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -7588,6 +7956,7 @@
     {
       "id": "zatu-0369",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -7609,6 +7978,7 @@
     {
       "id": "zatu-0370",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -7630,6 +8000,7 @@
     {
       "id": "zatu-0371",
       "genre": "zatu",
+      "topic": "life",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -7651,6 +8022,7 @@
     {
       "id": "zatu-0372",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -7672,6 +8044,7 @@
     {
       "id": "zatu-0373",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -7693,6 +8066,7 @@
     {
       "id": "zatu-0374",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -7714,6 +8088,7 @@
     {
       "id": "zatu-0375",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -7735,6 +8110,7 @@
     {
       "id": "zatu-0376",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -7756,6 +8132,7 @@
     {
       "id": "zatu-0377",
       "genre": "zatu",
+      "topic": "food",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -7777,6 +8154,7 @@
     {
       "id": "zatu-0378",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -7795,6 +8173,7 @@
     {
       "id": "zatu-0379",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -7813,6 +8192,7 @@
     {
       "id": "zatu-0380",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -7834,6 +8214,7 @@
     {
       "id": "zatu-0381",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -7855,6 +8236,7 @@
     {
       "id": "zatu-0382",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -7874,6 +8256,7 @@
     {
       "id": "zatu-0383",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -7893,6 +8276,7 @@
     {
       "id": "zatu-0384",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -7914,6 +8298,7 @@
     {
       "id": "zatu-0385",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -7932,6 +8317,7 @@
     {
       "id": "zatu-0386",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -7953,6 +8339,7 @@
     {
       "id": "zatu-0387",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -7974,6 +8361,7 @@
     {
       "id": "zatu-0388",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -7995,6 +8383,7 @@
     {
       "id": "zatu-0389",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -8016,6 +8405,7 @@
     {
       "id": "zatu-0390",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -8037,6 +8427,7 @@
     {
       "id": "zatu-0391",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -8058,6 +8449,7 @@
     {
       "id": "zatu-0392",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -8079,6 +8471,7 @@
     {
       "id": "zatu-0393",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -8100,6 +8493,7 @@
     {
       "id": "zatu-0394",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -8121,6 +8515,7 @@
     {
       "id": "zatu-0395",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -8142,6 +8537,7 @@
     {
       "id": "zatu-0396",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -8160,6 +8556,7 @@
     {
       "id": "zatu-0397",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -8181,6 +8578,7 @@
     {
       "id": "zatu-0398",
       "genre": "zatu",
+      "topic": "life",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -8202,6 +8600,7 @@
     {
       "id": "zatu-0399",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -8223,6 +8622,7 @@
     {
       "id": "zatu-0400",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -8244,6 +8644,7 @@
     {
       "id": "zatu-0401",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -8265,6 +8666,7 @@
     {
       "id": "zatu-0402",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -8286,6 +8688,7 @@
     {
       "id": "zatu-0403",
       "genre": "zatu",
+      "topic": "life",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -8307,6 +8710,7 @@
     {
       "id": "zatu-0404",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -8328,6 +8732,7 @@
     {
       "id": "zatu-0405",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -8349,6 +8754,7 @@
     {
       "id": "zatu-0406",
       "genre": "zatu",
+      "topic": "life",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -8370,6 +8776,7 @@
     {
       "id": "zatu-0407",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -8389,6 +8796,7 @@
     {
       "id": "zatu-0408",
       "genre": "zatu",
+      "topic": "place",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -8410,6 +8818,7 @@
     {
       "id": "zatu-0409",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -8431,6 +8840,7 @@
     {
       "id": "zatu-0410",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -8452,6 +8862,7 @@
     {
       "id": "zatu-0411",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -8470,6 +8881,7 @@
     {
       "id": "zatu-0412",
       "genre": "zatu",
+      "topic": "sci",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -8488,6 +8900,7 @@
     {
       "id": "zatu-0413",
       "genre": "zatu",
+      "topic": "sci",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -8509,6 +8922,7 @@
     {
       "id": "zatu-0414",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -8530,6 +8944,7 @@
     {
       "id": "zatu-0415",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -8551,6 +8966,7 @@
     {
       "id": "zatu-0416",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -8572,6 +8988,7 @@
     {
       "id": "zatu-0417",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -8593,6 +9010,7 @@
     {
       "id": "zatu-0418",
       "genre": "zatu",
+      "topic": "life",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -8614,6 +9032,7 @@
     {
       "id": "zatu-0419",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -8635,6 +9054,7 @@
     {
       "id": "zatu-0420",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -8656,6 +9076,7 @@
     {
       "id": "zatu-0421",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -8677,6 +9098,7 @@
     {
       "id": "zatu-0422",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -8698,6 +9120,7 @@
     {
       "id": "zatu-0423",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -8719,6 +9142,7 @@
     {
       "id": "zatu-0424",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -8740,6 +9164,7 @@
     {
       "id": "zatu-0425",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -8761,6 +9186,7 @@
     {
       "id": "zatu-0426",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -8782,6 +9208,7 @@
     {
       "id": "zatu-0427",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -8803,6 +9230,7 @@
     {
       "id": "zatu-0428",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -8824,6 +9252,7 @@
     {
       "id": "zatu-0429",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -8845,6 +9274,7 @@
     {
       "id": "zatu-0430",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -8866,6 +9296,7 @@
     {
       "id": "zatu-0431",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -8887,6 +9318,7 @@
     {
       "id": "zatu-0432",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -8908,6 +9340,7 @@
     {
       "id": "zatu-0433",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -8929,6 +9362,7 @@
     {
       "id": "zatu-0434",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -8950,6 +9384,7 @@
     {
       "id": "zatu-0435",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -8971,6 +9406,7 @@
     {
       "id": "zatu-0436",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -8992,6 +9428,7 @@
     {
       "id": "zatu-0437",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -9013,6 +9450,7 @@
     {
       "id": "zatu-0438",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -9034,6 +9472,7 @@
     {
       "id": "zatu-0439",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -9055,6 +9494,7 @@
     {
       "id": "zatu-0440",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -9076,6 +9516,7 @@
     {
       "id": "zatu-0441",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -9097,6 +9538,7 @@
     {
       "id": "zatu-0442",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -9118,6 +9560,7 @@
     {
       "id": "zatu-0443",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -9139,6 +9582,7 @@
     {
       "id": "zatu-0444",
       "genre": "zatu",
+      "topic": "sci",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -9160,6 +9604,7 @@
     {
       "id": "zatu-0445",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -9181,6 +9626,7 @@
     {
       "id": "zatu-0446",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -9202,6 +9648,7 @@
     {
       "id": "zatu-0447",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -9223,6 +9670,7 @@
     {
       "id": "zatu-0448",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -9244,6 +9692,7 @@
     {
       "id": "zatu-0449",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -9265,6 +9714,7 @@
     {
       "id": "zatu-0450",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -9286,6 +9736,7 @@
     {
       "id": "zatu-0451",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -9307,6 +9758,7 @@
     {
       "id": "zatu-0452",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -9328,6 +9780,7 @@
     {
       "id": "zatu-0453",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -9349,6 +9802,7 @@
     {
       "id": "zatu-0454",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -9370,6 +9824,7 @@
     {
       "id": "zatu-0455",
       "genre": "zatu",
+      "topic": "life",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -9391,6 +9846,7 @@
     {
       "id": "zatu-0456",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -9409,6 +9865,7 @@
     {
       "id": "zatu-0457",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -9430,6 +9887,7 @@
     {
       "id": "zatu-0458",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -9451,6 +9909,7 @@
     {
       "id": "zatu-0459",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -9472,6 +9931,7 @@
     {
       "id": "zatu-0460",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -9493,6 +9953,7 @@
     {
       "id": "zatu-0461",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -9514,6 +9975,7 @@
     {
       "id": "zatu-0462",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -9535,6 +9997,7 @@
     {
       "id": "zatu-0463",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -9556,6 +10019,7 @@
     {
       "id": "zatu-0464",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -9577,6 +10041,7 @@
     {
       "id": "zatu-0465",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -9598,6 +10063,7 @@
     {
       "id": "zatu-0466",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -9619,6 +10085,7 @@
     {
       "id": "zatu-0467",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -9640,6 +10107,7 @@
     {
       "id": "zatu-0468",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -9661,6 +10129,7 @@
     {
       "id": "zatu-0469",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -9682,6 +10151,7 @@
     {
       "id": "zatu-0470",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -9703,6 +10173,7 @@
     {
       "id": "zatu-0471",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -9724,6 +10195,7 @@
     {
       "id": "zatu-0472",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -9745,6 +10217,7 @@
     {
       "id": "zatu-0473",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -9766,6 +10239,7 @@
     {
       "id": "zatu-0474",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -9787,6 +10261,7 @@
     {
       "id": "zatu-0475",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -9808,6 +10283,7 @@
     {
       "id": "zatu-0476",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -9829,6 +10305,7 @@
     {
       "id": "zatu-0477",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -9850,6 +10327,7 @@
     {
       "id": "zatu-0478",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -9871,6 +10349,7 @@
     {
       "id": "zatu-0479",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -9892,6 +10371,7 @@
     {
       "id": "zatu-0480",
       "genre": "zatu",
+      "topic": "cult",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -9913,6 +10393,7 @@
     {
       "id": "zatu-0481",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -9934,6 +10415,7 @@
     {
       "id": "zatu-0482",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -9955,6 +10437,7 @@
     {
       "id": "zatu-0483",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -9976,6 +10459,7 @@
     {
       "id": "zatu-0484",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -9997,6 +10481,7 @@
     {
       "id": "zatu-0485",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -10018,6 +10503,7 @@
     {
       "id": "zatu-0486",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -10039,6 +10525,7 @@
     {
       "id": "zatu-0487",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -10060,6 +10547,7 @@
     {
       "id": "zatu-0488",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -10081,6 +10569,7 @@
     {
       "id": "zatu-0489",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -10102,6 +10591,7 @@
     {
       "id": "zatu-0490",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -10123,6 +10613,7 @@
     {
       "id": "zatu-0491",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -10144,6 +10635,7 @@
     {
       "id": "zatu-0492",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -10165,6 +10657,7 @@
     {
       "id": "zatu-0493",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -10186,6 +10679,7 @@
     {
       "id": "zatu-0494",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -10207,6 +10701,7 @@
     {
       "id": "zatu-0495",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -10228,6 +10723,7 @@
     {
       "id": "zatu-0496",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -10249,6 +10745,7 @@
     {
       "id": "zatu-0497",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -10270,6 +10767,7 @@
     {
       "id": "zatu-0498",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -10291,6 +10789,7 @@
     {
       "id": "zatu-0499",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -10312,6 +10811,7 @@
     {
       "id": "zatu-0500",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -10333,6 +10833,7 @@
     {
       "id": "zatu-0501",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -10354,6 +10855,7 @@
     {
       "id": "zatu-0502",
       "genre": "zatu",
+      "topic": "play",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -10375,6 +10877,7 @@
     {
       "id": "zatu-0503",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -10396,6 +10899,7 @@
     {
       "id": "zatu-0504",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -10417,6 +10921,7 @@
     {
       "id": "zatu-0505",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -10438,6 +10943,7 @@
     {
       "id": "zatu-0506",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -10459,6 +10965,7 @@
     {
       "id": "zatu-0507",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -10480,6 +10987,7 @@
     {
       "id": "zatu-0508",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -10501,6 +11009,7 @@
     {
       "id": "zatu-0509",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -10522,6 +11031,7 @@
     {
       "id": "zatu-0510",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -10543,6 +11053,7 @@
     {
       "id": "zatu-0511",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -10564,6 +11075,7 @@
     {
       "id": "zatu-0512",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -10585,6 +11097,7 @@
     {
       "id": "zatu-0513",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -10606,6 +11119,7 @@
     {
       "id": "zatu-0514",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -10627,6 +11141,7 @@
     {
       "id": "zatu-0515",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -10649,6 +11164,7 @@
     {
       "id": "zatu-0516",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -10670,6 +11186,7 @@
     {
       "id": "zatu-0517",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -10691,6 +11208,7 @@
     {
       "id": "zatu-0518",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -10712,6 +11230,7 @@
     {
       "id": "zatu-0519",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -10733,6 +11252,7 @@
     {
       "id": "zatu-0520",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -10754,6 +11274,7 @@
     {
       "id": "zatu-0521",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "desuga",
@@ -10775,6 +11296,7 @@
     {
       "id": "zatu-0522",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -10796,6 +11318,7 @@
     {
       "id": "zatu-0523",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -10817,6 +11340,7 @@
     {
       "id": "zatu-0524",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -10838,6 +11362,7 @@
     {
       "id": "zatu-0525",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -10859,6 +11384,7 @@
     {
       "id": "zatu-0526",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -10880,6 +11406,7 @@
     {
       "id": "zatu-0527",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -10901,6 +11428,7 @@
     {
       "id": "zatu-0528",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -10922,6 +11450,7 @@
     {
       "id": "zatu-0529",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -10943,6 +11472,7 @@
     {
       "id": "zatu-0530",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -10964,6 +11494,7 @@
     {
       "id": "zatu-0531",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -10985,6 +11516,7 @@
     {
       "id": "zatu-0532",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -11006,6 +11538,7 @@
     {
       "id": "zatu-0533",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -11027,6 +11560,7 @@
     {
       "id": "zatu-0534",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -11048,6 +11582,7 @@
     {
       "id": "zatu-0535",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -11069,6 +11604,7 @@
     {
       "id": "zatu-0536",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -11090,6 +11626,7 @@
     {
       "id": "zatu-0537",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -11111,6 +11648,7 @@
     {
       "id": "zatu-0538",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -11132,6 +11670,7 @@
     {
       "id": "zatu-0539",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -11153,6 +11692,7 @@
     {
       "id": "zatu-0540",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -11174,6 +11714,7 @@
     {
       "id": "zatu-0541",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -11200,6 +11741,7 @@
     {
       "id": "zatu-0542",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -11221,6 +11763,7 @@
     {
       "id": "zatu-0543",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -11242,6 +11785,7 @@
     {
       "id": "zatu-0544",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -11261,6 +11805,7 @@
     {
       "id": "zatu-0545",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -11282,6 +11827,7 @@
     {
       "id": "zatu-0546",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -11303,6 +11849,7 @@
     {
       "id": "zatu-0547",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -11324,6 +11871,7 @@
     {
       "id": "zatu-0548",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -11345,6 +11893,7 @@
     {
       "id": "zatu-0549",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -11366,6 +11915,7 @@
     {
       "id": "zatu-0550",
       "genre": "zatu",
+      "topic": "cult",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -11384,6 +11934,7 @@
     {
       "id": "zatu-0551",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -11405,6 +11956,7 @@
     {
       "id": "zatu-0552",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -11426,6 +11978,7 @@
     {
       "id": "zatu-0553",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -11447,6 +12000,7 @@
     {
       "id": "zatu-0554",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -11468,6 +12022,7 @@
     {
       "id": "zatu-0555",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -11489,6 +12044,7 @@
     {
       "id": "zatu-0556",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -11510,6 +12066,7 @@
     {
       "id": "zatu-0557",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -11532,6 +12089,7 @@
     {
       "id": "zatu-0558",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -11553,6 +12111,7 @@
     {
       "id": "zatu-0559",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -11574,6 +12133,7 @@
     {
       "id": "zatu-0560",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -11595,6 +12155,7 @@
     {
       "id": "zatu-0561",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -11616,6 +12177,7 @@
     {
       "id": "zatu-0562",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -11637,6 +12199,7 @@
     {
       "id": "zatu-0563",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -11658,6 +12221,7 @@
     {
       "id": "zatu-0564",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -11679,6 +12243,7 @@
     {
       "id": "zatu-0565",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -11700,6 +12265,7 @@
     {
       "id": "zatu-0566",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -11721,6 +12287,7 @@
     {
       "id": "zatu-0567",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -11739,6 +12306,7 @@
     {
       "id": "zatu-0568",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -11760,6 +12328,7 @@
     {
       "id": "zatu-0569",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -11781,6 +12350,7 @@
     {
       "id": "zatu-0570",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -11802,6 +12372,7 @@
     {
       "id": "zatu-0571",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -11823,6 +12394,7 @@
     {
       "id": "zatu-0572",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -11844,6 +12416,7 @@
     {
       "id": "zatu-0573",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -11865,6 +12438,7 @@
     {
       "id": "zatu-0574",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -11886,6 +12460,7 @@
     {
       "id": "zatu-0575",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -11907,6 +12482,7 @@
     {
       "id": "zatu-0576",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -11928,6 +12504,7 @@
     {
       "id": "zatu-0577",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -11949,6 +12526,7 @@
     {
       "id": "zatu-0578",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -11970,6 +12548,7 @@
     {
       "id": "zatu-0579",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -11991,6 +12570,7 @@
     {
       "id": "zatu-0580",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12012,6 +12592,7 @@
     {
       "id": "zatu-0581",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12033,6 +12614,7 @@
     {
       "id": "zatu-0582",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -12054,6 +12636,7 @@
     {
       "id": "zatu-0583",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -12075,6 +12658,7 @@
     {
       "id": "zatu-0584",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -12096,6 +12680,7 @@
     {
       "id": "zatu-0585",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -12117,6 +12702,7 @@
     {
       "id": "zatu-0586",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -12138,6 +12724,7 @@
     {
       "id": "zatu-0587",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -12159,6 +12746,7 @@
     {
       "id": "zatu-0588",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -12180,6 +12768,7 @@
     {
       "id": "zatu-0589",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12201,6 +12790,7 @@
     {
       "id": "zatu-0590",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12222,6 +12812,7 @@
     {
       "id": "zatu-0591",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -12243,6 +12834,7 @@
     {
       "id": "zatu-0592",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12264,6 +12856,7 @@
     {
       "id": "zatu-0593",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -12283,6 +12876,7 @@
     {
       "id": "zatu-0594",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12304,6 +12898,7 @@
     {
       "id": "zatu-0595",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -12325,6 +12920,7 @@
     {
       "id": "zatu-0596",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12346,6 +12942,7 @@
     {
       "id": "zatu-0597",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -12367,6 +12964,7 @@
     {
       "id": "zatu-0598",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12388,6 +12986,7 @@
     {
       "id": "zatu-0599",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12409,6 +13008,7 @@
     {
       "id": "zatu-0600",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12430,6 +13030,7 @@
     {
       "id": "zatu-0601",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -12448,6 +13049,7 @@
     {
       "id": "zatu-0602",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12469,6 +13071,7 @@
     {
       "id": "zatu-0603",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12490,6 +13093,7 @@
     {
       "id": "zatu-0604",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12511,6 +13115,7 @@
     {
       "id": "zatu-0605",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12532,6 +13137,7 @@
     {
       "id": "zatu-0606",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12553,6 +13159,7 @@
     {
       "id": "zatu-0607",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -12574,6 +13181,7 @@
     {
       "id": "zatu-0608",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -12592,6 +13200,7 @@
     {
       "id": "zatu-0609",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12613,6 +13222,7 @@
     {
       "id": "zatu-0610",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -12634,6 +13244,7 @@
     {
       "id": "zatu-0611",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12655,6 +13266,7 @@
     {
       "id": "zatu-0612",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12676,6 +13288,7 @@
     {
       "id": "zatu-0613",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12697,6 +13310,7 @@
     {
       "id": "zatu-0614",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12718,6 +13332,7 @@
     {
       "id": "zatu-0615",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12739,6 +13354,7 @@
     {
       "id": "zatu-0616",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12760,6 +13376,7 @@
     {
       "id": "zatu-0617",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12781,6 +13398,7 @@
     {
       "id": "zatu-0618",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12802,6 +13420,7 @@
     {
       "id": "zatu-0619",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -12823,6 +13442,7 @@
     {
       "id": "zatu-0620",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12844,6 +13464,7 @@
     {
       "id": "zatu-0621",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12865,6 +13486,7 @@
     {
       "id": "zatu-0622",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -12886,6 +13508,7 @@
     {
       "id": "zatu-0623",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -12907,6 +13530,7 @@
     {
       "id": "zatu-0624",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12928,6 +13552,7 @@
     {
       "id": "zatu-0625",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12949,6 +13574,7 @@
     {
       "id": "zatu-0626",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -12970,6 +13596,7 @@
     {
       "id": "zatu-0627",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -12991,6 +13618,7 @@
     {
       "id": "zatu-0628",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13012,6 +13640,7 @@
     {
       "id": "zatu-0629",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13033,6 +13662,7 @@
     {
       "id": "zatu-0630",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -13054,6 +13684,7 @@
     {
       "id": "zatu-0631",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13075,6 +13706,7 @@
     {
       "id": "zatu-0632",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13096,6 +13728,7 @@
     {
       "id": "zatu-0633",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -13118,6 +13751,7 @@
     {
       "id": "zatu-0634",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -13138,6 +13772,7 @@
     {
       "id": "zatu-0635",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -13159,6 +13794,7 @@
     {
       "id": "zatu-0636",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -13180,6 +13816,7 @@
     {
       "id": "zatu-0637",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -13201,6 +13838,7 @@
     {
       "id": "zatu-0638",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13222,6 +13860,7 @@
     {
       "id": "zatu-0639",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -13243,6 +13882,7 @@
     {
       "id": "zatu-0640",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13264,6 +13904,7 @@
     {
       "id": "zatu-0641",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13285,6 +13926,7 @@
     {
       "id": "zatu-0642",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13306,6 +13948,7 @@
     {
       "id": "zatu-0643",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13327,6 +13970,7 @@
     {
       "id": "zatu-0644",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -13348,6 +13992,7 @@
     {
       "id": "zatu-0645",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -13369,6 +14014,7 @@
     {
       "id": "zatu-0646",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13390,6 +14036,7 @@
     {
       "id": "zatu-0647",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13411,6 +14058,7 @@
     {
       "id": "zatu-0648",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -13429,6 +14077,7 @@
     {
       "id": "zatu-0649",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -13450,6 +14099,7 @@
     {
       "id": "zatu-0650",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13471,6 +14121,7 @@
     {
       "id": "zatu-0651",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13492,6 +14143,7 @@
     {
       "id": "zatu-0652",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13513,6 +14165,7 @@
     {
       "id": "zatu-0653",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -13534,6 +14187,7 @@
     {
       "id": "zatu-0654",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13555,6 +14209,7 @@
     {
       "id": "zatu-0655",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13576,6 +14231,7 @@
     {
       "id": "zatu-0656",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -13597,6 +14253,7 @@
     {
       "id": "zatu-0657",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -13618,6 +14275,7 @@
     {
       "id": "zatu-0658",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -13639,6 +14297,7 @@
     {
       "id": "zatu-0659",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13660,6 +14319,7 @@
     {
       "id": "zatu-0660",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13681,6 +14341,7 @@
     {
       "id": "zatu-0661",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13702,6 +14363,7 @@
     {
       "id": "zatu-0662",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13723,6 +14385,7 @@
     {
       "id": "zatu-0663",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13744,6 +14407,7 @@
     {
       "id": "zatu-0664",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13765,6 +14429,7 @@
     {
       "id": "zatu-0665",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13786,6 +14451,7 @@
     {
       "id": "zatu-0666",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13807,6 +14473,7 @@
     {
       "id": "zatu-0667",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13828,6 +14495,7 @@
     {
       "id": "zatu-0668",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -13849,6 +14517,7 @@
     {
       "id": "zatu-0669",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13870,6 +14539,7 @@
     {
       "id": "zatu-0670",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13891,6 +14561,7 @@
     {
       "id": "zatu-0671",
       "genre": "zatu",
+      "topic": "cult",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -13912,6 +14583,7 @@
     {
       "id": "zatu-0672",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13933,6 +14605,7 @@
     {
       "id": "zatu-0673",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13954,6 +14627,7 @@
     {
       "id": "zatu-0674",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13975,6 +14649,7 @@
     {
       "id": "zatu-0675",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -13996,6 +14671,7 @@
     {
       "id": "zatu-0676",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -14017,6 +14693,7 @@
     {
       "id": "zatu-0677",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -14038,6 +14715,7 @@
     {
       "id": "zatu-0678",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -14059,6 +14737,7 @@
     {
       "id": "zatu-0679",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -14080,6 +14759,7 @@
     {
       "id": "zatu-0680",
       "genre": "zatu",
+      "topic": "sci",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -14101,6 +14781,7 @@
     {
       "id": "zatu-0681",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -14122,6 +14803,7 @@
     {
       "id": "zatu-0682",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -14143,6 +14825,7 @@
     {
       "id": "zatu-0683",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -14164,6 +14847,7 @@
     {
       "id": "zatu-0684",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -14185,6 +14869,7 @@
     {
       "id": "zatu-0685",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -14206,6 +14891,7 @@
     {
       "id": "zatu-0686",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -14227,6 +14913,7 @@
     {
       "id": "zatu-0687",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -14248,6 +14935,7 @@
     {
       "id": "zatu-0688",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -14266,6 +14954,7 @@
     {
       "id": "zatu-0689",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -14287,6 +14976,7 @@
     {
       "id": "zatu-0690",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -14308,6 +14998,7 @@
     {
       "id": "zatu-0691",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -14326,6 +15017,7 @@
     {
       "id": "zatu-0692",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -14347,6 +15039,7 @@
     {
       "id": "zatu-0693",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -14373,6 +15066,7 @@
     {
       "id": "zatu-0694",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -14394,6 +15088,7 @@
     {
       "id": "zatu-0695",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -14415,6 +15110,7 @@
     {
       "id": "zatu-0696",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -14436,6 +15132,7 @@
     {
       "id": "zatu-0697",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -14457,6 +15154,7 @@
     {
       "id": "zatu-0698",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -14478,6 +15176,7 @@
     {
       "id": "zatu-0699",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -14499,6 +15198,7 @@
     {
       "id": "zatu-0700",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -14520,6 +15220,7 @@
     {
       "id": "zatu-0701",
       "genre": "zatu",
+      "topic": "cult",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -14542,6 +15243,7 @@
     {
       "id": "zatu-0702",
       "genre": "zatu",
+      "topic": "cult",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -14563,6 +15265,7 @@
     {
       "id": "zatu-0703",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -14584,6 +15287,7 @@
     {
       "id": "zatu-0704",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -14605,6 +15309,7 @@
     {
       "id": "zatu-0705",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -14626,6 +15331,7 @@
     {
       "id": "zatu-0706",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -14647,6 +15353,7 @@
     {
       "id": "zatu-0707",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -14668,6 +15375,7 @@
     {
       "id": "zatu-0708",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -14689,6 +15397,7 @@
     {
       "id": "zatu-0709",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -14710,6 +15419,7 @@
     {
       "id": "zatu-0710",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -14731,6 +15441,7 @@
     {
       "id": "zatu-0711",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -14752,6 +15463,7 @@
     {
       "id": "zatu-0712",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -14773,6 +15485,7 @@
     {
       "id": "zatu-0713",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -14794,6 +15507,7 @@
     {
       "id": "zatu-0714",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -14815,6 +15529,7 @@
     {
       "id": "zatu-0715",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -14836,6 +15551,7 @@
     {
       "id": "zatu-0716",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -14857,6 +15573,7 @@
     {
       "id": "zatu-0717",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -14878,6 +15595,7 @@
     {
       "id": "zatu-0718",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -14899,6 +15617,7 @@
     {
       "id": "zatu-0719",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -14924,6 +15643,7 @@
     {
       "id": "zatu-0720",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -14945,6 +15665,7 @@
     {
       "id": "zatu-0721",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -14966,6 +15687,7 @@
     {
       "id": "zatu-0722",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -14987,6 +15709,7 @@
     {
       "id": "zatu-0723",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -15008,6 +15731,7 @@
     {
       "id": "zatu-0724",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -15029,6 +15753,7 @@
     {
       "id": "zatu-0725",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -15051,6 +15776,7 @@
     {
       "id": "zatu-0726",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -15072,6 +15798,7 @@
     {
       "id": "zatu-0727",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -15093,6 +15820,7 @@
     {
       "id": "zatu-0728",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -15114,6 +15842,7 @@
     {
       "id": "zatu-0729",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -15135,6 +15864,7 @@
     {
       "id": "zatu-0730",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -15156,6 +15886,7 @@
     {
       "id": "zatu-0731",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -15177,6 +15908,7 @@
     {
       "id": "zatu-0732",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -15198,6 +15930,7 @@
     {
       "id": "zatu-0733",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -15219,6 +15952,7 @@
     {
       "id": "zatu-0734",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -15240,6 +15974,7 @@
     {
       "id": "zatu-0735",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -15261,6 +15996,7 @@
     {
       "id": "zatu-0736",
       "genre": "zatu",
+      "topic": "cult",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -15282,6 +16018,7 @@
     {
       "id": "zatu-0737",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -15303,6 +16040,7 @@
     {
       "id": "zatu-0738",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -15324,6 +16062,7 @@
     {
       "id": "zatu-0739",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -15345,6 +16084,7 @@
     {
       "id": "zatu-0740",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -15366,6 +16106,7 @@
     {
       "id": "zatu-0741",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -15387,6 +16128,7 @@
     {
       "id": "zatu-0742",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -15408,6 +16150,7 @@
     {
       "id": "zatu-0743",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -15426,6 +16169,7 @@
     {
       "id": "zatu-0744",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -15447,6 +16191,7 @@
     {
       "id": "zatu-0745",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -15468,6 +16213,7 @@
     {
       "id": "zatu-0746",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -15489,6 +16235,7 @@
     {
       "id": "zatu-0747",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -15510,6 +16257,7 @@
     {
       "id": "zatu-0748",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -15531,6 +16279,7 @@
     {
       "id": "zatu-0749",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -15552,6 +16301,7 @@
     {
       "id": "zatu-0750",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -15573,6 +16323,7 @@
     {
       "id": "zatu-0751",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -15594,6 +16345,7 @@
     {
       "id": "zatu-0752",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -15615,6 +16367,7 @@
     {
       "id": "zatu-0753",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -15633,6 +16386,7 @@
     {
       "id": "zatu-0754",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -15654,6 +16408,7 @@
     {
       "id": "zatu-0755",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -15675,6 +16430,7 @@
     {
       "id": "zatu-0756",
       "genre": "zatu",
+      "topic": "sci",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -15696,6 +16452,7 @@
     {
       "id": "zatu-0757",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -15717,6 +16474,7 @@
     {
       "id": "zatu-0758",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -15738,6 +16496,7 @@
     {
       "id": "zatu-0759",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -15759,6 +16518,7 @@
     {
       "id": "zatu-0760",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -15780,6 +16540,7 @@
     {
       "id": "zatu-0761",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -15801,6 +16562,7 @@
     {
       "id": "zatu-0762",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -15822,6 +16584,7 @@
     {
       "id": "zatu-0763",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -15841,6 +16604,7 @@
     {
       "id": "zatu-0764",
       "genre": "zatu",
+      "topic": "sci",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -15862,6 +16626,7 @@
     {
       "id": "zatu-0765",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -15883,6 +16648,7 @@
     {
       "id": "zatu-0766",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -15904,6 +16670,7 @@
     {
       "id": "zatu-0767",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -15925,6 +16692,7 @@
     {
       "id": "zatu-0768",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -15946,6 +16714,7 @@
     {
       "id": "zatu-0769",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -15967,6 +16736,7 @@
     {
       "id": "zatu-0770",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -15988,6 +16758,7 @@
     {
       "id": "zatu-0771",
       "genre": "zatu",
+      "topic": "life",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -16009,6 +16780,7 @@
     {
       "id": "zatu-0772",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -16028,6 +16800,7 @@
     {
       "id": "zatu-0773",
       "genre": "zatu",
+      "topic": "food",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -16049,6 +16822,7 @@
     {
       "id": "zatu-0774",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -16070,6 +16844,7 @@
     {
       "id": "zatu-0775",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -16091,6 +16866,7 @@
     {
       "id": "zatu-0776",
       "genre": "zatu",
+      "topic": "food",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -16112,6 +16888,7 @@
     {
       "id": "zatu-0777",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -16133,6 +16910,7 @@
     {
       "id": "zatu-0778",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -16154,6 +16932,7 @@
     {
       "id": "zatu-0779",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -16175,6 +16954,7 @@
     {
       "id": "zatu-0780",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -16196,6 +16976,7 @@
     {
       "id": "zatu-0781",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -16217,6 +16998,7 @@
     {
       "id": "zatu-0782",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -16236,6 +17018,7 @@
     {
       "id": "zatu-0783",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -16257,6 +17040,7 @@
     {
       "id": "zatu-0784",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -16278,6 +17062,7 @@
     {
       "id": "zatu-0785",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -16299,6 +17084,7 @@
     {
       "id": "zatu-0786",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -16320,6 +17106,7 @@
     {
       "id": "zatu-0787",
       "genre": "zatu",
+      "topic": "word",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -16341,6 +17128,7 @@
     {
       "id": "zatu-0788",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -16362,6 +17150,7 @@
     {
       "id": "zatu-0789",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -16383,6 +17172,7 @@
     {
       "id": "zatu-0790",
       "genre": "zatu",
+      "topic": "play",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -16404,6 +17194,7 @@
     {
       "id": "zatu-0791",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -16425,6 +17216,7 @@
     {
       "id": "zatu-0792",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -16446,6 +17238,7 @@
     {
       "id": "zatu-0793",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -16467,6 +17260,7 @@
     {
       "id": "zatu-0794",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -16488,6 +17282,7 @@
     {
       "id": "zatu-0795",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -16509,6 +17304,7 @@
     {
       "id": "zatu-0796",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -16530,6 +17326,7 @@
     {
       "id": "zatu-0797",
       "genre": "zatu",
+      "topic": "cult",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -16549,6 +17346,7 @@
     {
       "id": "zatu-0798",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -16570,6 +17368,7 @@
     {
       "id": "zatu-0799",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -16591,6 +17390,7 @@
     {
       "id": "zatu-0800",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -16612,6 +17412,7 @@
     {
       "id": "zatu-0801",
       "genre": "zatu",
+      "topic": "brand",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -16633,6 +17434,7 @@
     {
       "id": "zatu-0802",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -16654,6 +17456,7 @@
     {
       "id": "zatu-0803",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -16675,6 +17478,7 @@
     {
       "id": "zatu-0804",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -16696,6 +17500,7 @@
     {
       "id": "zatu-0805",
       "genre": "zatu",
+      "topic": "word",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -16717,6 +17522,7 @@
     {
       "id": "zatu-0806",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -16738,6 +17544,7 @@
     {
       "id": "zatu-0807",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -16759,6 +17566,7 @@
     {
       "id": "zatu-0808",
       "genre": "zatu",
+      "topic": "sci",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -16780,6 +17588,7 @@
     {
       "id": "zatu-0809",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -16801,6 +17610,7 @@
     {
       "id": "zatu-0810",
       "genre": "zatu",
+      "topic": "life",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -16822,6 +17632,7 @@
     {
       "id": "zatu-0811",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -16843,6 +17654,7 @@
     {
       "id": "zatu-0812",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -16864,6 +17676,7 @@
     {
       "id": "zatu-0813",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -16885,6 +17698,7 @@
     {
       "id": "zatu-0814",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -16906,6 +17720,7 @@
     {
       "id": "zatu-0815",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -16927,6 +17742,7 @@
     {
       "id": "zatu-0816",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -16948,6 +17764,7 @@
     {
       "id": "zatu-0817",
       "genre": "zatu",
+      "topic": "life",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -16969,6 +17786,7 @@
     {
       "id": "zatu-0818",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -16990,6 +17808,7 @@
     {
       "id": "zatu-0819",
       "genre": "zatu",
+      "topic": "life",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -17011,6 +17830,7 @@
     {
       "id": "zatu-0820",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -17032,6 +17852,7 @@
     {
       "id": "zatu-0821",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -17052,6 +17873,7 @@
     {
       "id": "zatu-0822",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -17073,6 +17895,7 @@
     {
       "id": "zatu-0823",
       "genre": "zatu",
+      "topic": "word",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -17094,6 +17917,7 @@
     {
       "id": "zatu-0824",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -17115,6 +17939,7 @@
     {
       "id": "zatu-0825",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -17136,6 +17961,7 @@
     {
       "id": "zatu-0826",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -17157,6 +17983,7 @@
     {
       "id": "zatu-0827",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -17178,6 +18005,7 @@
     {
       "id": "zatu-0828",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -17199,6 +18027,7 @@
     {
       "id": "zatu-0829",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -17219,6 +18048,7 @@
     {
       "id": "zatu-0830",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -17237,6 +18067,7 @@
     {
       "id": "zatu-0831",
       "genre": "zatu",
+      "topic": "food",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -17258,6 +18089,7 @@
     {
       "id": "zatu-0832",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -17279,6 +18111,7 @@
     {
       "id": "zatu-0833",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -17300,6 +18133,7 @@
     {
       "id": "zatu-0834",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -17321,6 +18155,7 @@
     {
       "id": "zatu-0835",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -17342,6 +18177,7 @@
     {
       "id": "zatu-0836",
       "genre": "zatu",
+      "topic": "place",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -17363,6 +18199,7 @@
     {
       "id": "zatu-0837",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -17384,6 +18221,7 @@
     {
       "id": "zatu-0838",
       "genre": "zatu",
+      "topic": "cult",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -17405,6 +18243,7 @@
     {
       "id": "zatu-0839",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -17426,6 +18265,7 @@
     {
       "id": "zatu-0840",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -17447,6 +18287,7 @@
     {
       "id": "zatu-0841",
       "genre": "zatu",
+      "topic": "cult",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -17468,6 +18309,7 @@
     {
       "id": "zatu-0842",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -17489,6 +18331,7 @@
     {
       "id": "zatu-0843",
       "genre": "zatu",
+      "topic": "word",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -17510,6 +18353,7 @@
     {
       "id": "zatu-0844",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -17531,6 +18375,7 @@
     {
       "id": "zatu-0845",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -17552,6 +18397,7 @@
     {
       "id": "zatu-0846",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -17573,6 +18419,7 @@
     {
       "id": "zatu-0847",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -17594,6 +18441,7 @@
     {
       "id": "zatu-0848",
       "genre": "zatu",
+      "topic": "cult",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -17615,6 +18463,7 @@
     {
       "id": "zatu-0849",
       "genre": "zatu",
+      "topic": "play",
       "level": 1,
       "type": "input",
       "style": "normal",
@@ -17634,6 +18483,7 @@
     {
       "id": "zatu-0850",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -17655,6 +18505,7 @@
     {
       "id": "zatu-0851",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -17673,6 +18524,7 @@
     {
       "id": "zatu-0852",
       "genre": "zatu",
+      "topic": "tool",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -17694,6 +18546,7 @@
     {
       "id": "zatu-0853",
       "genre": "zatu",
+      "topic": "cult",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -17715,6 +18568,7 @@
     {
       "id": "zatu-0854",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -17736,6 +18590,7 @@
     {
       "id": "zatu-0855",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -17757,6 +18612,7 @@
     {
       "id": "zatu-0856",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -17778,6 +18634,7 @@
     {
       "id": "zatu-0857",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -17799,6 +18656,7 @@
     {
       "id": "zatu-0858",
       "genre": "zatu",
+      "topic": "tool",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -17820,6 +18678,7 @@
     {
       "id": "zatu-0859",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -17841,6 +18700,7 @@
     {
       "id": "zatu-0860",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -17859,6 +18719,7 @@
     {
       "id": "zatu-0861",
       "genre": "zatu",
+      "topic": "life",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -17880,6 +18741,7 @@
     {
       "id": "zatu-0862",
       "genre": "zatu",
+      "topic": "life",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -17901,6 +18763,7 @@
     {
       "id": "zatu-0863",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -17922,6 +18785,7 @@
     {
       "id": "zatu-0864",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -17943,6 +18807,7 @@
     {
       "id": "zatu-0865",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -17964,6 +18829,7 @@
     {
       "id": "zatu-0866",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -17985,6 +18851,7 @@
     {
       "id": "zatu-0867",
       "genre": "zatu",
+      "topic": "sci",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -18006,6 +18873,7 @@
     {
       "id": "zatu-0868",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -18025,6 +18893,7 @@
     {
       "id": "zatu-0869",
       "genre": "zatu",
+      "topic": "sci",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -18046,6 +18915,7 @@
     {
       "id": "zatu-0870",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -18068,6 +18938,7 @@
     {
       "id": "zatu-0871",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -18089,6 +18960,7 @@
     {
       "id": "zatu-0872",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -18110,6 +18982,7 @@
     {
       "id": "zatu-0873",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -18129,6 +19002,7 @@
     {
       "id": "zatu-0874",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -18150,6 +19024,7 @@
     {
       "id": "zatu-0875",
       "genre": "zatu",
+      "topic": "food",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -18171,6 +19046,7 @@
     {
       "id": "zatu-0876",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -18192,6 +19068,7 @@
     {
       "id": "zatu-0877",
       "genre": "zatu",
+      "topic": "place",
       "level": 1,
       "type": "input",
       "style": "normal",
@@ -18211,6 +19088,7 @@
     {
       "id": "zatu-0878",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -18232,6 +19110,7 @@
     {
       "id": "zatu-0879",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -18253,6 +19132,7 @@
     {
       "id": "zatu-0880",
       "genre": "zatu",
+      "topic": "food",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -18274,6 +19154,7 @@
     {
       "id": "zatu-0881",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -18295,6 +19176,7 @@
     {
       "id": "zatu-0882",
       "genre": "zatu",
+      "topic": "life",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -18316,6 +19198,7 @@
     {
       "id": "zatu-0883",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -18337,6 +19220,7 @@
     {
       "id": "zatu-0884",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -18358,6 +19242,7 @@
     {
       "id": "zatu-0885",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -18379,6 +19264,7 @@
     {
       "id": "zatu-0886",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -18400,6 +19286,7 @@
     {
       "id": "zatu-0887",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -18421,6 +19308,7 @@
     {
       "id": "zatu-0888",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -18442,6 +19330,7 @@
     {
       "id": "zatu-0889",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -18463,6 +19352,7 @@
     {
       "id": "zatu-0890",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -18484,6 +19374,7 @@
     {
       "id": "zatu-0891",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -18505,6 +19396,7 @@
     {
       "id": "zatu-0892",
       "genre": "zatu",
+      "topic": "cult",
       "level": 1,
       "type": "input",
       "style": "normal",
@@ -18523,6 +19415,7 @@
     {
       "id": "zatu-0893",
       "genre": "zatu",
+      "topic": "cult",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -18544,6 +19437,7 @@
     {
       "id": "zatu-0894",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -18565,6 +19459,7 @@
     {
       "id": "zatu-0895",
       "genre": "zatu",
+      "topic": "cult",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -18586,6 +19481,7 @@
     {
       "id": "zatu-0896",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -18607,6 +19503,7 @@
     {
       "id": "zatu-0897",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -18628,6 +19525,7 @@
     {
       "id": "zatu-0898",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -18649,6 +19547,7 @@
     {
       "id": "zatu-0899",
       "genre": "zatu",
+      "topic": "cult",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -18670,6 +19569,7 @@
     {
       "id": "zatu-0900",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -18691,6 +19591,7 @@
     {
       "id": "zatu-0901",
       "genre": "zatu",
+      "topic": "tool",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -18712,6 +19613,7 @@
     {
       "id": "zatu-0902",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -18733,6 +19635,7 @@
     {
       "id": "zatu-0903",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -18754,6 +19657,7 @@
     {
       "id": "zatu-0904",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -18775,6 +19679,7 @@
     {
       "id": "zatu-0905",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -18796,6 +19701,7 @@
     {
       "id": "zatu-0906",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -18817,6 +19723,7 @@
     {
       "id": "zatu-0907",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -18838,6 +19745,7 @@
     {
       "id": "zatu-0908",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -18859,6 +19767,7 @@
     {
       "id": "zatu-0909",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -18880,6 +19789,7 @@
     {
       "id": "zatu-0910",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -18899,6 +19809,7 @@
     {
       "id": "zatu-0911",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -18920,6 +19831,7 @@
     {
       "id": "zatu-0912",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -18941,6 +19853,7 @@
     {
       "id": "zatu-0913",
       "genre": "zatu",
+      "topic": "place",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -18962,6 +19875,7 @@
     {
       "id": "zatu-0914",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -18983,6 +19897,7 @@
     {
       "id": "zatu-0915",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -19004,6 +19919,7 @@
     {
       "id": "zatu-0916",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -19025,6 +19941,7 @@
     {
       "id": "zatu-0917",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -19046,6 +19963,7 @@
     {
       "id": "zatu-0918",
       "genre": "zatu",
+      "topic": "cult",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -19067,6 +19985,7 @@
     {
       "id": "zatu-0919",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -19088,6 +20007,7 @@
     {
       "id": "zatu-0920",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -19109,6 +20029,7 @@
     {
       "id": "zatu-0921",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -19130,6 +20051,7 @@
     {
       "id": "zatu-0922",
       "genre": "zatu",
+      "topic": "sci",
       "level": 1,
       "type": "input",
       "style": "normal",
@@ -19149,6 +20071,7 @@
     {
       "id": "zatu-0923",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -19170,6 +20093,7 @@
     {
       "id": "zatu-0924",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -19191,6 +20115,7 @@
     {
       "id": "zatu-0925",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -19212,6 +20137,7 @@
     {
       "id": "zatu-0926",
       "genre": "zatu",
+      "topic": "play",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -19233,6 +20159,7 @@
     {
       "id": "zatu-0927",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "input",
       "style": "normal",
@@ -19251,6 +20178,7 @@
     {
       "id": "zatu-0928",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -19272,6 +20200,7 @@
     {
       "id": "zatu-0929",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -19293,6 +20222,7 @@
     {
       "id": "zatu-0930",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -19314,6 +20244,7 @@
     {
       "id": "zatu-0931",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -19335,6 +20266,7 @@
     {
       "id": "zatu-0932",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -19356,6 +20288,7 @@
     {
       "id": "zatu-0933",
       "genre": "zatu",
+      "topic": "word",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -19377,6 +20310,7 @@
     {
       "id": "zatu-0934",
       "genre": "zatu",
+      "topic": "word",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -19398,6 +20332,7 @@
     {
       "id": "zatu-0935",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -19419,6 +20354,7 @@
     {
       "id": "zatu-0936",
       "genre": "zatu",
+      "topic": "life",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -19440,6 +20376,7 @@
     {
       "id": "zatu-0937",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -19461,6 +20398,7 @@
     {
       "id": "zatu-0938",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -19481,6 +20419,7 @@
     {
       "id": "zatu-0939",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -19502,6 +20441,7 @@
     {
       "id": "zatu-0940",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -19523,6 +20463,7 @@
     {
       "id": "zatu-0941",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -19544,6 +20485,7 @@
     {
       "id": "zatu-0942",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -19565,6 +20507,7 @@
     {
       "id": "zatu-0943",
       "genre": "zatu",
+      "topic": "tool",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -19586,6 +20529,7 @@
     {
       "id": "zatu-0944",
       "genre": "zatu",
+      "topic": "tool",
       "level": 1,
       "type": "input",
       "style": "normal",
@@ -19607,6 +20551,7 @@
     {
       "id": "zatu-0945",
       "genre": "zatu",
+      "topic": "cult",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -19628,6 +20573,7 @@
     {
       "id": "zatu-0946",
       "genre": "zatu",
+      "topic": "food",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -19649,6 +20595,7 @@
     {
       "id": "zatu-0947",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -19670,6 +20617,7 @@
     {
       "id": "zatu-0948",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -19691,6 +20639,7 @@
     {
       "id": "zatu-0949",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -19712,6 +20661,7 @@
     {
       "id": "zatu-0950",
       "genre": "zatu",
+      "topic": "word",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -19733,6 +20683,7 @@
     {
       "id": "zatu-0951",
       "genre": "zatu",
+      "topic": "life",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -19754,6 +20705,7 @@
     {
       "id": "zatu-0952",
       "genre": "zatu",
+      "topic": "life",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -19775,6 +20727,7 @@
     {
       "id": "zatu-0953",
       "genre": "zatu",
+      "topic": "word",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -19796,6 +20749,7 @@
     {
       "id": "zatu-0954",
       "genre": "zatu",
+      "topic": "food",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -19817,6 +20771,7 @@
     {
       "id": "zatu-0955",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -19838,6 +20793,7 @@
     {
       "id": "zatu-0956",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -19859,6 +20815,7 @@
     {
       "id": "zatu-0957",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -19880,6 +20837,7 @@
     {
       "id": "zatu-0958",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -19901,6 +20859,7 @@
     {
       "id": "zatu-0959",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -19922,6 +20881,7 @@
     {
       "id": "zatu-0960",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -19943,6 +20903,7 @@
     {
       "id": "zatu-0961",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -19964,6 +20925,7 @@
     {
       "id": "zatu-0962",
       "genre": "zatu",
+      "topic": "food",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -19985,6 +20947,7 @@
     {
       "id": "zatu-0963",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -20006,6 +20969,7 @@
     {
       "id": "zatu-0964",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -20027,6 +20991,7 @@
     {
       "id": "zatu-0965",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -20048,6 +21013,7 @@
     {
       "id": "zatu-0966",
       "genre": "zatu",
+      "topic": "cult",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -20069,6 +21035,7 @@
     {
       "id": "zatu-0967",
       "genre": "zatu",
+      "topic": "word",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -20090,6 +21057,7 @@
     {
       "id": "zatu-0968",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -20111,6 +21079,7 @@
     {
       "id": "zatu-0969",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -20132,6 +21101,7 @@
     {
       "id": "zatu-0970",
       "genre": "zatu",
+      "topic": "word",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -20153,6 +21123,7 @@
     {
       "id": "zatu-0971",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -20174,6 +21145,7 @@
     {
       "id": "zatu-0972",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -20195,6 +21167,7 @@
     {
       "id": "zatu-0973",
       "genre": "zatu",
+      "topic": "word",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -20216,6 +21189,7 @@
     {
       "id": "zatu-0974",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -20237,6 +21211,7 @@
     {
       "id": "zatu-0975",
       "genre": "zatu",
+      "topic": "word",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -20258,6 +21233,7 @@
     {
       "id": "zatu-0976",
       "genre": "zatu",
+      "topic": "word",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -20279,6 +21255,7 @@
     {
       "id": "zatu-0977",
       "genre": "zatu",
+      "topic": "word",
       "level": 1,
       "type": "input",
       "style": "normal",
@@ -20301,6 +21278,7 @@
     {
       "id": "zatu-0978",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -20326,6 +21304,7 @@
     {
       "id": "zatu-0979",
       "genre": "zatu",
+      "topic": "place",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -20347,6 +21326,7 @@
     {
       "id": "zatu-0980",
       "genre": "zatu",
+      "topic": "word",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -20368,6 +21348,7 @@
     {
       "id": "zatu-0981",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -20389,6 +21370,7 @@
     {
       "id": "zatu-0982",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -20410,6 +21392,7 @@
     {
       "id": "zatu-0983",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -20431,6 +21414,7 @@
     {
       "id": "zatu-0984",
       "genre": "zatu",
+      "topic": "tool",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -20452,6 +21436,7 @@
     {
       "id": "zatu-0985",
       "genre": "zatu",
+      "topic": "tool",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -20473,6 +21458,7 @@
     {
       "id": "zatu-0986",
       "genre": "zatu",
+      "topic": "play",
       "level": 3,
       "type": "choice",
       "style": "normal",
@@ -20494,6 +21480,7 @@
     {
       "id": "zatu-0987",
       "genre": "zatu",
+      "topic": "life",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -20515,6 +21502,7 @@
     {
       "id": "zatu-0988",
       "genre": "zatu",
+      "topic": "cult",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -20536,6 +21524,7 @@
     {
       "id": "zatu-0989",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -20555,6 +21544,7 @@
     {
       "id": "zatu-0990",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -20576,6 +21566,7 @@
     {
       "id": "zatu-0991",
       "genre": "zatu",
+      "topic": "sci",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -20597,6 +21588,7 @@
     {
       "id": "zatu-0992",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -20618,6 +21610,7 @@
     {
       "id": "zatu-0993",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -20639,6 +21632,7 @@
     {
       "id": "zatu-0994",
       "genre": "zatu",
+      "topic": "brand",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -20660,6 +21654,7 @@
     {
       "id": "zatu-0995",
       "genre": "zatu",
+      "topic": "cult",
       "level": 2,
       "type": "input",
       "style": "normal",
@@ -20678,6 +21673,7 @@
     {
       "id": "zatu-0996",
       "genre": "zatu",
+      "topic": "cult",
       "level": 1,
       "type": "choice",
       "style": "normal",
@@ -20699,6 +21695,7 @@
     {
       "id": "zatu-0997",
       "genre": "zatu",
+      "topic": "sci",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -20720,6 +21717,7 @@
     {
       "id": "zatu-0998",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -20741,6 +21739,7 @@
     {
       "id": "zatu-0999",
       "genre": "zatu",
+      "topic": "food",
       "level": 2,
       "type": "choice",
       "style": "normal",
@@ -20762,6 +21761,7 @@
     {
       "id": "zatu-1000",
       "genre": "zatu",
+      "topic": "word",
       "level": 2,
       "type": "choice",
       "style": "normal",

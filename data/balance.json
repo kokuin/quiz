@@ -27,6 +27,20 @@
     "genre": "zatu",
     "lives": 3
   },
+  "help": {
+    "uses": 2,
+    "addSeconds": 10,
+    "decoys": "木石水火山本枚鳥馬米"
+  },
+  "review": {
+    "questions": 10
+  },
+  "cutin": {
+    "at": [3, 5, 10, 15, 20, 25, 30, 40, 50, 75, 100],
+    "pictureFrom": 10,
+    "ms": 1500,
+    "pictureMs": 2600
+  },
   "sound": {
     "volume": 0.5,
     "warnSeconds": 5

@@ -29,5 +29,23 @@ window.Quiz = window.Quiz || {};
     };
   }
 
-  Q.score = { basePoints: basePoints, calc: calc };
+  // 1問答えたあと、挑戦（run）の点数・連続正解・履歴と、端末の記録を更新する。正解なら点数の内わけを返す
+  // run.added は、この挑戦で図鑑に新しく入った数
+  function record(run, res, balance) {
+    let pts = null;
+    if (res.correct) {
+      run.streak++;
+      run.maxStreak = Math.max(run.maxStreak, run.streak);
+      pts = calc(res.q, balance, res.remaining, res.total, run.streak);
+      run.score += pts.total;
+    } else {
+      run.streak = 0;
+    }
+    res.added = Q.save.recordAnswer(res.q.id, res.correct, run.streak) && !!res.q.topic;
+    if (res.added) run.added++;
+    run.history.push({ q: res.q, correct: res.correct, timedOut: res.timedOut, points: pts ? pts.total : 0 });
+    return pts;
+  }
+
+  Q.score = { record: record, basePoints: basePoints, calc: calc };
 })(window.Quiz);

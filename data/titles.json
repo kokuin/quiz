@@ -1,0 +1,38 @@
+{
+  "titles": [
+    {"id": "stage-1", "name": "はじめの一歩", "kind": "stage", "need": 1},
+    {"id": "stage-5", "name": "雑学の見習い", "kind": "stage", "need": 5},
+    {"id": "stage-10", "name": "広場の人気者", "kind": "stage", "need": 10},
+    {"id": "stage-20", "name": "キラキラ通りの顔", "kind": "stage", "need": 20},
+    {"id": "stage-30", "name": "谷をこえた冒険者", "kind": "stage", "need": 30},
+    {"id": "stage-40", "name": "研究所の博士", "kind": "stage", "need": 40},
+    {"id": "stage-50", "name": "雑学王", "kind": "stage", "need": 50},
+    {"id": "perfect-1", "name": "パーフェクト", "kind": "perfect", "need": 1},
+    {"id": "perfect-10", "name": "完ぺき主義", "kind": "perfect", "need": 10},
+    {"id": "stars-30", "name": "星あつめ", "kind": "stars", "need": 30},
+    {"id": "stars-75", "name": "星の名人", "kind": "stars", "need": 75},
+    {"id": "stars-150", "name": "全部三つ星", "kind": "stars", "need": 150},
+    {"id": "streak-5", "name": "ノリノリ", "kind": "streak", "need": 5},
+    {"id": "streak-10", "name": "十連の達人", "kind": "streak", "need": 10},
+    {"id": "streak-20", "name": "止まらない人", "kind": "streak", "need": 20},
+    {"id": "streak-30", "name": "連続正解の鬼", "kind": "streak", "need": 30},
+    {"id": "zukan-50", "name": "物知り", "kind": "zukan", "need": 50},
+    {"id": "zukan-300", "name": "歩く図鑑", "kind": "zukan", "need": 300},
+    {"id": "zukan-600", "name": "雑学コレクター", "kind": "zukan", "need": 600},
+    {"id": "zukan-1000", "name": "生きる百科事典", "kind": "zukan", "need": 1000},
+    {"id": "endless-20", "name": "持久走者", "kind": "endless", "need": 20},
+    {"id": "endless-50", "name": "無限の挑戦者", "kind": "endless", "need": 50},
+    {"id": "review-30", "name": "負けずぎらい", "kind": "review", "need": 30},
+    {"id": "total-1000", "name": "千問の知恵", "kind": "total", "need": 1000}
+  ],
+  "kinds": {
+    "stage": "ステージに{n}個合格する",
+    "perfect": "{n}個のステージで全問正解する",
+    "stars": "星を{n}個集める",
+    "streak": "{n}連続で正解する",
+    "zukan": "雑学図鑑を{n}問集める",
+    "endless": "雑学エンドレスで{n}問正解する",
+    "review": "まちがえた問題を{n}問、正解しなおす",
+    "total": "合計{n}問正解する"
+  }
+}

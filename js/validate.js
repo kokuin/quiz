@@ -19,6 +19,7 @@ window.Quiz = window.Quiz || {};
     if (typeof q.id !== 'string' || !/^[a-z]+-\d{4}$/.test(q.id)) err('id の形がちがいます（例 zatu-0012）');
     else if (q.id.split('-')[0] !== q.genre) err('id の前半がジャンルと合いません');
 
+    if (state.topicMap && q.genre === state.topicGenre && !state.topicMap[q.topic]) err('話題 topic「' + q.topic + '」は知らない話題です');
     if ([1, 2, 3].indexOf(q.level) < 0) err('level は 1〜3 にしてください');
     if (!state.styles[q.style]) err('style「' + q.style + '」は知らないタイプです');
     if (typeof q.question !== 'string' || !q.question.trim()) err('問題文がありません');

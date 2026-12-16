@@ -19,7 +19,14 @@ window.Quiz = window.Quiz || {};
         return getJSON(base + 'data/questions/' + g.id + '.json');
       })
     );
-    return makeState(genreData, balance, files);
+    const state = makeState(genreData, balance, files);
+    const topicData = await getJSON(base + 'data/topics.json');
+    state.topicGenre = topicData.genre;
+    state.topics = topicData.topics;
+    state.topicMap = {};
+    state.topics.forEach(function (t) { state.topicMap[t.id] = t; });
+    state.stages = await getJSON(base + 'data/stages.json');
+    return state;
   }
 
   function makeState(genreData, balance, files) {

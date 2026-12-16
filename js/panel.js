@@ -1,5 +1,5 @@
 // 1セット分のパネル（4枚 × 10回）を選ぶ
-// ・同じ問題は1セットに1回だけ
+// ・問題は、渡された順（まだ出ていない問題が先）に使う。同じ問題は1セットに1回だけ
 // ・4枚の中に、常識か雑学（mustIncludeOneOf）が少なくとも1枚入る
 // ・残りの3枚は、なるべくちがうジャンルにする
 window.Quiz = window.Quiz || {};
@@ -27,9 +27,9 @@ window.Quiz = window.Quiz || {};
   function build(pool, b) {
     const s = b.set;
     const isMain = function (q) { return s.mustIncludeOneOf.indexOf(q.genre) >= 0; };
-    const mains = shuffle(pool.filter(isMain)).slice(0, s.rounds);
+    const mains = pool.filter(isMain).slice(0, s.rounds);
     const used = new Set(mains.map(function (q) { return q.id; }));
-    const rest = shuffle(pool.filter(function (q) { return !used.has(q.id); }));
+    const rest = pool.filter(function (q) { return !used.has(q.id); });
 
     const rounds = [];
     for (let r = 0; r < s.rounds; r++) {

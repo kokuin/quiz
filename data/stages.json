@@ -1,0 +1,58 @@
+{
+  "genre": "zatu",
+  "perArea": 10,
+  "questions": 10,
+  "topicMax": 3,
+  "areas": [
+    {
+      "name": "はじまりの広場",
+      "intro": "まずは小手しらべ。有名な雑学が多いよ。",
+      "color": "#2e9e5b",
+      "chars": ["guide"],
+      "levels": {"1": 6, "2": 4},
+      "lives": 5,
+      "stars": [6, 8, 10],
+      "gate": {"levels": {"1": 3, "2": 7}, "lives": 3, "stars": [8, 9, 10]}
+    },
+    {
+      "name": "キラキラ通り",
+      "intro": "知っていると自慢できる雑学がふえてくる。",
+      "color": "#d8478f",
+      "chars": ["gal"],
+      "levels": {"1": 3, "2": 7},
+      "lives": 5,
+      "stars": [6, 8, 10],
+      "gate": {"levels": {"2": 8, "3": 2}, "lives": 3, "stars": [8, 9, 10]}
+    },
+    {
+      "name": "ぼうけんの谷",
+      "intro": "むずかしい問題がまざりはじめる。",
+      "color": "#c2571f",
+      "chars": ["explorer"],
+      "levels": {"2": 8, "3": 2},
+      "lives": 4,
+      "stars": [7, 9, 10],
+      "gate": {"levels": {"2": 6, "3": 4}, "lives": 3, "stars": [8, 9, 10]}
+    },
+    {
+      "name": "星空の研究所",
+      "intro": "マイナーな雑学も登場。お助けの使いどころ。",
+      "color": "#3567d1",
+      "chars": ["science"],
+      "levels": {"2": 6, "3": 4},
+      "lives": 4,
+      "stars": [7, 9, 10],
+      "gate": {"levels": {"2": 4, "3": 6}, "lives": 3, "stars": [8, 9, 10]}
+    },
+    {
+      "name": "雑学の塔",
+      "intro": "最後の塔。まちがいは2回まで。",
+      "color": "#6b3fa0",
+      "chars": ["guide", "gal", "science", "explorer"],
+      "levels": {"2": 3, "3": 7},
+      "lives": 3,
+      "stars": [8, 9, 10],
+      "gate": {"levels": {"3": 10}, "lives": 3, "stars": [8, 9, 10]}
+    }
+  ]
+}

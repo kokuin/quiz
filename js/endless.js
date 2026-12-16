@@ -1,5 +1,5 @@
 // 雑学エンドレス：1つのジャンルの問題だけが、パネルなしで次々に出る。
-// まちがい・時間切れでライフが1つ減り、0になったら終わり。同じ問題は1回の挑戦で1度だけ。
+// まちがい・時間切れでライフが1つ減り、0になったら終わり。同じ問題は1回の挑戦で1度だけ。まだ出ていない問題を先に出す。
 // ジャンルとライフの数は data/balance.json の endless に置く
 window.Quiz = window.Quiz || {};
 (function (Q) {
@@ -20,36 +20,20 @@ window.Quiz = window.Quiz || {};
 
   function title() { return genreName() + 'エンドレス'; }
 
-  function shuffle(a) {
-    for (let i = a.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      const t = a[i]; a[i] = a[j]; a[j] = t;
-    }
-    return a;
-  }
-
-  // 出してよい問題：そのジャンルで、データの形にまちがいのないもの
-  function pool() {
-    const genre = conf().genre;
-    return ctx.state.questions.filter(function (q) {
-      return q.genre === genre && Q.validate.checkQuestion(q, ctx.state, q.genre).errors.length === 0;
-    });
-  }
-
   // 始められなければ、理由の文を返す
   function start() {
-    const qs = pool();
+    const qs = Q.picker.playable(ctx.state, conf().genre);
     if (qs.length === 0) return title() + 'の問題がないため、始められません。';
     run = {
       title: title(),
-      queue: shuffle(qs.slice()),
+      queue: Q.picker.fresh(qs),
       index: 0,
       lives: conf().lives,
       shownLives: conf().lives,
       score: 0,
       streak: 0,
       maxStreak: 0,
-      history: []
+      history: [], added: 0
     };
     $('h-life').hidden = false;
     $('play-header').hidden = false;
@@ -63,18 +47,8 @@ window.Quiz = window.Quiz || {};
     $('h-round').textContent = (run.index + 1) + '問目';
     Q.effect.countUp($('h-score'), run.score);
     $('h-streak').textContent = run.streak;
-    const max = conf().lives;
-    // ハートを並べる。いま減ったハートには「割れて消える」動きをつける
-    const box = $('h-life');
-    box.textContent = '';
-    for (let i = 0; i < max; i++) {
-      const heart = document.createElement('span');
-      heart.textContent = i < run.lives ? '♥' : '♡';
-      if (i >= run.lives && i < run.shownLives) heart.className = 'lost';
-      box.appendChild(heart);
-    }
+    Q.effect.hearts($('h-life'), run.lives, run.shownLives, conf().lives);
     run.shownLives = run.lives;
-    $('h-life').setAttribute('aria-label', 'のこり' + run.lives);
   }
 
   function ask() {
@@ -84,31 +58,15 @@ window.Quiz = window.Quiz || {};
   }
 
   function onAnswer(res) {
-    let pts = null;
-    if (res.correct) {
-      Q.save.addCorrect();
-      run.streak++;
-      run.maxStreak = Math.max(run.maxStreak, run.streak);
-      pts = Q.score.calc(res.q, ctx.state.balance, res.remaining, res.total, run.streak);
-      run.score += pts.total;
-    } else {
-      run.streak = 0;
-      run.lives--;
-    }
-    run.history.push({ q: res.q, correct: res.correct, timedOut: res.timedOut, points: pts ? pts.total : 0 });
+    const pts = Q.score.record(run, res, ctx.state.balance);
+    if (!res.correct) run.lives--;
     updateHeader();
     const isLast = run.lives <= 0 || run.index >= run.queue.length - 1;
     let scene = null; // 案内役のセリフ：ライフが残り1つ、またはなくなったとき
     if (!res.correct && run.lives === 1) scene = 'lastLife';
     if (!res.correct && run.lives <= 0) scene = 'over';
-    Q.quiz.showFeedback(res, pts, run.streak, isLast, next, scene);
-    if (!res.correct) {
-      const box = $('q-feedback');
-      const msg = document.createElement('p');
-      msg.className = 'fb-life';
-      msg.textContent = run.lives > 0 ? 'ライフ −1（のこり ' + run.lives + '）' : 'ライフがなくなりました';
-      box.insertBefore(msg, box.firstChild.nextSibling);
-    }
+    const note = res.correct ? '' : (run.lives > 0 ? 'ライフ −1（のこり ' + run.lives + '）' : 'ライフがなくなりました');
+    Q.quiz.showFeedback(res, pts, run.streak, isLast, next, { scene: scene, note: note });
   }
 
   function next() {
@@ -132,7 +90,8 @@ window.Quiz = window.Quiz || {};
     const newRecord = after.correct > before.correct || after.score > before.score;
     const best = '自己ベスト：正解 ' + after.correct + '問・' + after.score + '点';
     Q.result.show(r, ctx, {
-      title: r.title,
+      title: r.title + 'の結果',
+      again: start,
       celebrate: newRecord,
       scene: newRecord ? 'best' : null,
       note: (note ? note + '\n' : '') + (newRecord ? '自己ベスト更新！\n' : '') + best

@@ -1,5 +1,5 @@
-// ごほうびイラスト：合計の正解数で1枚ずつ開く。集めた絵はアルバムで見返せる
-// ・絵の一覧と、開く正解数は data/rewards.json に置く（正解数の少ない順に並べる）
+// ごほうびイラスト：雑学チャレンジのステージに合格するたびに1枚ずつ開く。集めた絵はアルバムで見返せる
+// ・絵の一覧は data/rewards.json。上から順に、ステージ1-1、1-2…のごほうびになる。who はだれの絵か
 // ・開いたことを見せた枚数は端末に保存する（途中でやめても、次の結果画面で見せる）
 window.Quiz = window.Quiz || {};
 (function (Q) {
@@ -16,20 +16,27 @@ window.Quiz = window.Quiz || {};
   function isReady() { return list.length > 0; }
 
   function openCount() {
-    const n = Q.save.getTotalCorrect();
-    return list.filter(function (r) { return n >= r.at; }).length;
+    return Math.min(list.length, Q.stage.clearedCount());
   }
 
   function hasNew() { return openCount() > Q.save.getRewardsShown(); }
 
-  function buttonText() { return 'アルバム（' + openCount() + ' / ' + list.length + '枚）'; }
+  function countText() { return openCount() + ' / ' + list.length + '枚'; }
 
-  // 次の絵まであと何問か。全部開いていたら空
+  // 次の絵が開くステージ
   function nextText() {
-    if (!isReady()) return '';
-    const next = list[openCount()];
-    if (!next) return '全部の絵が開いています！';
-    return '次の絵まで、あと ' + (next.at - Q.save.getTotalCorrect()) + '問正解';
+    if (openCount() >= list.length) return '全部の絵が開いています！';
+    return 'ステージ' + Q.stage.label(openCount() + 1) + 'に合格すると、次の絵が開きます。';
+  }
+
+  // ステージ n 番のごほうびの絵
+  function prizeOf(n) { return list[n - 1] || null; }
+
+  // もう開いている絵から1枚。できれば、その人の絵にする。1枚もなければ null
+  function openedOf(who) {
+    const open = list.slice(0, openCount());
+    const own = open.filter(function (r) { return r.who === who || r.who === 'all'; });
+    return Q.panel.shuffle(own.length ? own : open)[0] || null;
   }
 
   // ---------- 大きく見る ----------
@@ -81,8 +88,7 @@ window.Quiz = window.Quiz || {};
   // ---------- アルバム ----------
   function render() {
     const n = openCount();
-    const total = Q.save.getTotalCorrect();
-    $('album-count').textContent = '集めた絵 ' + n + ' / ' + list.length + '枚　合計正解 ' + total + '問';
+    $('album-count').textContent = '集めた絵 ' + n + ' / ' + list.length + '枚';
     $('album-next').textContent = nextText();
     const box = $('album-list');
     box.textContent = '';
@@ -106,7 +112,7 @@ window.Quiz = window.Quiz || {};
         mark.className = 'album-mark';
         mark.textContent = '？';
         const rest = document.createElement('span');
-        rest.textContent = 'あと' + (r.at - total) + '問';
+        rest.textContent = 'ステージ' + Q.stage.label(i + 1);
         lock.appendChild(mark);
         lock.appendChild(rest);
         li.appendChild(lock);
@@ -123,7 +129,7 @@ window.Quiz = window.Quiz || {};
   }
 
   Q.album = {
-    init: init, setup: setup, isReady: isReady, hasNew: hasNew, buttonText: buttonText, nextText: nextText,
+    init: init, setup: setup, isReady: isReady, hasNew: hasNew, countText: countText, prizeOf: prizeOf, openedOf: openedOf,
     render: render, showNewSoon: showNewSoon, cancel: cancel
   };
 })(window.Quiz);

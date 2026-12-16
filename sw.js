@@ -4,7 +4,7 @@
 // こうすると、問題を直したときも次に開いたときに新しいほうが出る
 'use strict';
 
-const CACHE = 'quizgame-v7';
+const CACHE = 'quizgame-v8';
 const TIMEOUT_MS = 4000;
 
 // 最初に控えておくファイル（ゲームのフォルダから見た場所）
@@ -20,14 +20,20 @@ const FILES = [
   'js/effect.js',
   'js/character.js',
   'js/album.js',
+  'js/cutin.js',
   'js/report.js',
   'js/answer.js',
   'js/score.js',
   'js/panel.js',
+  'js/picker.js',
   'js/quiz.js',
   'js/result.js',
   'js/game.js',
   'js/endless.js',
+  'js/stage.js',
+  'js/review.js',
+  'js/zukan.js',
+  'js/titles.js',
   'js/pwa.js',
   'js/main.js',
   'data/genres.json',
@@ -38,6 +44,9 @@ const FILES = [
   'data/characters/science.json',
   'data/characters/explorer.json',
   'data/rewards.json',
+  'data/stages.json',
+  'data/topics.json',
+  'data/titles.json',
   'data/questions/joshiki.json',
   'data/questions/zatu.json',
   'data/questions/hira.json',

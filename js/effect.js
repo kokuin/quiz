@@ -55,6 +55,18 @@ window.Quiz = window.Quiz || {};
     return { text: streak + '連続！', big: conf.streakBig.indexOf(streak) >= 0 };
   }
 
+  // ライフのハートを並べる。いま減ったハートには「割れて消える」動きをつける
+  function hearts(box, lives, shown, max) {
+    box.textContent = '';
+    for (let i = 0; i < max; i++) {
+      const heart = document.createElement('span');
+      heart.textContent = i < lives ? '♥' : '♡';
+      if (i >= lives && i < shown) heart.className = 'lost';
+      box.appendChild(heart);
+    }
+    box.setAttribute('aria-label', 'ライフのこり' + lives);
+  }
+
   // ---------- 紙ふぶき ----------
   let confettiJob = null;
 
@@ -122,5 +134,5 @@ window.Quiz = window.Quiz || {};
     job.end = setTimeout(stopConfetti, MS);
   }
 
-  Q.effect = { init: init, countUp: countUp, replay: replay, streakInfo: streakInfo, confetti: confetti, stopConfetti: stopConfetti };
+  Q.effect = { init: init, countUp: countUp, replay: replay, streakInfo: streakInfo, isCalm: isCalm, hearts: hearts, confetti: confetti, stopConfetti: stopConfetti };
 })(window.Quiz);

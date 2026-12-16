@@ -50,21 +50,80 @@
 
   <!-- メニュー -->
   <section id="screen-menu" class="screen" hidden>
-    <p class="hello"><span id="menu-name"></span> さん</p>
+    <div class="hello"><button type="button" id="menu-title" class="name-title" hidden></button><span><span id="menu-name"></span> さん</span></div>
     <div id="menu-chara" class="chara-place" hidden></div>
-    <button type="button" id="btn-practice" class="btn btn-primary btn-big">練習</button>
-    <p class="note">問題がランダムに出ます。</p>
-    <button type="button" id="btn-endless" class="btn btn-big btn-endless">エンドレス</button>
-    <p id="endless-note" class="note"></p>
-    <p id="endless-best" class="note endless-best"></p>
+    <button type="button" id="btn-stage" class="btn btn-primary btn-main"><span class="main-name">雑学チャレンジ</span><span id="stage-note" class="main-note"></span></button>
+    <button type="button" id="btn-endless" class="btn btn-mode"><span id="endless-title" class="mode-name"></span><span id="endless-note" class="mode-note"></span><span id="endless-best" class="mode-note strong"></span></button>
+    <div class="tiles">
+      <button type="button" id="btn-review" class="tile"><span class="tile-name">まちがえた問題</span><span id="review-note" class="tile-note"></span></button>
+      <button type="button" id="btn-zukan" class="tile"><span class="tile-name">雑学図鑑</span><span id="zukan-note" class="tile-note"></span></button>
+      <button type="button" id="btn-album" class="tile" hidden><span class="tile-name">アルバム</span><span id="album-note" class="tile-note"></span></button>
+      <button type="button" id="btn-titles" class="tile" hidden><span class="tile-name">称号</span><span id="titles-note" class="tile-note"></span></button>
+    </div>
     <button type="button" id="btn-pick" class="btn btn-pick" hidden></button>
-    <button type="button" id="btn-album" class="btn btn-album" hidden></button>
+    <button type="button" id="btn-practice" class="btn btn-pick">いろいろなジャンルで遊ぶ</button>
     <p id="menu-message" class="error-text"></p>
     <div class="menu-sub">
       <button type="button" id="btn-reports" class="btn" hidden></button>
       <button type="button" id="btn-sound" class="btn"></button>
       <button type="button" id="btn-rename" class="btn btn-sub">ニックネームを変える</button>
     </div>
+  </section>
+
+  <!-- 雑学チャレンジ：ステージをえらぶ -->
+  <section id="screen-stages" class="screen" hidden>
+    <h2 class="screen-head">雑学チャレンジ</h2>
+    <p id="stage-total" class="album-count"></p>
+    <div id="stage-areas"></div>
+    <button type="button" id="btn-stage-back" class="btn">メニューへ</button>
+  </section>
+
+  <!-- ステージの入口 -->
+  <section id="screen-entry" class="screen" hidden>
+    <p id="entry-area" class="entry-area"></p>
+    <h2 id="entry-title" class="screen-head"></h2>
+    <p id="entry-stars" class="entry-stars"></p>
+    <ul id="entry-rules" class="entry-rules"></ul>
+    <div id="entry-prize" class="entry-prize">
+      <span class="entry-prize-pic"><img id="entry-prize-img" alt=""></span>
+      <p id="entry-prize-text"></p>
+    </div>
+    <div id="entry-help" class="entry-help">
+      <div id="entry-chara" class="entry-chara"></div>
+      <div class="entry-help-body">
+        <p id="entry-help-name" class="entry-help-name"></p>
+        <p id="entry-help-desc" class="entry-help-desc"></p>
+        <button type="button" id="btn-entry-pick" class="btn btn-small">キャラをかえる</button>
+      </div>
+    </div>
+    <div class="result-actions">
+      <button type="button" id="btn-entry-start" class="btn btn-primary btn-big">はじめる</button>
+      <button type="button" id="btn-entry-back" class="btn btn-sub">ステージ一覧へ</button>
+    </div>
+  </section>
+
+  <!-- 雑学図鑑 -->
+  <section id="screen-zukan" class="screen" hidden>
+    <h2 class="screen-head">雑学図鑑</h2>
+    <p id="zukan-count" class="album-count"></p>
+    <p class="note">正解した雑学が、ここに集まります。</p>
+    <ul id="zukan-topics" class="plain-list"></ul>
+    <button type="button" id="btn-zukan-back" class="btn">メニューへ</button>
+  </section>
+  <section id="screen-topic" class="screen" hidden>
+    <h2 id="topic-title" class="screen-head"></h2>
+    <p id="topic-count" class="note"></p>
+    <div id="topic-list" class="plain-list"></div>
+    <button type="button" id="btn-topic-back" class="btn">図鑑へもどる</button>
+  </section>
+
+  <!-- 称号 -->
+  <section id="screen-titles" class="screen" hidden>
+    <h2 class="screen-head">称号</h2>
+    <p id="titles-count" class="album-count"></p>
+    <p class="note">タップすると、名前の横につけられます。</p>
+    <ul id="titles-list" class="plain-list"></ul>
+    <button type="button" id="btn-titles-back" class="btn">メニューへ</button>
   </section>
 
   <!-- 報告した問題の一覧 -->
@@ -87,7 +146,7 @@
     <h2 class="screen-head">キャラをえらぶ</h2>
     <div id="pick-chara" class="chara-place" hidden></div>
     <ul id="pick-list" class="pick-list"></ul>
-    <button type="button" id="btn-pick-back" class="btn btn-primary">メニューへ</button>
+    <button type="button" id="btn-pick-back" class="btn btn-primary">決定</button>
   </section>
 
   <!-- アルバム（ごほうびイラスト） -->
@@ -116,13 +175,16 @@
     <ol id="q-hints" class="q-hints" hidden></ol>
     <p id="q-text" class="q-text"></p>
     <div id="q-answer" class="q-answer"></div>
+    <div id="q-help" class="q-help" hidden></div>
     <div id="q-feedback" class="q-feedback" hidden></div>
   </section>
 
   <!-- 結果 -->
   <section id="screen-result" class="screen" hidden>
     <h2 id="r-head" class="screen-head">結果</h2>
+    <p id="r-stars" class="result-stars" hidden></p>
     <p id="r-note" class="result-note" hidden></p>
+    <div id="r-titles" class="result-titles" hidden></div>
     <div id="result-chara" class="chara-place" hidden></div>
     <div class="result-main">
       <p class="result-label">スコア</p>
@@ -132,12 +194,13 @@
         <p>最高連続正解 <b id="r-streak"></b></p>
       </div>
     </div>
-    <p id="r-next" class="result-next"></p>
-    <ol id="r-list" class="result-list"></ol>
+    <p id="r-zukan" class="result-next"></p>
     <div class="result-actions">
+      <button type="button" id="btn-next-stage" class="btn btn-primary"></button>
       <button type="button" id="btn-again" class="btn btn-primary">もう一度</button>
       <button type="button" id="btn-to-menu" class="btn btn-sub">メニューへ</button>
     </div>
+    <ol id="r-list" class="result-list"></ol>
   </section>
 
   <!-- 絵を大きく見る -->
@@ -184,14 +247,20 @@
 <script src="js/effect.js" defer></script>
 <script src="js/character.js" defer></script>
 <script src="js/album.js" defer></script>
+<script src="js/cutin.js" defer></script>
 <script src="js/report.js" defer></script>
 <script src="js/answer.js" defer></script>
 <script src="js/score.js" defer></script>
 <script src="js/panel.js" defer></script>
+<script src="js/picker.js" defer></script>
 <script src="js/quiz.js" defer></script>
 <script src="js/result.js" defer></script>
 <script src="js/game.js" defer></script>
 <script src="js/endless.js" defer></script>
+<script src="js/stage.js" defer></script>
+<script src="js/review.js" defer></script>
+<script src="js/zukan.js" defer></script>
+<script src="js/titles.js" defer></script>
 <script src="js/pwa.js" defer></script>
 <script src="js/main.js" defer></script>
 </body>

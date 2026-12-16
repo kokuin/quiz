@@ -2,6 +2,7 @@
   "name": "アカネ",
   "intro": "元気いっぱいの探検家",
   "ready": true,
+  "skill": {"id": "retry", "name": "もう一回", "desc": "次の答えがまちがいでも、1回だけ答え直せる"},
   "images": {
     "normal": "assets/character/explorer/normal.webp",
     "happy": "assets/character/explorer/happy.webp",
@@ -42,7 +43,7 @@
       "今日の空は、冒険びより！",
       "エンドレスの奥地まで、行ってみよう！",
       "アルバムは、旅の思い出だよ！",
-      "練習は、冒険の第一歩！",
+      "まずはチャレンジ！ 一歩ずつ進もう！",
       "{name}となら、どこまでも行ける！",
       "さあ、荷物を持って出発だ！"
     ],
