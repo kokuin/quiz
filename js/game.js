@@ -37,7 +37,6 @@ window.Quiz = window.Quiz || {};
       if (chk.lackMain) parts.push(mainNames + 'があと ' + chk.lackMain + ' 問');
       return '問題が足りないため、始められません（' + parts.join('、') + ' 必要です）。';
     }
-    Q.character.setMode('practice');
     set = {
       rounds: Q.panel.build(pool, b),
       index: 0,

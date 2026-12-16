@@ -4,7 +4,7 @@
 // こうすると、問題を直したときも次に開いたときに新しいほうが出る
 'use strict';
 
-const CACHE = 'quizgame-v4';
+const CACHE = 'quizgame-v5';
 const TIMEOUT_MS = 4000;
 
 // 最初に控えておくファイル（ゲームのフォルダから見た場所）
@@ -32,7 +32,11 @@ const FILES = [
   'js/main.js',
   'data/genres.json',
   'data/balance.json',
-  'data/character.json',
+  'data/characters.json',
+  'data/characters/guide.json',
+  'data/characters/gal.json',
+  'data/characters/science.json',
+  'data/characters/explorer.json',
   'data/rewards.json',
   'data/questions/joshiki.json',
   'data/questions/zatu.json',
@@ -41,7 +45,7 @@ const FILES = [
   'data/questions/hist.json',
   'data/questions/sci.json',
   'data/questions/cult.json',
-  // ごほうびイラストは数が多いので、見たときに控える
+  // ほかのキャラとごほうびイラストは数が多いので、見たときに控える
   'assets/character/guide/normal.webp',
   'assets/character/guide/happy.webp',
   'assets/character/guide/joy.webp',

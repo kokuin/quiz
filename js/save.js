@@ -1,5 +1,5 @@
 // 自分の記録を端末（ブラウザの保存領域）に保存する。ニックネーム、エンドレスの自己ベスト、音のあり・なし、
-// 合計の正解数と、見せおわったごほうびイラストの枚数
+// 合計の正解数と、見せおわったごほうびイラストの枚数、えらんだキャラ
 window.Quiz = window.Quiz || {};
 (function (Q) {
   'use strict';
@@ -7,7 +7,7 @@ window.Quiz = window.Quiz || {};
   const KEY = 'quizgame.save';
   let memory = null; // 保存領域が使えないブラウザでも、開いているあいだは覚えておく
 
-  function empty() { return { version: 1, nickname: '', endlessBest: {}, soundOn: true, totalCorrect: 0, rewardsShown: 0 }; }
+  function empty() { return { version: 1, nickname: '', endlessBest: {}, soundOn: true, totalCorrect: 0, rewardsShown: 0, character: '' }; }
 
   function load() {
     try {
@@ -37,6 +37,13 @@ window.Quiz = window.Quiz || {};
     setSoundOn: function (on) {
       const s = load();
       s.soundOn = !!on;
+      return write(s);
+    },
+    // えらんだキャラの id（「おまかせ」は random）。空なら、はじめのキャラ
+    getCharacter: function () { return load().character || ''; },
+    setCharacter: function (id) {
+      const s = load();
+      s.character = id;
       return write(s);
     },
     // 合計の正解数（ごほうびイラストが開く数。練習とエンドレスを合わせて数える）

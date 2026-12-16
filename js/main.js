@@ -41,8 +41,10 @@ window.Quiz = window.Quiz || {};
   // ---------- メニュー・ニックネーム ----------
   function toMenu(message) {
     $('menu-name').textContent = Q.save.getNickname();
-    Q.character.setMode('default');
+    Q.character.renew();
     Q.character.put('menu-chara', 'menu');
+    $('btn-pick').hidden = !Q.character.isReady();
+    $('btn-pick').textContent = Q.character.buttonText();
     $('btn-album').hidden = !Q.album.isReady();
     $('btn-album').textContent = Q.album.buttonText();
     $('btn-album').classList.toggle('has-new', Q.album.hasNew());
@@ -129,7 +131,7 @@ window.Quiz = window.Quiz || {};
 
   // ---------- 案内役とごほうびイラスト（読みこめなくても、クイズは遊べる） ----------
   async function loadExtras() {
-    try { Q.character.init(await Q.data.getJSON('data/character.json')); } catch (e) { console.warn(e.message); }
+    try { await Q.character.load(); } catch (e) { console.warn(e.message); }
     try { Q.album.init(await Q.data.getJSON('data/rewards.json')); } catch (e) { console.warn(e.message); }
   }
 
@@ -197,6 +199,11 @@ window.Quiz = window.Quiz || {};
       Q.album.render();
       show('screen-album');
     });
+    $('btn-pick').addEventListener('click', function () {
+      Q.character.renderPick();
+      show('screen-pick');
+    });
+    $('btn-pick-back').addEventListener('click', function () { toMenu(); });
     $('btn-album-back').addEventListener('click', function () { toMenu(); });
     $('btn-sound').addEventListener('click', function () {
       Q.sound.setOn(!Q.sound.isOn());
@@ -223,6 +230,7 @@ window.Quiz = window.Quiz || {};
 
     // 結果
     $('btn-again').addEventListener('click', function () {
+      Q.character.renew();
       const msg = lastMode === 'endless' ? Q.endless.start() : Q.game.startPractice();
       if (msg) toMenu(msg);
     });

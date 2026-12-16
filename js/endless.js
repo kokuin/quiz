@@ -40,7 +40,6 @@ window.Quiz = window.Quiz || {};
   function start() {
     const qs = pool();
     if (qs.length === 0) return title() + 'の問題がないため、始められません。';
-    Q.character.setMode('endless');
     run = {
       title: title(),
       queue: shuffle(qs.slice()),

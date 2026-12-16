@@ -1,0 +1,4 @@
+{
+  "default": "guide",
+  "order": ["guide", "gal", "science", "explorer"]
+}
