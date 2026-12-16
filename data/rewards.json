@@ -1,0 +1,22 @@
+{
+  "rewards": [
+    {"id": "01", "at": 10, "title": "朝の図書館", "image": "assets/rewards/01.webp", "thumb": "assets/rewards/01_s.webp"},
+    {"id": "02", "at": 30, "title": "窓ぎわのクリームソーダ", "image": "assets/rewards/02.webp", "thumb": "assets/rewards/02_s.webp"},
+    {"id": "03", "at": 60, "title": "桜並木で振り返って", "image": "assets/rewards/03.webp", "thumb": "assets/rewards/03_s.webp"},
+    {"id": "04", "at": 100, "title": "放課後の実験室", "image": "assets/rewards/04.webp", "thumb": "assets/rewards/04_s.webp"},
+    {"id": "05", "at": 150, "title": "夏祭りのりんご飴", "image": "assets/rewards/05.webp", "thumb": "assets/rewards/05_s.webp"},
+    {"id": "06", "at": 200, "title": "海の見える坂道", "image": "assets/rewards/06.webp", "thumb": "assets/rewards/06_s.webp"},
+    {"id": "07", "at": 250, "title": "山頂の天文台", "image": "assets/rewards/07.webp", "thumb": "assets/rewards/07_s.webp"},
+    {"id": "08", "at": 300, "title": "紅葉の庭園", "image": "assets/rewards/08.webp", "thumb": "assets/rewards/08_s.webp"},
+    {"id": "09", "at": 400, "title": "夕映えの美術館", "image": "assets/rewards/09.webp", "thumb": "assets/rewards/09_s.webp"},
+    {"id": "10", "at": 500, "title": "雪夜のイルミネーション", "image": "assets/rewards/10.webp", "thumb": "assets/rewards/10_s.webp"},
+    {"id": "11", "at": 600, "title": "雲海をゆく飛行船", "image": "assets/rewards/11.webp", "thumb": "assets/rewards/11_s.webp"},
+    {"id": "12", "at": 700, "title": "クイズ大会の優勝ステージ", "image": "assets/rewards/12.webp", "thumb": "assets/rewards/12_s.webp"},
+    {"id": "15", "at": 800, "title": "プールサイド", "image": "assets/rewards/15.webp", "thumb": "assets/rewards/15_s.webp"},
+    {"id": "16", "at": 900, "title": "ひまわり畑", "image": "assets/rewards/16.webp", "thumb": "assets/rewards/16_s.webp"},
+    {"id": "17", "at": 1000, "title": "縁側の風鈴", "image": "assets/rewards/17.webp", "thumb": "assets/rewards/17_s.webp"},
+    {"id": "18", "at": 1200, "title": "木かげの清流", "image": "assets/rewards/18.webp", "thumb": "assets/rewards/18_s.webp"},
+    {"id": "19", "at": 1500, "title": "夕映えの港町", "image": "assets/rewards/19.webp", "thumb": "assets/rewards/19_s.webp"},
+    {"id": "20", "at": 2000, "title": "大水槽のジンベエザメ", "image": "assets/rewards/20.webp", "thumb": "assets/rewards/20_s.webp"}
+  ]
+}

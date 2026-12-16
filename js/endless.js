@@ -40,6 +40,7 @@ window.Quiz = window.Quiz || {};
   function start() {
     const qs = pool();
     if (qs.length === 0) return title() + 'の問題がないため、始められません。';
+    Q.character.setMode('endless');
     run = {
       title: title(),
       queue: shuffle(qs.slice()),
@@ -86,6 +87,7 @@ window.Quiz = window.Quiz || {};
   function onAnswer(res) {
     let pts = null;
     if (res.correct) {
+      Q.save.addCorrect();
       run.streak++;
       run.maxStreak = Math.max(run.maxStreak, run.streak);
       pts = Q.score.calc(res.q, ctx.state.balance, res.remaining, res.total, run.streak);
@@ -97,7 +99,10 @@ window.Quiz = window.Quiz || {};
     run.history.push({ q: res.q, correct: res.correct, timedOut: res.timedOut, points: pts ? pts.total : 0 });
     updateHeader();
     const isLast = run.lives <= 0 || run.index >= run.queue.length - 1;
-    Q.quiz.showFeedback(res, pts, run.streak, isLast, next);
+    let scene = null; // 案内役のセリフ：ライフが残り1つ、またはなくなったとき
+    if (!res.correct && run.lives === 1) scene = 'lastLife';
+    if (!res.correct && run.lives <= 0) scene = 'over';
+    Q.quiz.showFeedback(res, pts, run.streak, isLast, next, scene);
     if (!res.correct) {
       const box = $('q-feedback');
       const msg = document.createElement('p');
@@ -130,6 +135,7 @@ window.Quiz = window.Quiz || {};
     Q.result.show(r, ctx, {
       title: r.title,
       celebrate: newRecord,
+      scene: newRecord ? 'best' : null,
       note: (note ? note + '\n' : '') + (newRecord ? '自己ベスト更新！\n' : '') + best
     });
   }

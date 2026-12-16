@@ -37,6 +37,7 @@ window.Quiz = window.Quiz || {};
       if (chk.lackMain) parts.push(mainNames + 'があと ' + chk.lackMain + ' 問');
       return '問題が足りないため、始められません（' + parts.join('、') + ' 必要です）。';
     }
+    Q.character.setMode('practice');
     set = {
       rounds: Q.panel.build(pool, b),
       index: 0,
@@ -58,6 +59,7 @@ window.Quiz = window.Quiz || {};
 
   function showPanels() {
     updateHeader();
+    Q.character.put('panels-chara', 'panels');
     const list = $('panel-list');
     list.textContent = '';
     set.rounds[set.index].forEach(function (q) {
@@ -86,6 +88,7 @@ window.Quiz = window.Quiz || {};
   function onAnswer(res) {
     let pts = null;
     if (res.correct) {
+      Q.save.addCorrect();
       set.streak++;
       set.maxStreak = Math.max(set.maxStreak, set.streak);
       pts = Q.score.calc(res.q, ctx.state.balance, res.remaining, res.total, set.streak);
@@ -104,7 +107,7 @@ window.Quiz = window.Quiz || {};
     if (set.index >= set.rounds.length) {
       $('play-header').hidden = true;
       const perfect = set.history.every(function (h) { return h.correct; });
-      Q.result.show(set, ctx, perfect ? { note: '全問正解！', celebrate: true } : null);
+      Q.result.show(set, ctx, perfect ? { note: '全問正解！', celebrate: true, scene: 'resultPerfect' } : null);
     } else {
       showPanels();
     }

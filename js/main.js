@@ -14,7 +14,10 @@ window.Quiz = window.Quiz || {};
 
   function show(id) {
     document.querySelectorAll('.screen').forEach(function (s) { s.hidden = s.id !== id; });
-    if (id !== 'screen-result') Q.effect.stopConfetti();
+    if (id !== 'screen-result') {
+      Q.effect.stopConfetti();
+      Q.album.cancel();
+    }
     window.scrollTo(0, 0);
   }
 
@@ -38,6 +41,11 @@ window.Quiz = window.Quiz || {};
   // ---------- メニュー・ニックネーム ----------
   function toMenu(message) {
     $('menu-name').textContent = Q.save.getNickname();
+    Q.character.setMode('default');
+    Q.character.put('menu-chara', 'menu');
+    $('btn-album').hidden = !Q.album.isReady();
+    $('btn-album').textContent = Q.album.buttonText();
+    $('btn-album').classList.toggle('has-new', Q.album.hasNew());
     $('menu-message').textContent = message || '';
     $('btn-endless').textContent = Q.endless.title();
     $('endless-note').textContent = Q.endless.noteText();
@@ -119,13 +127,20 @@ window.Quiz = window.Quiz || {};
     }
   }
 
+  // ---------- 案内役とごほうびイラスト（読みこめなくても、クイズは遊べる） ----------
+  async function loadExtras() {
+    try { Q.character.init(await Q.data.getJSON('data/character.json')); } catch (e) { console.warn(e.message); }
+    try { Q.album.init(await Q.data.getJSON('data/rewards.json')); } catch (e) { console.warn(e.message); }
+  }
+
   // ---------- 起動 ----------
   async function load() {
     const tap = $('tap-start');
     tap.textContent = '読みこみ中…';
     tap.classList.add('is-loading');
+    let state;
     try {
-      ctx.state = await Q.data.loadAll('');
+      state = await Q.data.loadAll('');
     } catch (e) {
       tap.textContent = '';
       $('load-message').textContent =
@@ -133,8 +148,11 @@ window.Quiz = window.Quiz || {};
         '\n\nゲームのフォルダで「py -m http.server 8000」を実行し、http://localhost:8000 を開いているか確かめてください。';
       return;
     }
-    Q.sound.init(ctx.state.balance.sound);
-    Q.effect.init(ctx.state.balance.effect);
+    await loadExtras();
+    Q.character.put('title-chara', 'title');
+    Q.sound.init(state.balance.sound);
+    Q.effect.init(state.balance.effect);
+    ctx.state = state;
     tap.textContent = 'タップしてスタート';
     tap.classList.remove('is-loading');
   }
@@ -175,6 +193,11 @@ window.Quiz = window.Quiz || {};
       if (msg) $('menu-message').textContent = msg;
     });
     $('btn-rename').addEventListener('click', toNameScreen);
+    $('btn-album').addEventListener('click', function () {
+      Q.album.render();
+      show('screen-album');
+    });
+    $('btn-album-back').addEventListener('click', function () { toMenu(); });
     $('btn-sound').addEventListener('click', function () {
       Q.sound.setOn(!Q.sound.isOn());
       Q.sound.unlock();
@@ -211,6 +234,7 @@ window.Quiz = window.Quiz || {};
     Q.report.setupDialog();
 
     Q.sound.setup();
+    Q.album.setup();
     Q.game.init(ctx);
     Q.endless.init(ctx);
     load();

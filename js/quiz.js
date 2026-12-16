@@ -250,24 +250,44 @@ window.Quiz = window.Quiz || {};
   }
 
   // ---------- 答え合わせの表示 ----------
-  // pts は正解のときだけ。streak は答えたあとの連続正解数
-  function showFeedback(res, pts, streak, isLast, onNext) {
+  // 案内役のセリフの場面を決める
+  function feedbackScene(res, info) {
+    if (res.timedOut) return 'timeout';
+    if (!res.correct) return 'wrong';
+    if (info && info.big) return 'big';
+    if (info && Math.random() < 0.5) return 'streak';
+    if (!cur.isHint && res.remaining / res.total >= 0.8) return 'fast';
+    return 'correct';
+  }
+
+  // pts は正解のときだけ。streak は答えたあとの連続正解数。scene は案内役の場面を決めておくときだけ
+  function showFeedback(res, pts, streak, isLast, onNext, scene) {
     const q = res.q;
     const box = $('q-feedback');
     box.textContent = '';
+
+    Q.sound.play(res.correct ? 'correct' : 'wrong', { streak: streak });
+    const info = res.correct ? Q.effect.streakInfo(streak) : null;
+    if (info && info.big) Q.sound.play('streak');
+
+    // 左に案内役、右に「正解！」・連続正解・セリフ
+    const head = el('div', 'fb-head');
+    const headText = el('div', 'fb-head-text');
+    const chara = Q.character.build(scene || feedbackScene(res, info), { n: streak });
+    if (chara) {
+      head.className += ' ' + chara.className;
+      head.appendChild(chara.querySelector('.chara-pic'));
+    }
+    head.appendChild(headText);
+    box.appendChild(head);
 
     let mark;
     if (res.correct) mark = el('p', 'fb-mark good', '○ 正解！');
     else if (res.timedOut) mark = el('p', 'fb-mark bad', '時間切れ');
     else mark = el('p', 'fb-mark bad', '× ざんねん');
-    box.appendChild(mark);
-
-    Q.sound.play(res.correct ? 'correct' : 'wrong', { streak: streak });
-    const info = res.correct ? Q.effect.streakInfo(streak) : null;
-    if (info) {
-      box.appendChild(el('p', 'fb-streak' + (info.big ? ' big' : ''), info.text));
-      if (info.big) Q.sound.play('streak');
-    }
+    headText.appendChild(mark);
+    if (info) headText.appendChild(el('p', 'fb-streak' + (info.big ? ' big' : ''), info.text));
+    if (chara) headText.appendChild(chara.querySelector('.chara-bubble'));
 
     const answerText = q.type === 'choice' ? q.answer : q.answer[0];
     const line = el('p', 'fb-line');

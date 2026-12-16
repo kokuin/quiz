@@ -86,6 +86,10 @@ window.Quiz = window.Quiz || {};
       [523.25, 659.25, 783.99].forEach(function (f, i) { bell(f, i * 0.13, 0.35, 0.24); });
       [523.25, 783.99, 1046.5].forEach(function (f) { bell(f, 0.42, 0.9, 0.16); });
     },
+    // 新しい絵が開いたとき
+    reward: function () {
+      [659.25, 830.6, 987.77, 1318.5, 1661.2].forEach(function (f, i) { bell(f, i * 0.09, 0.6, 0.18); });
+    },
     fanfare: function () {
       [[523.25, 0], [659.25, 0.1], [783.99, 0.2], [1046.5, 0.3], [880, 0.55], [1174.7, 0.7]]
         .forEach(function (n) { bell(n[0], n[1], 0.3, 0.24); });

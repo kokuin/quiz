@@ -4,7 +4,7 @@
 // こうすると、問題を直したときも次に開いたときに新しいほうが出る
 'use strict';
 
-const CACHE = 'quizgame-v3';
+const CACHE = 'quizgame-v4';
 const TIMEOUT_MS = 4000;
 
 // 最初に控えておくファイル（ゲームのフォルダから見た場所）
@@ -18,6 +18,8 @@ const FILES = [
   'js/save.js',
   'js/sound.js',
   'js/effect.js',
+  'js/character.js',
+  'js/album.js',
   'js/report.js',
   'js/answer.js',
   'js/score.js',
@@ -30,6 +32,8 @@ const FILES = [
   'js/main.js',
   'data/genres.json',
   'data/balance.json',
+  'data/character.json',
+  'data/rewards.json',
   'data/questions/joshiki.json',
   'data/questions/zatu.json',
   'data/questions/hira.json',
@@ -37,6 +41,12 @@ const FILES = [
   'data/questions/hist.json',
   'data/questions/sci.json',
   'data/questions/cult.json',
+  // ごほうびイラストは数が多いので、見たときに控える
+  'assets/character/guide/normal.webp',
+  'assets/character/guide/happy.webp',
+  'assets/character/guide/joy.webp',
+  'assets/character/guide/cheer.webp',
+  'assets/character/guide/think.webp',
   'assets/icons/apple-touch-icon.png',
   'assets/icons/icon-192.png',
   'assets/icons/icon-512.png',

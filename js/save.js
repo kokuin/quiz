@@ -1,4 +1,5 @@
-// 自分の記録を端末（ブラウザの保存領域）に保存する。ニックネーム、エンドレスの自己ベスト、音のあり・なし
+// 自分の記録を端末（ブラウザの保存領域）に保存する。ニックネーム、エンドレスの自己ベスト、音のあり・なし、
+// 合計の正解数と、見せおわったごほうびイラストの枚数
 window.Quiz = window.Quiz || {};
 (function (Q) {
   'use strict';
@@ -6,7 +7,7 @@ window.Quiz = window.Quiz || {};
   const KEY = 'quizgame.save';
   let memory = null; // 保存領域が使えないブラウザでも、開いているあいだは覚えておく
 
-  function empty() { return { version: 1, nickname: '', endlessBest: {}, soundOn: true }; }
+  function empty() { return { version: 1, nickname: '', endlessBest: {}, soundOn: true, totalCorrect: 0, rewardsShown: 0 }; }
 
   function load() {
     try {
@@ -36,6 +37,20 @@ window.Quiz = window.Quiz || {};
     setSoundOn: function (on) {
       const s = load();
       s.soundOn = !!on;
+      return write(s);
+    },
+    // 合計の正解数（ごほうびイラストが開く数。練習とエンドレスを合わせて数える）
+    getTotalCorrect: function () { return load().totalCorrect || 0; },
+    addCorrect: function () {
+      const s = load();
+      s.totalCorrect = (s.totalCorrect || 0) + 1;
+      return write(s);
+    },
+    // 「開いたよ」と見せおわった、ごほうびイラストの枚数
+    getRewardsShown: function () { return load().rewardsShown || 0; },
+    setRewardsShown: function (n) {
+      const s = load();
+      s.rewardsShown = Math.max(s.rewardsShown || 0, n);
       return write(s);
     },
     // エンドレスの自己ベスト（正解数と点数を、それぞれいちばんよかった値で残す）

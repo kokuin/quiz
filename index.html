@@ -32,6 +32,7 @@
       <p class="title-sub">（仮題）</p>
       <h1 class="title-main">クイズゲーム</h1>
     </div>
+    <div id="title-chara" class="title-chara"></div>
     <p id="tap-start" class="tap-start">タップしてスタート</p>
     <p id="load-message" class="load-message"></p>
   </section>
@@ -50,11 +51,13 @@
   <!-- メニュー -->
   <section id="screen-menu" class="screen" hidden>
     <p class="hello"><span id="menu-name"></span> さん</p>
+    <div id="menu-chara" class="chara-place" hidden></div>
     <button type="button" id="btn-practice" class="btn btn-primary btn-big">練習</button>
     <p class="note">問題がランダムに出ます。</p>
     <button type="button" id="btn-endless" class="btn btn-big btn-endless">エンドレス</button>
     <p id="endless-note" class="note"></p>
     <p id="endless-best" class="note endless-best"></p>
+    <button type="button" id="btn-album" class="btn btn-album" hidden></button>
     <p id="menu-message" class="error-text"></p>
     <div class="menu-sub">
       <button type="button" id="btn-reports" class="btn" hidden></button>
@@ -78,9 +81,19 @@
     </div>
   </section>
 
+  <!-- アルバム（ごほうびイラスト） -->
+  <section id="screen-album" class="screen" hidden>
+    <h2 class="screen-head">アルバム</h2>
+    <p id="album-count" class="album-count"></p>
+    <p id="album-next" class="note"></p>
+    <ul id="album-list" class="album-list"></ul>
+    <button type="button" id="btn-album-back" class="btn">メニューへ</button>
+  </section>
+
   <!-- パネル選び -->
   <section id="screen-panels" class="screen" hidden>
     <h2 class="screen-head">パネルを選ぼう</h2>
+    <div id="panels-chara" class="chara-place small" hidden></div>
     <div id="panel-list" class="panel-list"></div>
   </section>
 
@@ -101,6 +114,7 @@
   <section id="screen-result" class="screen" hidden>
     <h2 id="r-head" class="screen-head">結果</h2>
     <p id="r-note" class="result-note" hidden></p>
+    <div id="result-chara" class="chara-place" hidden></div>
     <div class="result-main">
       <p class="result-label">スコア</p>
       <p id="r-score" class="result-score"></p>
@@ -109,12 +123,22 @@
         <p>最高連続正解 <b id="r-streak"></b></p>
       </div>
     </div>
+    <p id="r-next" class="result-next"></p>
     <ol id="r-list" class="result-list"></ol>
     <div class="result-actions">
       <button type="button" id="btn-again" class="btn btn-primary">もう一度</button>
       <button type="button" id="btn-to-menu" class="btn btn-sub">メニューへ</button>
     </div>
   </section>
+
+  <!-- 絵を大きく見る -->
+  <div id="viewer" class="viewer" role="dialog" aria-modal="true" aria-labelledby="viewer-title" hidden>
+    <p id="viewer-head" class="viewer-head">新しい絵が開きました！</p>
+    <div id="viewer-chara" class="chara-place small" hidden></div>
+    <img id="viewer-img" class="viewer-img" alt="">
+    <p id="viewer-title" class="viewer-title"></p>
+    <button type="button" id="viewer-close" class="btn btn-primary"></button>
+  </div>
 
   <!-- 確認の小窓 -->
   <div id="confirm" class="confirm-back" hidden>
@@ -149,6 +173,8 @@
 <script src="js/save.js" defer></script>
 <script src="js/sound.js" defer></script>
 <script src="js/effect.js" defer></script>
+<script src="js/character.js" defer></script>
+<script src="js/album.js" defer></script>
 <script src="js/report.js" defer></script>
 <script src="js/answer.js" defer></script>
 <script src="js/score.js" defer></script>
