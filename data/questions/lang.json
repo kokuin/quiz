@@ -297,6 +297,1981 @@
       "timeSensitive": false,
       "asOf": "",
       "source": "文化庁「国語に関する世論調査」、国語辞典の「気が置けない」の項"
+    },
+    {
+      "id": "lang-0016",
+      "genre": "lang",
+      "level": 1,
+      "type": "input",
+      "style": "normal",
+      "question": "「吹雪」の読みは？",
+      "choices": [],
+      "answer": [
+        "ふぶき"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "強い風といっしょに、はげしく降る雪。桜の花びらが散るようすは「花吹雪」という。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「ふぶき」の項"
+    },
+    {
+      "id": "lang-0017",
+      "genre": "lang",
+      "level": 1,
+      "type": "input",
+      "style": "normal",
+      "question": "「小豆」の読みは？",
+      "choices": [],
+      "answer": [
+        "あずき"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "あんこや赤飯に使う豆。「しょうど」と読むと、香川県の「小豆島（しょうどしま）」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「あずき」の項"
+    },
+    {
+      "id": "lang-0018",
+      "genre": "lang",
+      "level": 1,
+      "type": "input",
+      "style": "normal",
+      "question": "「梅雨」の読みは？",
+      "choices": [],
+      "answer": [
+        "つゆ",
+        "ばいう"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "6月から7月ごろの長雨。「梅雨前線」のときは「ばいう」と読む。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「つゆ」の項"
+    },
+    {
+      "id": "lang-0019",
+      "genre": "lang",
+      "level": 1,
+      "type": "input",
+      "style": "normal",
+      "question": "「足袋」の読みは？",
+      "choices": [],
+      "answer": [
+        "たび"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "着物のときに足にはくもの。大工さんなどがはくのは「地下足袋（じかたび）」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「たび」の項"
+    },
+    {
+      "id": "lang-0020",
+      "genre": "lang",
+      "level": 1,
+      "type": "input",
+      "style": "normal",
+      "question": "「雪崩」の読みは？",
+      "choices": [],
+      "answer": [
+        "なだれ"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "山の雪が、くずれて一気に落ちること。「人が雪崩を打つ」のようにも使う。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「なだれ」の項"
+    },
+    {
+      "id": "lang-0021",
+      "genre": "lang",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "「流石」の読みは？",
+      "choices": [],
+      "answer": [
+        "さすが"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "中国の古い話で、言いまちがいをうまくごまかした人の話から、この字を当てたといわれる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「さすが」の項"
+    },
+    {
+      "id": "lang-0022",
+      "genre": "lang",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "「日和」の読みは？",
+      "choices": [],
+      "answer": [
+        "ひより"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "天気、またはよい天気のこと。「行楽日和」のように使う。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「ひより」の項"
+    },
+    {
+      "id": "lang-0023",
+      "genre": "lang",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "「老舗」の読みは？",
+      "choices": [],
+      "answer": [
+        "しにせ",
+        "ろうほ"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "昔から長く続いている店。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「しにせ」の項"
+    },
+    {
+      "id": "lang-0024",
+      "genre": "lang",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "「玄人」の読みは？",
+      "choices": [],
+      "answer": [
+        "くろうと"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "そのことに慣れた専門の人。反対は「素人（しろうと）」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「くろうと」の項"
+    },
+    {
+      "id": "lang-0025",
+      "genre": "lang",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "「為替」の読みは？",
+      "choices": [],
+      "answer": [
+        "かわせ"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「外国為替」は、円とドルなど、ちがう国のお金を交換すること。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「かわせ」の項"
+    },
+    {
+      "id": "lang-0026",
+      "genre": "lang",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "「暖簾」の読みは？",
+      "choices": [],
+      "answer": [
+        "のれん"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "店の入り口にかける布。「暖簾を分ける」は、店の名前を使うことを許して、独立させること。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「のれん」の項"
+    },
+    {
+      "id": "lang-0027",
+      "genre": "lang",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "「案山子」の読みは？",
+      "choices": [],
+      "answer": [
+        "かかし",
+        "かがし"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "田畑で、鳥をおどすために立てる人形。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「かかし」の項"
+    },
+    {
+      "id": "lang-0028",
+      "genre": "lang",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "「出納」の読みは？",
+      "choices": [],
+      "answer": [
+        "すいとう"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "お金や品物の出し入れのこと。「出納係」「現金出納帳」のように使う。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「すいとう」の項"
+    },
+    {
+      "id": "lang-0029",
+      "genre": "lang",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "「遵守」の読みは？",
+      "choices": [],
+      "answer": [
+        "じゅんしゅ"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "決まりや法律をよく守ること。「順守」とも書く。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「じゅんしゅ」の項"
+    },
+    {
+      "id": "lang-0030",
+      "genre": "lang",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "「凡例」の読みは？",
+      "choices": [],
+      "answer": [
+        "はんれい"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "本や地図のはじめなどで、記号の意味や使い方をまとめた部分。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「はんれい」の項"
+    },
+    {
+      "id": "lang-0031",
+      "genre": "lang",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "「黄昏」の読みは？",
+      "choices": [],
+      "answer": [
+        "たそがれ",
+        "こうこん"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "夕方のうす暗いころ。人の顔が見分けにくく「誰（た）そ彼（だれだ、あれは）」と言ったことから。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「たそがれ」の項"
+    },
+    {
+      "id": "lang-0032",
+      "genre": "lang",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "「進捗」の読みは？",
+      "choices": [],
+      "answer": [
+        "しんちょく"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "物事が進みぐあい。「仕事の進捗を報告する」のように使う。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「しんちょく」の項"
+    },
+    {
+      "id": "lang-0033",
+      "genre": "lang",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "「専ら」の読みは？",
+      "choices": [],
+      "answer": [
+        "もっぱら"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「そればかり」という意味。「休みの日は、専ら釣りだ」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「もっぱら」の項"
+    },
+    {
+      "id": "lang-0034",
+      "genre": "lang",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "「予め」の読みは？",
+      "choices": [],
+      "answer": [
+        "あらかじめ"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「前もって」という意味。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「あらかじめ」の項"
+    },
+    {
+      "id": "lang-0035",
+      "genre": "lang",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "「海月」の読みは？",
+      "choices": [],
+      "answer": [
+        "くらげ"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「水母」とも書く。海にうかぶ姿が、月のように見えることから。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「くらげ」の項"
+    },
+    {
+      "id": "lang-0036",
+      "genre": "lang",
+      "level": 3,
+      "type": "input",
+      "style": "normal",
+      "question": "「土竜」の読みは？",
+      "choices": [],
+      "answer": [
+        "もぐら",
+        "もぐらもち"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "中国では、もともとミミズのことだったのを、日本で取りちがえたといわれる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「もぐら」の項"
+    },
+    {
+      "id": "lang-0037",
+      "genre": "lang",
+      "level": 3,
+      "type": "input",
+      "style": "normal",
+      "question": "「忖度」の読みは？",
+      "choices": [],
+      "answer": [
+        "そんたく"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "相手の気持ちをおしはかること。もとは、中国の古い書物にも出てくる言葉。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「そんたく」の項"
+    },
+    {
+      "id": "lang-0038",
+      "genre": "lang",
+      "level": 3,
+      "type": "input",
+      "style": "normal",
+      "question": "「齟齬」の読みは？",
+      "choices": [],
+      "answer": [
+        "そご"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "話や考えがくいちがうこと。もとは、上の歯と下の歯がかみ合わないことをいう。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「そご」の項"
+    },
+    {
+      "id": "lang-0039",
+      "genre": "lang",
+      "level": 3,
+      "type": "input",
+      "style": "normal",
+      "question": "「脆弱」の読みは？",
+      "choices": [],
+      "answer": [
+        "ぜいじゃく"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "もろくて弱いこと。コンピューターの安全上の弱点を「脆弱性」という。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「ぜいじゃく」の項"
+    },
+    {
+      "id": "lang-0040",
+      "genre": "lang",
+      "level": 3,
+      "type": "input",
+      "style": "normal",
+      "question": "「長閑」の読みは？",
+      "choices": [],
+      "answer": [
+        "のどか"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "静かで、のんびりしているようす。「長閑な春の日」のように使う。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「のどか」の項"
+    },
+    {
+      "id": "lang-0041",
+      "genre": "lang",
+      "level": 3,
+      "type": "input",
+      "style": "normal",
+      "question": "「十六夜」の読みは？",
+      "choices": [],
+      "answer": [
+        "いざよい",
+        "じゅうろくや"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "旧暦の16日の夜や、その月のこと。満月より少しおそく、ためらう（いざよう）ように出ることから。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「いざよい」の項"
+    },
+    {
+      "id": "lang-0042",
+      "genre": "lang",
+      "level": 3,
+      "type": "input",
+      "style": "normal",
+      "question": "「悉く」の読みは？",
+      "choices": [],
+      "answer": [
+        "ことごとく"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「残らず、すべて」という意味。「予想は悉くはずれた」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「ことごとく」の項"
+    },
+    {
+      "id": "lang-0043",
+      "genre": "lang",
+      "level": 1,
+      "type": "input",
+      "style": "normal",
+      "question": "四字熟語「一石□鳥」の□に入る漢字1字は？",
+      "choices": [],
+      "answer": [
+        "二",
+        "2"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "1つの行いで、2つの得をすること。英語のことわざを訳した言葉とされる。同じ意味の言葉に「一挙両得」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「一石二鳥」の項"
+    },
+    {
+      "id": "lang-0044",
+      "genre": "lang",
+      "level": 1,
+      "type": "input",
+      "style": "normal",
+      "question": "四字熟語「以心□心」の□に入る漢字1字は？",
+      "choices": [],
+      "answer": [
+        "伝"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "口に出さなくても、気持ちが通じ合うこと。もとは、仏教の禅の言葉。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「以心伝心」の項"
+    },
+    {
+      "id": "lang-0045",
+      "genre": "lang",
+      "level": 1,
+      "type": "input",
+      "style": "normal",
+      "question": "四字熟語「異□同音」の□に入る漢字1字は？",
+      "choices": [],
+      "answer": [
+        "口"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "おおぜいの人が、口をそろえて同じことを言うこと。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「異口同音」の項"
+    },
+    {
+      "id": "lang-0046",
+      "genre": "lang",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "四字熟語「絶□絶命」の□に入る漢字1字は？",
+      "choices": [],
+      "answer": [
+        "体"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "にげられない、追いつめられたようす。「絶対絶命」と書くのはまちがい。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「絶体絶命」の項"
+    },
+    {
+      "id": "lang-0047",
+      "genre": "lang",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "四字熟語「危機一□」の□に入る漢字1字は？",
+      "choices": [],
+      "answer": [
+        "髪"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "髪の毛1本ほどのわずかな差で、あぶない目にあうかどうかという場面。「一発」はまちがい。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「危機一髪」の項"
+    },
+    {
+      "id": "lang-0048",
+      "genre": "lang",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "四字熟語「五里□中」の□に入る漢字1字は？",
+      "choices": [],
+      "answer": [
+        "霧"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "手がかりがなく、どうしてよいかわからないこと。五里四方もの深い霧の中にいる、という話から。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「五里霧中」の項"
+    },
+    {
+      "id": "lang-0049",
+      "genre": "lang",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "四字熟語「我田引□」の□に入る漢字1字は？",
+      "choices": [],
+      "answer": [
+        "水"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "自分に都合のよいように、言ったり行ったりすること。自分の田にだけ水を引く、という意味。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「我田引水」の項"
+    },
+    {
+      "id": "lang-0050",
+      "genre": "lang",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "四字熟語「単□直入」の□に入る漢字1字は？",
+      "choices": [],
+      "answer": [
+        "刀"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "前置きなしに、いきなり大事な話に入ること。刀1本で敵に切りこむことから。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「単刀直入」の項"
+    },
+    {
+      "id": "lang-0051",
+      "genre": "lang",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "四字熟語「付和□同」の□に入る漢字1字は？",
+      "choices": [],
+      "answer": [
+        "雷"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "自分の考えがなく、すぐに人に合わせること。雷の音に、物がいっしょにひびくことから。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「付和雷同」の項"
+    },
+    {
+      "id": "lang-0052",
+      "genre": "lang",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "四字熟語「呉越同□」の□に入る漢字1字は？",
+      "choices": [],
+      "answer": [
+        "舟"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "仲の悪い者どうしが、同じ場所にいたり協力したりすること。「呉」と「越」は、昔の中国の争っていた国。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「呉越同舟」の項"
+    },
+    {
+      "id": "lang-0053",
+      "genre": "lang",
+      "level": 3,
+      "type": "input",
+      "style": "normal",
+      "question": "四字熟語「臥薪嘗□」の□に入る漢字1字は？",
+      "choices": [],
+      "answer": [
+        "胆"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "目的のために、長い間苦労にたえること。たきぎの上で寝て、にがい肝（きも）をなめた話から。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「臥薪嘗胆」の項"
+    },
+    {
+      "id": "lang-0054",
+      "genre": "lang",
+      "level": 3,
+      "type": "input",
+      "style": "normal",
+      "question": "四字熟語「羊頭□肉」の□に入る漢字1字は？",
+      "choices": [],
+      "answer": [
+        "狗"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "見かけはりっぱでも、中身がともなわないこと。羊の頭を見せて、犬（狗）の肉を売る話から。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「羊頭狗肉」の項"
+    },
+    {
+      "id": "lang-0055",
+      "genre": "lang",
+      "level": 3,
+      "type": "input",
+      "style": "normal",
+      "question": "四字熟語「画□点睛」の□に入る漢字1字は？",
+      "choices": [],
+      "answer": [
+        "竜",
+        "龍"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "最後の大事な仕上げ。絵の竜に瞳（ひとみ）をかき入れたら、飛んでいったという話から。「睛」は瞳のこと。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「画竜点睛」の項"
+    },
+    {
+      "id": "lang-0056",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "四字熟語「馬耳東風」と、似た意味のことわざは？",
+      "choices": [
+        "馬の耳に念仏",
+        "馬には乗ってみよ",
+        "生き馬の目をぬく",
+        "馬子にも衣装"
+      ],
+      "answer": "馬の耳に念仏",
+      "hints": [],
+      "keypad": false,
+      "explanation": "人の意見を、気にとめずに聞き流すこと。「東風」は春風のこと。馬は、春風がふいても何も感じない、という意味から。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「馬耳東風」の項"
+    },
+    {
+      "id": "lang-0057",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "四字熟語「朝令暮改」の意味は？",
+      "choices": [
+        "命令や決まりが、すぐに変わってあてにならない",
+        "朝から晩まで、休まずに働く",
+        "年を取ってから、考えを改める",
+        "毎日、同じことをくり返す"
+      ],
+      "answer": "命令や決まりが、すぐに変わってあてにならない",
+      "hints": [],
+      "keypad": false,
+      "explanation": "朝に出した命令を、夕方にはもう改めることから。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「朝令暮改」の項"
+    },
+    {
+      "id": "lang-0058",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "四字熟語「朝三暮四」の意味は？",
+      "choices": [
+        "目先のちがいにとらわれ、結局同じだと気づかない",
+        "毎日の生活が、とてもいそがしい",
+        "少しずつ、こつこつとためる",
+        "ねる時間が、とても短い"
+      ],
+      "answer": "目先のちがいにとらわれ、結局同じだと気づかない",
+      "hints": [],
+      "keypad": false,
+      "explanation": "サルに、木の実を「朝3つ、夕方4つ」と言うとおこり、「朝4つ、夕方3つ」と言うと喜んだ、という中国の話から。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「朝三暮四」の項"
+    },
+    {
+      "id": "lang-0059",
+      "genre": "lang",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "四字熟語「大器晩成」の意味は？",
+      "choices": [
+        "大人物は、おくれて実力をあらわす",
+        "大きな器は、作るのにお金がかかる",
+        "夜おそくまで、努力を続ける",
+        "体の大きい人ほど、成功しやすい"
+      ],
+      "answer": "大人物は、おくれて実力をあらわす",
+      "hints": [],
+      "keypad": false,
+      "explanation": "大きな器は、できあがるまでに時間がかかることから。昔の中国の書物『老子』に出てくる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「大器晩成」の項"
+    },
+    {
+      "id": "lang-0060",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "四字熟語「竜頭蛇尾」の意味は？",
+      "choices": [
+        "はじめは勢いがよく、終わりはふるわない",
+        "強い者が、弱い者をたすける",
+        "見た目と中身が、まったくちがう",
+        "だんだんと、調子が上がっていく"
+      ],
+      "answer": "はじめは勢いがよく、終わりはふるわない",
+      "hints": [],
+      "keypad": false,
+      "explanation": "頭は竜のようにりっぱなのに、しっぽは蛇のように細いことから。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「竜頭蛇尾」の項"
+    },
+    {
+      "id": "lang-0061",
+      "genre": "lang",
+      "level": 1,
+      "type": "input",
+      "style": "normal",
+      "question": "ことわざ「泣きっ面に□」の□に入る漢字1字は？",
+      "choices": [],
+      "answer": [
+        "蜂",
+        "はち"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "悪いことの上に、悪いことが重なること。似た意味の言葉に「弱り目にたたり目」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「泣きっ面に蜂」の項"
+    },
+    {
+      "id": "lang-0062",
+      "genre": "lang",
+      "level": 1,
+      "type": "input",
+      "style": "normal",
+      "question": "ことわざ「捕らぬ□の皮算用」の□に入る漢字1字は？",
+      "choices": [],
+      "answer": [
+        "狸",
+        "たぬき"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "まだ手に入っていないものをあてにして、計画を立てること。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「捕らぬ狸の皮算用」の項"
+    },
+    {
+      "id": "lang-0063",
+      "genre": "lang",
+      "level": 1,
+      "type": "input",
+      "style": "normal",
+      "question": "ことわざ「井の中の蛙（かわず）、□を知らず」。□に入る言葉は？（漢字2字）",
+      "choices": [],
+      "answer": [
+        "大海",
+        "たいかい"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "せまい世界しか知らず、広い世界があることに気づかないこと。「蛙」はカエル、「井」は井戸。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「井の中の蛙大海を知らず」の項"
+    },
+    {
+      "id": "lang-0064",
+      "genre": "lang",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "ことわざ「船頭多くして船□にのぼる」の□に入る漢字1字は？",
+      "choices": [],
+      "answer": [
+        "山",
+        "やま"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "指図をする人が多いと、まとまらず、とんでもない方向へ進んでしまうこと。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「船頭多くして船山にのぼる」の項"
+    },
+    {
+      "id": "lang-0065",
+      "genre": "lang",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "ことわざ「弘法にも筆の誤り」と、似た意味は？",
+      "choices": [
+        "猿も木から落ちる",
+        "蛙の子は蛙",
+        "犬も歩けば棒に当たる",
+        "とびが鷹を生む"
+      ],
+      "answer": "猿も木から落ちる",
+      "hints": [],
+      "keypad": false,
+      "explanation": "名人でも、失敗することがあるという意味。弘法は、書の名人だった弘法大師（空海）のこと。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「弘法にも筆の誤り」の項"
+    },
+    {
+      "id": "lang-0066",
+      "genre": "lang",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "ことわざ「のれんに腕おし」と、似た意味は？",
+      "choices": [
+        "ぬかに釘",
+        "鬼に金棒",
+        "石橋をたたいて渡る",
+        "花より団子"
+      ],
+      "answer": "ぬかに釘",
+      "hints": [],
+      "keypad": false,
+      "explanation": "手ごたえや効き目がないこと。「豆腐にかすがい」も同じ意味。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「暖簾に腕押し」の項"
+    },
+    {
+      "id": "lang-0067",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "ことわざ「善は急げ」と、反対の意味に近いのは？",
+      "choices": [
+        "急いては事を仕損じる",
+        "思い立ったが吉日",
+        "先んずれば人を制す",
+        "鉄は熱いうちに打て"
+      ],
+      "answer": "急いては事を仕損じる",
+      "hints": [],
+      "keypad": false,
+      "explanation": "あせると失敗しやすい、という意味。ほかの3つは、早く行うことをすすめている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「急いては事を仕損じる」の項"
+    },
+    {
+      "id": "lang-0068",
+      "genre": "lang",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "ことわざ「転ばぬ先の杖」の意味は？",
+      "choices": [
+        "失敗しないように、前もって用意しておく",
+        "年を取ったら、人にたよる",
+        "転んでも、すぐに立ち上がる",
+        "道具がないと、何もできない"
+      ],
+      "answer": "失敗しないように、前もって用意しておく",
+      "hints": [],
+      "keypad": false,
+      "explanation": "似た意味の言葉に「備えあれば憂いなし」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「転ばぬ先の杖」の項"
+    },
+    {
+      "id": "lang-0069",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "ことわざ「案ずるより産むが易し」の意味は？",
+      "choices": [
+        "心配するより、やってみると意外に簡単だ",
+        "考えるより、人に聞いたほうが早い",
+        "安い物は、すぐにこわれる",
+        "子どもが多いほど、家がにぎやかだ"
+      ],
+      "answer": "心配するより、やってみると意外に簡単だ",
+      "hints": [],
+      "keypad": false,
+      "explanation": "お産の前にあれこれ心配しても、終わってみれば思ったより軽かった、ということから。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「案ずるより産むが易し」の項"
+    },
+    {
+      "id": "lang-0070",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "ことわざ「青は藍より出でて藍より青し」の意味は？",
+      "choices": [
+        "弟子が、先生をこえてすぐれている",
+        "親と子は、よく似る",
+        "古いものほど、味わいが出る",
+        "遠くのものほど、美しく見える"
+      ],
+      "answer": "弟子が、先生をこえてすぐれている",
+      "hints": [],
+      "keypad": false,
+      "explanation": "青い染料は、藍という草から取るが、もとの草より青い。昔の中国の『荀子（じゅんし）』から。「出藍のほまれ」ともいう。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「青は藍より出でて藍より青し」の項"
+    },
+    {
+      "id": "lang-0071",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "ことわざ「二階から目薬」の意味は？",
+      "choices": [
+        "思うようにならず、もどかしい",
+        "よく効く薬ほど、高い",
+        "高い所にいると、こわい",
+        "人の失敗は、よく見える"
+      ],
+      "answer": "思うようにならず、もどかしい",
+      "hints": [],
+      "keypad": false,
+      "explanation": "二階から、下にいる人の目に目薬をさそうとしても、うまく入らないことから。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「二階から目薬」の項"
+    },
+    {
+      "id": "lang-0072",
+      "genre": "lang",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "ことわざ「李下に冠を正さず」の意味は？",
+      "choices": [
+        "疑われるようなことは、しないほうがよい",
+        "目上の人の前では、服装をととのえる",
+        "実のなる木は、大切に育てる",
+        "人のまちがいを、その場で直さない"
+      ],
+      "answer": "疑われるようなことは、しないほうがよい",
+      "hints": [],
+      "keypad": false,
+      "explanation": "スモモ（李）の木の下で冠に手をやると、実をぬすんでいると疑われるから。「瓜田（かでん）に履（くつ）を納（い）れず」も同じ意味。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「李下に冠を正さず」の項"
+    },
+    {
+      "id": "lang-0073",
+      "genre": "lang",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "「他山の石」の、本来の意味は？",
+      "choices": [
+        "ほかの人のよくない言動も、自分をみがく助けになる",
+        "自分とは、まったく関係のないこと",
+        "手本にしたい、りっぱな行い",
+        "よその物ほど、よく見える"
+      ],
+      "answer": "ほかの人のよくない言動も、自分をみがく助けになる",
+      "hints": [],
+      "keypad": false,
+      "explanation": "よその山のつまらない石でも、自分の玉（宝石）をみがくのに使える、という中国の古い詩から。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「他山の石」の項"
+    },
+    {
+      "id": "lang-0074",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「枯れ木も山のにぎわい」の、本来の意味は？",
+      "choices": [
+        "つまらないものでも、ないよりはまし",
+        "おおぜい集まると、楽しい",
+        "古いものにも、美しさがある",
+        "山は、冬にもよさがある"
+      ],
+      "answer": "つまらないものでも、ないよりはまし",
+      "hints": [],
+      "keypad": false,
+      "explanation": "だから「枯れ木も山のにぎわいですから、ぜひ来てください」と人をさそうのは、失礼になる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「枯れ木も山のにぎわい」の項"
+    },
+    {
+      "id": "lang-0075",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「灯台もと暗し」の「灯台」は、もともと何のこと？",
+      "choices": [
+        "部屋で使う、油の明かりの台",
+        "船に光を送る、海辺の塔",
+        "寺の庭にある、石の灯ろう",
+        "夜道で手に持つ、ちょうちん"
+      ],
+      "answer": "部屋で使う、油の明かりの台",
+      "hints": [],
+      "keypad": false,
+      "explanation": "油の皿をのせる台で、すぐ下はかげになって暗い。身近なことは、かえって気づきにくいという意味。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「灯台下暗し」の項"
+    },
+    {
+      "id": "lang-0076",
+      "genre": "lang",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "「袖振り合うもタショウの縁」。「タショウ」の、本来の漢字は？",
+      "choices": [
+        "多生",
+        "多少",
+        "他省",
+        "他称"
+      ],
+      "answer": "多生",
+      "hints": [],
+      "keypad": false,
+      "explanation": "何度も生まれ変わること。「他生」とも書く。道で袖がふれ合うほどのことも、前の世からの縁だという意味。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「袖振り合うも多生の縁」の項"
+    },
+    {
+      "id": "lang-0077",
+      "genre": "lang",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "「猫の手も借りたい」の意味は？",
+      "choices": [
+        "とてもいそがしくて、人手がたりない",
+        "さびしくて、動物を飼いたい",
+        "仕事がなくて、ひまである",
+        "どんな人にも、とくいなことがある"
+      ],
+      "answer": "とてもいそがしくて、人手がたりない",
+      "hints": [],
+      "keypad": false,
+      "explanation": "役に立ちそうもない猫の手でも、借りたいほどということ。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「猫の手も借りたい」の項"
+    },
+    {
+      "id": "lang-0078",
+      "genre": "lang",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "「首を長くする」の意味は？",
+      "choices": [
+        "今か今かと、待ちこがれる",
+        "おこって、相手をにらむ",
+        "自信があって、いばる",
+        "遠くまで、見わたす"
+      ],
+      "answer": "今か今かと、待ちこがれる",
+      "hints": [],
+      "keypad": false,
+      "explanation": "似た言葉の「首をひねる」は、疑問に思って考えること。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「首を長くする」の項"
+    },
+    {
+      "id": "lang-0079",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「お茶をにごす」の意味は？",
+      "choices": [
+        "いいかげんに、その場をごまかす",
+        "客に出すお茶を、失敗する",
+        "話のとちゅうで、席を立つ",
+        "人の楽しみを、じゃまする"
+      ],
+      "answer": "いいかげんに、その場をごまかす",
+      "hints": [],
+      "keypad": false,
+      "explanation": "お茶の作法を知らない人が、適当にかき回して、それらしく見せたことから、といわれる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「お茶をにごす」の項"
+    },
+    {
+      "id": "lang-0080",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「二の足を踏む」の意味は？",
+      "choices": [
+        "どうしようかと、ためらう",
+        "同じ失敗を、くり返す",
+        "人のまねを、してしまう",
+        "一歩ずつ、ゆっくり進む"
+      ],
+      "answer": "どうしようかと、ためらう",
+      "hints": [],
+      "keypad": false,
+      "explanation": "一歩目は出ても、二歩目で足踏みすることから。同じ失敗をくり返すのは「二の舞を演じる」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「二の足を踏む」の項"
+    },
+    {
+      "id": "lang-0081",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「取り付く島もない」の意味は？",
+      "choices": [
+        "冷たくされて、話しかけるきっかけもない",
+        "とてもいそがしくて、休むひまもない",
+        "どこにも、出かける所がない",
+        "たよりになる人が、おおぜいいる"
+      ],
+      "answer": "冷たくされて、話しかけるきっかけもない",
+      "hints": [],
+      "keypad": false,
+      "explanation": "海に出ても、たよりにする島が見つからないことから。「取り付くひまもない」は、まちがい。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「取り付く島もない」の項"
+    },
+    {
+      "id": "lang-0082",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「敷居が高い」の、本来の意味は？",
+      "choices": [
+        "相手に悪いことをして、その家に行きにくい",
+        "高級すぎて、入りにくい",
+        "決まりが多くて、めんどうだ",
+        "家のつくりが、りっぱだ"
+      ],
+      "answer": "相手に悪いことをして、その家に行きにくい",
+      "hints": [],
+      "keypad": false,
+      "explanation": "今は「高級で入りにくい」という意味で使う人も多く、それをのせている辞書もある。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「敷居が高い」の項"
+    },
+    {
+      "id": "lang-0083",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「煮詰まる」の、本来の意味は？",
+      "choices": [
+        "話し合いが進んで、結論が出る段階になる",
+        "考えが行きづまって、先に進めない",
+        "話が、横道にそれる",
+        "みんなが、いらいらしてくる"
+      ],
+      "answer": "話し合いが進んで、結論が出る段階になる",
+      "hints": [],
+      "keypad": false,
+      "explanation": "今は「行きづまる」の意味で使う人も多い。行きづまったときは「行き詰まる」を使うとまちがいがない。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「煮詰まる」の項"
+    },
+    {
+      "id": "lang-0084",
+      "genre": "lang",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "「流れに棹（さお）さす」の、本来の意味は？",
+      "choices": [
+        "勢いに乗って、物事をさらに進める",
+        "流れに逆らって、じゃまをする",
+        "成り行きに、何もせずまかせる",
+        "あぶないところで、立ち止まる"
+      ],
+      "answer": "勢いに乗って、物事をさらに進める",
+      "hints": [],
+      "keypad": false,
+      "explanation": "棹は、川底をおして舟を進める長い棒。文化庁の2025年度の調査では、約7割の人が反対の意味で答えた。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「流れに棹（さお）さす」の項"
+    },
+    {
+      "id": "lang-0085",
+      "genre": "lang",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "「失笑する」の、本来の意味は？",
+      "choices": [
+        "こらえきれずに、ふき出して笑う",
+        "あきれて、笑いも出ない",
+        "声を出さずに、ほほえむ",
+        "人をばかにして、鼻で笑う"
+      ],
+      "answer": "こらえきれずに、ふき出して笑う",
+      "hints": [],
+      "keypad": false,
+      "explanation": "「失」は、うっかりもらすという意味。「失言」の「失」と同じ使い方。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「失笑する」の項"
+    },
+    {
+      "id": "lang-0086",
+      "genre": "lang",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "「憮然（ぶぜん）」の、本来の意味は？",
+      "choices": [
+        "失望して、ぼんやりしているようす",
+        "腹を立てて、むっとしているようす",
+        "おどろいて、あわてているようす",
+        "落ち着いて、堂々としているようす"
+      ],
+      "answer": "失望して、ぼんやりしているようす",
+      "hints": [],
+      "keypad": false,
+      "explanation": "今は「むっとしている」という意味だと思っている人も多い。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「憮然（ぶぜん）」の項"
+    },
+    {
+      "id": "lang-0087",
+      "genre": "lang",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "「御の字」の、本来の意味は？",
+      "choices": [
+        "大いにありがたい",
+        "まあまあ、なっとくできる",
+        "あと少しで、とどかない",
+        "とても、めずらしい"
+      ],
+      "answer": "大いにありがたい",
+      "hints": [],
+      "keypad": false,
+      "explanation": "「御」の字をつけたいほど、ありがたいものということ。江戸時代の遊びの場で使われた言葉からといわれる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「御の字」の項"
+    },
+    {
+      "id": "lang-0088",
+      "genre": "lang",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "「なし崩し」の、本来の意味は？",
+      "choices": [
+        "少しずつ、物事をすませていく",
+        "なかったことにする",
+        "いきなり、全部をこわす",
+        "だれにも言わずに、やめる"
+      ],
+      "answer": "少しずつ、物事をすませていく",
+      "hints": [],
+      "keypad": false,
+      "explanation": "もとは、借りたお金を少しずつ返していくこと。漢字で「済し崩し」と書く。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「なし崩し」の項"
+    },
+    {
+      "id": "lang-0089",
+      "genre": "lang",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "「手をこまねく」の、本来の意味は？",
+      "choices": [
+        "何もしないで、ただ見ている",
+        "準備をして、待ちかまえる",
+        "手まねきをして、呼びよせる",
+        "あれこれと、手を出す"
+      ],
+      "answer": "何もしないで、ただ見ている",
+      "hints": [],
+      "keypad": false,
+      "explanation": "「こまねく」は、腕を組むこと。「こまぬく」ともいう。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「手をこまねく」の項"
+    },
+    {
+      "id": "lang-0090",
+      "genre": "lang",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "「割愛する」の、本来の意味は？",
+      "choices": [
+        "おしいと思いながら、はぶく",
+        "いらないものを、すてる",
+        "平等に、分け合う",
+        "短くまとめて、伝える"
+      ],
+      "answer": "おしいと思いながら、はぶく",
+      "hints": [],
+      "keypad": false,
+      "explanation": "もとは仏教の言葉で、愛着を断ち切ること。「いらないからはぶく」という意味ではない。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「割愛する」の項"
+    },
+    {
+      "id": "lang-0091",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「おもむろに」の、本来の意味は？",
+      "choices": [
+        "ゆっくりと、落ち着いて",
+        "とつぜん、いきなり",
+        "何も考えずに",
+        "おもしろ半分に"
+      ],
+      "answer": "ゆっくりと、落ち着いて",
+      "hints": [],
+      "keypad": false,
+      "explanation": "漢字では「徐に」と書く。「徐行」の「徐」と同じで、ゆっくりという意味。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「おもむろに」の項"
+    },
+    {
+      "id": "lang-0092",
+      "genre": "lang",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "「雨模様」の、本来の意味は？",
+      "choices": [
+        "雨が降りそうな空のようす",
+        "雨が降ったりやんだりするようす",
+        "雨が強く降っているようす",
+        "雨が上がったあとのようす"
+      ],
+      "answer": "雨が降りそうな空のようす",
+      "hints": [],
+      "keypad": false,
+      "explanation": "「模様」は、ここでは「もよおす」から来たとされる。今は、降っているときに使う人も多い。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「雨模様」の項"
+    },
+    {
+      "id": "lang-0093",
+      "genre": "lang",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "「五月晴れ（さつきばれ）」。もともとは、いつの晴れ間のこと？",
+      "choices": [
+        "梅雨の間の晴れ間",
+        "5月の初めの、さわやかな晴れ",
+        "台風が過ぎたあとの晴れ",
+        "冬が終わって、初めての晴れ"
+      ],
+      "answer": "梅雨の間の晴れ間",
+      "hints": [],
+      "keypad": false,
+      "explanation": "旧暦の5月は、今の6月ごろで、梅雨の時期だった。今は、5月のよく晴れた天気の意味でも使われる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://weathernews.jp/news/202406/040105/"
+    },
+    {
+      "id": "lang-0094",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「小春日和」とは、いつごろの天気のこと？",
+      "choices": [
+        "秋の終わりから冬の初め",
+        "春の初め",
+        "春の終わり",
+        "冬のまん中"
+      ],
+      "answer": "秋の終わりから冬の初め",
+      "hints": [],
+      "keypad": false,
+      "explanation": "春のように、おだやかで暖かい日のこと。「小春」は、旧暦の10月の呼び名。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「小春日和」の項"
+    },
+    {
+      "id": "lang-0095",
+      "genre": "lang",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "気象庁の天気予報で使う「未明」は、何時ごろのこと？",
+      "choices": [
+        "午前0時から午前3時ごろ",
+        "午前3時から午前6時ごろ",
+        "午前6時から午前9時ごろ",
+        "午後9時から午前0時ごろ"
+      ],
+      "answer": "午前0時から午前3時ごろ",
+      "hints": [],
+      "keypad": false,
+      "explanation": "午前3時から6時ごろは「明け方」という。気象庁は、時間の呼び方を3時間ごとに決めている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/toki.html"
+    },
+    {
+      "id": "lang-0096",
+      "genre": "lang",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "カタカナ語「コンプライアンス」の意味に近いのは？",
+      "choices": [
+        "法律や決まりを守ること",
+        "会社の売り上げをのばすこと",
+        "人の秘密をもらさないこと",
+        "苦情に答えること"
+      ],
+      "answer": "法律や決まりを守ること",
+      "hints": [],
+      "keypad": false,
+      "explanation": "会社の「法令遵守（じゅんしゅ）」の意味で使われることが多い。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「コンプライアンス」の項"
+    },
+    {
+      "id": "lang-0097",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "カタカナ語「コンセンサス」の意味に近いのは？",
+      "choices": [
+        "みんなの意見の一致",
+        "仕事の締め切り",
+        "新しいアイデア",
+        "相手への反対意見"
+      ],
+      "answer": "みんなの意見の一致",
+      "hints": [],
+      "keypad": false,
+      "explanation": "「関係者のコンセンサスを得る」のように使う。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「コンセンサス」の項"
+    },
+    {
+      "id": "lang-0098",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "カタカナ語「アジェンダ」の意味に近いのは？",
+      "choices": [
+        "会議などで話し合う議題",
+        "会議の記録",
+        "会議の参加者",
+        "会議の場所"
+      ],
+      "answer": "会議などで話し合う議題",
+      "hints": [],
+      "keypad": false,
+      "explanation": "ラテン語で「行うべきこと」という意味の言葉がもと。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「アジェンダ」の項"
+    },
+    {
+      "id": "lang-0099",
+      "genre": "lang",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "カタカナ語「ダイバーシティ」の意味に近いのは？",
+      "choices": [
+        "多様性",
+        "効率のよさ",
+        "安全性",
+        "国際化"
+      ],
+      "answer": "多様性",
+      "hints": [],
+      "keypad": false,
+      "explanation": "性別、年齢、国籍などのちがいを、みとめて生かそうという考えで使われることが多い。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「ダイバーシティ」の項"
+    },
+    {
+      "id": "lang-0100",
+      "genre": "lang",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "カタカナ語「サステナブル」の意味に近いのは？",
+      "choices": [
+        "持続可能な",
+        "とても便利な",
+        "新しくて目立つ",
+        "すばやく動ける"
+      ],
+      "answer": "持続可能な",
+      "hints": [],
+      "keypad": false,
+      "explanation": "環境や資源を、未来までたもてるという意味で使う。英語の「たもつ（sustain）」と「できる（able）」から。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「サステナブル」の項"
+    },
+    {
+      "id": "lang-0101",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "カタカナ語「リテラシー」の意味に近いのは？",
+      "choices": [
+        "情報などを正しく読みとき、使いこなす力",
+        "人前で、じょうずに話す力",
+        "長い間、がまんを続ける力",
+        "新しい友だちを作る力"
+      ],
+      "answer": "情報などを正しく読みとき、使いこなす力",
+      "hints": [],
+      "keypad": false,
+      "explanation": "もとは、読み書きの力のこと。「メディアリテラシー」「ITリテラシー」のように使う。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「リテラシー」の項"
+    },
+    {
+      "id": "lang-0102",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "カタカナ語「イノベーション」の意味に近いのは？",
+      "choices": [
+        "新しい考えや技術による変革",
+        "古い物の修理",
+        "社員の教育",
+        "お金の節約"
+      ],
+      "answer": "新しい考えや技術による変革",
+      "hints": [],
+      "keypad": false,
+      "explanation": "「技術革新」と訳されることが多いが、しくみやサービスを新しくすることにも使う。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「イノベーション」の項"
+    },
+    {
+      "id": "lang-0103",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "カタカナ語「プロトタイプ」の意味に近いのは？",
+      "choices": [
+        "試作品",
+        "完成品",
+        "限定品",
+        "中古品"
+      ],
+      "answer": "試作品",
+      "hints": [],
+      "keypad": false,
+      "explanation": "本格的に作る前に、ためしに作るもの。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「プロトタイプ」の項"
+    },
+    {
+      "id": "lang-0104",
+      "genre": "lang",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "カタカナ語「ステークホルダー」の意味に近いのは？",
+      "choices": [
+        "利害関係者",
+        "最高責任者",
+        "競争相手",
+        "投資の専門家"
+      ],
+      "answer": "利害関係者",
+      "hints": [],
+      "keypad": false,
+      "explanation": "会社なら、株を持つ人だけでなく、社員、客、取引先、地域の人などもふくまれる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「ステークホルダー」の項"
+    },
+    {
+      "id": "lang-0105",
+      "genre": "lang",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "カタカナ語「メタファー」の意味に近いのは？",
+      "choices": [
+        "たとえ（隠喩）",
+        "言いまちがい",
+        "決まり文句",
+        "略した言い方"
+      ],
+      "answer": "たとえ（隠喩）",
+      "hints": [],
+      "keypad": false,
+      "explanation": "「人生は旅だ」のように、「〜のようだ」を使わずにたとえる言い方。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「メタファー」の項"
+    },
+    {
+      "id": "lang-0106",
+      "genre": "lang",
+      "level": 1,
+      "type": "input",
+      "style": "normal",
+      "question": "「拡大」の反対の意味の言葉は？（漢字2字）",
+      "choices": [],
+      "answer": [
+        "縮小",
+        "しゅくしょう"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「縮少」と書くのはまちがい。「小さい」の「小」を使う。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「縮小」の項"
+    },
+    {
+      "id": "lang-0107",
+      "genre": "lang",
+      "level": 1,
+      "type": "input",
+      "style": "normal",
+      "question": "「需要（じゅよう）」の反対の意味の言葉は？（漢字2字）",
+      "choices": [],
+      "answer": [
+        "供給",
+        "きょうきゅう"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "需要はほしいという求め、供給は品物を出すこと。この2つの関係で、値段が変わる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「供給」の項"
+    },
+    {
+      "id": "lang-0108",
+      "genre": "lang",
+      "level": 2,
+      "type": "input",
+      "style": "normal",
+      "question": "「絶対」の反対の意味の言葉は？（漢字2字）",
+      "choices": [],
+      "answer": [
+        "相対",
+        "そうたい",
+        "相対的",
+        "そうたいてき"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "ほかのものとくらべて成り立つこと。「相対的に見る」のように使う。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「相対」の項"
+    },
+    {
+      "id": "lang-0109",
+      "genre": "lang",
+      "level": 3,
+      "type": "input",
+      "style": "normal",
+      "question": "「故意（こい）」の反対の意味の言葉は？（漢字2字）",
+      "choices": [],
+      "answer": [
+        "過失",
+        "かしつ"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "故意は、わざとすること。過失は、不注意による失敗のこと。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「過失」の項"
+    },
+    {
+      "id": "lang-0110",
+      "genre": "lang",
+      "level": 1,
+      "type": "input",
+      "style": "normal",
+      "question": "「言う」を、相手を高めて言う尊敬語にすると？（ひらがなで）",
+      "choices": [],
+      "answer": [
+        "おっしゃる",
+        "仰る",
+        "言われる",
+        "いわれる",
+        "仰っしゃる"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "自分がへりくだる謙譲語は「申す」「申し上げる」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「おっしゃる」の項"
+    },
+    {
+      "id": "lang-0111",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「見る」を、自分がへりくだって言う謙譲語にすると？",
+      "choices": [
+        "拝見する",
+        "ごらんになる",
+        "見られる",
+        "お見えになる"
+      ],
+      "answer": "拝見する",
+      "hints": [],
+      "keypad": false,
+      "explanation": "「ごらんになる」は、相手を高める尊敬語。「お見えになる」は「来る」の尊敬語。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「拝見」の項"
+    },
+    {
+      "id": "lang-0112",
+      "genre": "lang",
+      "level": 1,
+      "type": "choice",
+      "style": "normal",
+      "question": "「食べる」を、相手を高めて言う尊敬語にすると？",
+      "choices": [
+        "めしあがる",
+        "いただく",
+        "ちょうだいする",
+        "お食べする"
+      ],
+      "answer": "めしあがる",
+      "hints": [],
+      "keypad": false,
+      "explanation": "「いただく」は、自分がへりくだって言う謙譲語。お客さまに「いただいてください」と言うのはまちがい。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「召し上がる」の項"
+    },
+    {
+      "id": "lang-0113",
+      "genre": "lang",
+      "level": 2,
+      "type": "choice",
+      "style": "normal",
+      "question": "「ら抜き言葉」といわれるのは、どれ？",
+      "choices": [
+        "食べれる",
+        "走れる",
+        "書ける",
+        "話せる"
+      ],
+      "answer": "食べれる",
+      "hints": [],
+      "keypad": false,
+      "explanation": "「食べられる」から「ら」がぬけた形。「走れる」「書ける」「話せる」は、もともと「ら」が入らない。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典の「ら抜き言葉」の項"
+    },
+    {
+      "id": "lang-0114",
+      "genre": "lang",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "日本で作られた漢字「国字」は、どれ？",
+      "choices": [
+        "働",
+        "動",
+        "体",
+        "休"
+      ],
+      "answer": "働",
+      "hints": [],
+      "keypad": false,
+      "explanation": "「峠」「畑」「込」なども国字。「働」は、中国へ伝わって使われたこともある。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "漢和辞典の「働」の項"
+    },
+    {
+      "id": "lang-0115",
+      "genre": "lang",
+      "level": 3,
+      "type": "choice",
+      "style": "normal",
+      "question": "漢和辞典で引くとき、「聞」の部首は？",
+      "choices": [
+        "耳（みみ）",
+        "門（もんがまえ）",
+        "日（ひ）",
+        "口（くち）"
+      ],
+      "answer": "耳（みみ）",
+      "hints": [],
+      "keypad": false,
+      "explanation": "意味を表すのが「耳」で、「門」は音を表している。「問」の部首も、門ではなく「口」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "漢和辞典の「聞」の項"
     }
   ]
 }
