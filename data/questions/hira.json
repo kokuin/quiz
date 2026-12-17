@@ -272,6 +272,1864 @@
       "timeSensitive": false,
       "asOf": "",
       "source": "五十音表で確かめられる"
+    },
+    {
+      "id": "hira-0016",
+      "genre": "hira",
+      "level": 1,
+      "type": "input",
+      "style": "kanji",
+      "question": "□に共通して入る漢字1字は？「水□」「□路」「鉄□」「□具」",
+      "choices": [],
+      "answer": [
+        "道"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "水道、道路、鉄道、道具。「道具」は、もとは仏の道の修行に使う物のこと。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0017",
+      "genre": "hira",
+      "level": 1,
+      "type": "input",
+      "style": "kanji",
+      "question": "□に共通して入る漢字1字は？「□前」「有□」「□刺」「地□」",
+      "choices": [],
+      "answer": [
+        "名"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "名前、有名、名刺、地名。「刺」は、昔の中国で名前を書いた札のこと。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0018",
+      "genre": "hira",
+      "level": 1,
+      "type": "input",
+      "style": "kanji",
+      "question": "□に共通して入る漢字1字は？「□図」「土□」「□球」「□震」",
+      "choices": [],
+      "answer": [
+        "地"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "地図、土地、地球、地震。「地震」のときだけ、「じ」と読む。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0019",
+      "genre": "hira",
+      "level": 1,
+      "type": "input",
+      "style": "kanji",
+      "question": "□に共通して入る漢字1字は？「□定」「□約」「□報」「□習」",
+      "choices": [],
+      "answer": [
+        "予"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "予定、予約、予報、予習。「予」には「前もって」という意味がある。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0020",
+      "genre": "hira",
+      "level": 1,
+      "type": "input",
+      "style": "kanji",
+      "question": "□に共通して入る漢字1字は？「□面」「計□」「映□」「漫□」",
+      "choices": [],
+      "answer": [
+        "画"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "画面、計画、映画、漫画。「ガ」と読むときは絵、「カク」と読むときは区切りや、はかりごとの意味が多い。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0021",
+      "genre": "hira",
+      "level": 1,
+      "type": "input",
+      "style": "kanji",
+      "question": "□に共通して入る漢字1字は？「□配」「安□」「□臓」「中□」",
+      "choices": [],
+      "answer": [
+        "心"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "心配、安心、心臓、中心。「心」は、もとは心臓の形からできた字。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0022",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "kanji",
+      "question": "□に共通して入る漢字1字は？「動□」「□語」「荷□」「□理」",
+      "choices": [],
+      "answer": [
+        "物"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "動物、物語、荷物、物理。「ブツ」「モツ」「もの」と、読み方が変わる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0023",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "kanji",
+      "question": "□に共通して入る漢字1字は？「□国」「海□」「□出」「意□」",
+      "choices": [],
+      "answer": [
+        "外"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "外国、海外、外出、意外。「意外」は、思っていたことの外、という意味。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0024",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "kanji",
+      "question": "□に共通して入る漢字1字は？「夢□」「□心」「空□」「□古」",
+      "choices": [],
+      "answer": [
+        "中"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "夢中、中心、空中、中古。「夢中」は、もとは夢の中のこと。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0025",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "kanji",
+      "question": "□に共通して入る漢字1字は？「説□」「□日」「証□」「文□」",
+      "choices": [],
+      "answer": [
+        "明"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "説明、明日、証明、文明。「明日」は「あす」「あした」「みょうにち」と読む。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0026",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "kanji",
+      "question": "□に共通して入る漢字1字は？「自□車」「運□」「回□」「□校」",
+      "choices": [],
+      "answer": [
+        "転"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "自転車、運転、回転、転校。「転」には「ころがる」「うつる」の意味がある。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0027",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "kanji",
+      "question": "□に共通して入る漢字1字は？「□高」「□近」「□初」「□後」",
+      "choices": [],
+      "answer": [
+        "最"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "最高、最近、最初、最後。「最」は「もっとも」という意味。「最寄り」の「も」とも読む。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0028",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "kanji",
+      "question": "□に共通して入る漢字1字は？「□料」「□理」「□口」「□事」",
+      "choices": [],
+      "answer": [
+        "無"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "無料、無理、無口、無事。「無事」は、ふだんとちがう事が無いという意味。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0029",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "kanji",
+      "question": "□に共通して入る漢字1字は？「料□」「地□」「□由」「整□」",
+      "choices": [],
+      "answer": [
+        "理"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "料理、地理、理由、整理。「理」は「ことわり（物事のすじ道）」という意味の字。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0030",
+      "genre": "hira",
+      "level": 3,
+      "type": "input",
+      "style": "kanji",
+      "question": "□に共通して入る漢字1字は？「□会」「危□」「□械」「動□」",
+      "choices": [],
+      "answer": [
+        "機"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "機会、危機、機械、動機。「機会」はチャンス、「機械」は動く道具。同じ読みでも意味がちがう。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0031",
+      "genre": "hira",
+      "level": 3,
+      "type": "input",
+      "style": "kanji",
+      "question": "□に共通して入る漢字1字は？「□手」「真□」「首□」「□談」",
+      "choices": [],
+      "answer": [
+        "相"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "相手、真相、首相、相談。「あい」「ソウ」「ショウ」と、3通りの読み方をする。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0032",
+      "genre": "hira",
+      "level": 3,
+      "type": "input",
+      "style": "kanji",
+      "question": "□に共通して入る漢字1字は？「□白い」「正□」「□接」「場□」",
+      "choices": [],
+      "answer": [
+        "面"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "面白い、正面、面接、場面。「面白い」は、目の前が明るくなる感じを表した言葉とされる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0033",
+      "genre": "hira",
+      "level": 3,
+      "type": "input",
+      "style": "kanji",
+      "question": "□に共通して入る漢字1字は？「三□」「□度」「方□」「街□」",
+      "choices": [],
+      "answer": [
+        "角"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "三角、角度、方角、街角。「カク」のほか、「かど」「つの」とも読む。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0034",
+      "genre": "hira",
+      "level": 3,
+      "type": "input",
+      "style": "kanji",
+      "question": "□に共通して入る漢字1字は？「□守」「□学」「停□所」「保□」",
+      "choices": [],
+      "answer": [
+        "留"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "留守、留学、停留所、保留。「ル」と「リュウ」の読み方がある。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0035",
+      "genre": "hira",
+      "level": 1,
+      "type": "input",
+      "style": "kanji",
+      "question": "漢字の足し算。「山」＋「石」＝？（漢字1字）",
+      "choices": [],
+      "answer": [
+        "岩"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「山」の下に「石」で「岩」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "漢字辞典で確かめられる"
+    },
+    {
+      "id": "hira-0036",
+      "genre": "hira",
+      "level": 1,
+      "type": "input",
+      "style": "kanji",
+      "question": "漢字の足し算。「門」＋「耳」＝？（漢字1字）",
+      "choices": [],
+      "answer": [
+        "聞"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「門」の中に「耳」で「聞」。「門」の中に「日」なら「間」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "漢字辞典で確かめられる"
+    },
+    {
+      "id": "hira-0037",
+      "genre": "hira",
+      "level": 1,
+      "type": "input",
+      "style": "kanji",
+      "question": "漢字の足し算。「火」＋「田」＝？（漢字1字）",
+      "choices": [],
+      "answer": [
+        "畑"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「火」に「田」で「畑」。草木を焼いて作った田、という意味で、日本で作られた字。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "漢字辞典で確かめられる"
+    },
+    {
+      "id": "hira-0038",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "kanji",
+      "question": "漢字の足し算。「雨」＋「田」＝？（漢字1字）",
+      "choices": [],
+      "answer": [
+        "雷"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「雨」の下に「田」で「雷」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "漢字辞典で確かめられる"
+    },
+    {
+      "id": "hira-0039",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "kanji",
+      "question": "漢字の足し算。「立」＋「木」＋「見」＝？（漢字1字）",
+      "choices": [],
+      "answer": [
+        "親"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「立」の下に「木」、その右に「見」で「親」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "漢字辞典で確かめられる"
+    },
+    {
+      "id": "hira-0040",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "kanji",
+      "question": "漢字の足し算。「虫」＋「工」＝？（漢字1字）",
+      "choices": [],
+      "answer": [
+        "虹"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「虫」に「工」で「虹」。昔の中国で、虹は竜のような生き物と考えられていた。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "漢字辞典で確かめられる"
+    },
+    {
+      "id": "hira-0041",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "kanji",
+      "question": "漢字の足し算。「山」＋「上」＋「下」＝？（漢字1字）",
+      "choices": [],
+      "answer": [
+        "峠"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「山」の右に「上」と「下」で「峠」。日本で作られた字。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "漢字辞典で確かめられる"
+    },
+    {
+      "id": "hira-0042",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "kanji",
+      "question": "漢字の足し算。「音」＋「十」＝？（漢字1字）",
+      "choices": [],
+      "answer": [
+        "章"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「音」の下に「十」で「章」。「立」と「早」に分けることもできる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "漢字辞典で確かめられる"
+    },
+    {
+      "id": "hira-0043",
+      "genre": "hira",
+      "level": 3,
+      "type": "input",
+      "style": "kanji",
+      "question": "漢字の足し算。「十」＋「日」＋「十」＋「月」＝？（漢字1字）",
+      "choices": [],
+      "answer": [
+        "朝"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "左側は、上から「十」「日」「十」。右に「月」で「朝」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "漢字辞典で確かめられる"
+    },
+    {
+      "id": "hira-0044",
+      "genre": "hira",
+      "level": 3,
+      "type": "input",
+      "style": "kanji",
+      "question": "漢字の足し算。「糸」＋「白」＋「水」＝？（漢字1字）",
+      "choices": [],
+      "answer": [
+        "線"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「白」の下に「水」で「泉」、左に「糸」で「線」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "漢字辞典で確かめられる"
+    },
+    {
+      "id": "hira-0045",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "kanji",
+      "question": "漢字の計算。「町」－「丁」＋「力」＝？（漢字1字）",
+      "choices": [],
+      "answer": [
+        "男"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「町」から「丁」を取ると「田」。その下に「力」で「男」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "漢字辞典で確かめられる"
+    },
+    {
+      "id": "hira-0046",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "kanji",
+      "question": "漢字の計算。「晴」－「青」＋「音」＝？（漢字1字）",
+      "choices": [],
+      "answer": [
+        "暗"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「晴」から「青」を取ると「日」。それに「音」で「暗」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "漢字辞典で確かめられる"
+    },
+    {
+      "id": "hira-0047",
+      "genre": "hira",
+      "level": 3,
+      "type": "input",
+      "style": "kanji",
+      "question": "漢字の計算。「海」－「氵」＋「木」＝？（漢字1字）",
+      "choices": [],
+      "answer": [
+        "梅"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「海」からさんずいを取ると「毎」。それに「木」で「梅」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "漢字辞典で確かめられる"
+    },
+    {
+      "id": "hira-0048",
+      "genre": "hira",
+      "level": 3,
+      "type": "input",
+      "style": "kanji",
+      "question": "漢字の計算。「時」－「日」＋「牛」＝？（漢字1字）",
+      "choices": [],
+      "answer": [
+        "特"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「時」から「日」を取ると「寺」。それに「牛」で「特」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "漢字辞典で確かめられる"
+    },
+    {
+      "id": "hira-0049",
+      "genre": "hira",
+      "level": 1,
+      "type": "input",
+      "style": "number",
+      "question": "3, 6, 12, 24, □ に入る数は？",
+      "choices": [],
+      "answer": [
+        "48"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "前の数を2倍にしている。24×2＝48。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0050",
+      "genre": "hira",
+      "level": 1,
+      "type": "input",
+      "style": "number",
+      "question": "500, 100, 50, 10, 5, □ に入る数は？",
+      "choices": [],
+      "answer": [
+        "1"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "今の日本の硬貨を、金額の大きい順に並べたもの。最後は1円玉。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0051",
+      "genre": "hira",
+      "level": 1,
+      "type": "input",
+      "style": "number",
+      "question": "1, 3, 6, 10, 15, □ に入る数は？",
+      "choices": [],
+      "answer": [
+        "21"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "ふえる数が2、3、4、5、6と、1つずつ大きくなる。15＋6＝21。丸を正三角形に並べたときの数で「三角数」という。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0052",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "number",
+      "question": "1, 8, 27, 64, □ に入る数は？",
+      "choices": [],
+      "answer": [
+        "125"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "1×1×1、2×2×2、3×3×3…と、同じ数を3回かけた数。5×5×5＝125。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0053",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "number",
+      "question": "100, 99, 97, 94, 90, □ に入る数は？",
+      "choices": [],
+      "answer": [
+        "85"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "へる数が1、2、3、4、5と、1つずつ大きくなる。90－5＝85。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0054",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "number",
+      "question": "5, 11, 23, 47, □ に入る数は？",
+      "choices": [],
+      "answer": [
+        "95"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "前の数を2倍して、1を足している。47×2＋1＝95。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0055",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "number",
+      "question": "1, 3, 4, 7, 11, 18, □ に入る数は？",
+      "choices": [],
+      "answer": [
+        "29"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "前の2つの数を足している。11＋18＝29。「リュカ数」とよばれる並びの仲間。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0056",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "number",
+      "question": "31, 28, 31, 30, 31, 30, □ に入る数は？",
+      "choices": [],
+      "answer": [
+        "31"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "うるう年ではない年の、1月から順に並べた日数。7番目は7月で31日。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0057",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "number",
+      "question": "10, 9, 11, 8, 12, 7, □ に入る数は？",
+      "choices": [],
+      "answer": [
+        "13"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "1つおきに見ると、10、11、12と9、8、7が交互に並んでいる。次は13。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0058",
+      "genre": "hira",
+      "level": 3,
+      "type": "input",
+      "style": "number",
+      "question": "1, 4, 13, 40, □ に入る数は？",
+      "choices": [],
+      "answer": [
+        "121"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "前の数を3倍して、1を足している。40×3＋1＝121。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0059",
+      "genre": "hira",
+      "level": 3,
+      "type": "input",
+      "style": "number",
+      "question": "2, 5, 10, 17, 26, □ に入る数は？",
+      "choices": [],
+      "answer": [
+        "37"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "1×1、2×2、3×3…に、それぞれ1を足した数。6×6＋1＝37。差が3、5、7、9、11とふえる、と考えてもよい。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0060",
+      "genre": "hira",
+      "level": 3,
+      "type": "input",
+      "style": "number",
+      "question": "1, 2, 3, 6, 11, 20, □ に入る数は？",
+      "choices": [],
+      "answer": [
+        "37"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "前の3つの数を足している。6＋11＋20＝37。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0061",
+      "genre": "hira",
+      "level": 3,
+      "type": "input",
+      "style": "number",
+      "question": "1, 4, 9, 61, 52, 63, □ に入る数は？",
+      "choices": [],
+      "answer": [
+        "94"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "同じ数をかけた1、4、9、16、25、36…の数字を、逆から読んだもの。7×7＝49なので、94。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0062",
+      "genre": "hira",
+      "level": 3,
+      "type": "input",
+      "style": "number",
+      "question": "1, 11, 21, 1211, □ に入る数は？",
+      "choices": [],
+      "answer": [
+        "111221"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "前の数を声に出して数えている。1は「1が1個」で11、11は「2個の1」で21。1211は「1個の1、1個の2、2個の1」で111221。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0063",
+      "genre": "hira",
+      "level": 3,
+      "type": "input",
+      "style": "nazo",
+      "question": "あるきまりで「13→0」「60→2」「88→4」になる。では「8096」は？（数字で）",
+      "choices": [],
+      "answer": [
+        "5"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "数字の中にある、輪（とじた部分）の数。8は2つ、0と9と6は1つずつで、合わせて5。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "数字の形で確かめられる"
+    },
+    {
+      "id": "hira-0064",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "nazo",
+      "question": "あるものの世界では、10＋5＝3、9＋8＝5。では、11＋7＝？（数字で）",
+      "choices": [],
+      "answer": [
+        "6"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "時計の世界。10時の5時間後は3時、9時の8時間後は5時。11時の7時間後は6時になる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0065",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "nazo",
+      "question": "ツルとカメが合わせて10ぴき、足は合わせて28本。カメは何びき？（数字で）",
+      "choices": [],
+      "answer": [
+        "4"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "全部ツルなら足は20本。足りない8本は、カメ1ぴきにつき2本ふえるので、8÷2＝4ひき。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0066",
+      "genre": "hira",
+      "level": 1,
+      "type": "input",
+      "style": "nazo",
+      "question": "まっすぐな100メートルの道に、はしからはしまで10メートルおきに木を植える。両はしにも植えると、木は何本？（数字で）",
+      "choices": [],
+      "answer": [
+        "11"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "間の数は10。両はしに植えるので、木は間の数より1本多い11本。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0067",
+      "genre": "hira",
+      "level": 1,
+      "type": "input",
+      "style": "nazo",
+      "question": "1周100メートルの丸い池のまわりに、10メートルおきに木を植える。木は何本？（数字で）",
+      "choices": [],
+      "answer": [
+        "10"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "丸くつながっているので、木の数は間の数と同じ10本。まっすぐな道なら11本になる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0068",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "nazo",
+      "question": "32チームの勝ち抜き戦（トーナメント）。優勝が決まるまでに、全部で何試合？（3位決定戦はなし。数字で）",
+      "choices": [],
+      "answer": [
+        "31"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "1試合で1チームが負けて消える。優勝する1チームのほか、31チームが負けるので31試合。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0069",
+      "genre": "hira",
+      "level": 1,
+      "type": "input",
+      "style": "nazo",
+      "question": "5人が、おたがいに1回ずつ握手をする。握手は全部で何回？（数字で）",
+      "choices": [],
+      "answer": [
+        "10"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "1人が4人と握手するので5×4＝20。2人で1回と数えるので、半分の10回。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0070",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "nazo",
+      "question": "深さ10メートルの井戸の底にカタツムリ。昼に3メートル登り、夜に2メートルすべり落ちる。井戸から出るのは何日目？（数字で）",
+      "choices": [],
+      "answer": [
+        "8"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "1日に1メートルずつ進み、7日で7メートル。8日目の昼に3メートル登ると、10メートルに届く。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0071",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "nazo",
+      "question": "1から100までの整数を全部書く。数字の「9」は、全部で何回書く？（数字で）",
+      "choices": [],
+      "answer": [
+        "20"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "一の位に10回、十の位に10回で、合わせて20回。99では2回書く。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0072",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "nazo",
+      "question": "今日は水曜日。100日後は何曜日？",
+      "choices": [],
+      "answer": [
+        "金曜日",
+        "金",
+        "金曜",
+        "きんようび",
+        "きんよう",
+        "きん"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "100÷7＝14あまり2。水曜日の2日後なので、金曜日。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0073",
+      "genre": "hira",
+      "level": 3,
+      "type": "input",
+      "style": "nazo",
+      "question": "時計のかねが、同じ間をあけて鳴る。3時に3回鳴るのに4秒かかるなら、6時に6回鳴るのに何秒？（数字で）",
+      "choices": [],
+      "answer": [
+        "10"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "3回鳴る間は2つなので、1つの間は2秒。6回なら間は5つで、2×5＝10秒。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0074",
+      "genre": "hira",
+      "level": 1,
+      "type": "input",
+      "style": "nazo",
+      "question": "1本の丸太を5つに切り分ける。1回切るのに3分かかると、全部で何分？（丸太は重ねない。数字で）",
+      "choices": [],
+      "answer": [
+        "12"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "5つに分けるには、4回切ればよい。3×4＝12分。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0075",
+      "genre": "hira",
+      "level": 3,
+      "type": "input",
+      "style": "nazo",
+      "question": "ノートとえんぴつを1つずつ買うと、合わせて110円。ノートは、えんぴつより100円高い。えんぴつは何円？（数字で）",
+      "choices": [],
+      "answer": [
+        "5"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "えんぴつが10円だと、ノートは110円で、合わせて120円になってしまう。5円と105円が正しい。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0076",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "nazo",
+      "question": "今、親は40歳、子は10歳。親の年が子の年のちょうど2倍になるのは、何年後？（数字で）",
+      "choices": [],
+      "answer": [
+        "20"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "年の差は、いつも30歳。子が30歳になれば、親は60歳で2倍になる。30－10＝20年後。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0077",
+      "genre": "hira",
+      "level": 3,
+      "type": "input",
+      "style": "nazo",
+      "question": "3びきのネコが、3分で3びきのネズミをとる。同じ速さで、100分で100ぴきのネズミをとるには、ネコは何びきいればいい？（数字で）",
+      "choices": [],
+      "answer": [
+        "3"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "3びきのネコは、3分で3びき、つまり1分に1ぴきのペース。100分あれば、同じ3びきで100ぴきとれる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0078",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "nazo",
+      "question": "水草が毎日2倍の広さに広がり、30日目に池が全部うまった。池の半分がうまったのは、何日目？（数字で）",
+      "choices": [],
+      "answer": [
+        "29"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "次の日に2倍になって全部うまるのだから、半分だったのは1日前の29日目。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0079",
+      "genre": "hira",
+      "level": 1,
+      "type": "input",
+      "style": "nazo",
+      "question": "ある家に、男の子が4人いる。4人とも、妹が1人いるという。この家の子どもは、いちばん少なくて何人？（数字で）",
+      "choices": [],
+      "answer": [
+        "5"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "4人とも、同じ1人の女の子の兄。だから、子どもは4＋1＝5人。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0080",
+      "genre": "hira",
+      "level": 1,
+      "type": "input",
+      "style": "nazo",
+      "question": "かけっこで、2位を走っていた人を追いぬいた。今、自分は何位？（数字で）",
+      "choices": [],
+      "answer": [
+        "2"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "2位の人と入れかわるので、自分が2位。1位になるには、もう1人ぬかなければならない。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0081",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "nazo",
+      "question": "引き出しに、白と黒のくつ下がばらばらにたくさんある。見ないで取り出して、同じ色が必ず2枚そろうのは、何枚取り出したとき？（数字で）",
+      "choices": [],
+      "answer": [
+        "3"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "2枚では、白と黒が1枚ずつのことがある。3枚目は白か黒のどちらかなので、必ずそろう。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0082",
+      "genre": "hira",
+      "level": 3,
+      "type": "input",
+      "style": "nazo",
+      "question": "1本のひもを、半分に折ることを3回くり返す。そのまま真ん中をはさみで切ると、ひもは何本になる？（数字で）",
+      "choices": [],
+      "answer": [
+        "9"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "3回折ると、ひもは8本重なる。1本のひもを8か所で切ることになるので、8＋1＝9本。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0083",
+      "genre": "hira",
+      "level": 3,
+      "type": "input",
+      "style": "nazo",
+      "question": "立方体の表面を全部赤くぬり、同じ大きさの27個の小さな立方体に切り分ける。3つの面が赤いのは何個？（数字で）",
+      "choices": [],
+      "answer": [
+        "8"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "3つの面が赤いのは、もとの立方体の角のところだけ。角は8つなので8個。どこも赤くないのは、真ん中の1個。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0084",
+      "genre": "hira",
+      "level": 3,
+      "type": "input",
+      "style": "nazo",
+      "question": "長さ200メートルの電車が、秒速20メートルで走る。800メートルのトンネルに入り始めてから、全部出るまで何秒？（数字で）",
+      "choices": [],
+      "answer": [
+        "50"
+      ],
+      "hints": [],
+      "keypad": true,
+      "explanation": "電車の後ろが出るまでに、トンネルと電車の長さを合わせた1000メートルを進む。1000÷20＝50秒。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "計算で確かめられる"
+    },
+    {
+      "id": "hira-0085",
+      "genre": "hira",
+      "level": 1,
+      "type": "input",
+      "style": "nazo",
+      "question": "五十音で、それぞれの文字を1つ後ろの文字にかえると、「あし」は「いす」になる。同じようにかえると「のさ」になる動物は？",
+      "choices": [],
+      "answer": [
+        "ねこ",
+        "猫"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「の」の1つ前は「ね」、「さ」の1つ前は「こ」なので、もとは「ねこ」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "五十音表で確かめられる"
+    },
+    {
+      "id": "hira-0086",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "nazo",
+      "question": "五十音で、それぞれの文字を1つ前の文字にかえると、「きく」は「かき」になる。同じようにかえると「あお」になる、海の生き物は？",
+      "choices": [],
+      "answer": [
+        "いか",
+        "イカ",
+        "烏賊"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「あ」の1つ後ろは「い」、「お」の1つ後ろは「か」なので、もとは「いか」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "五十音表で確かめられる"
+    },
+    {
+      "id": "hira-0087",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "nazo",
+      "question": "暗号の問題。「たち」は「ちつ」、「くま」は「けみ」と書く。では「しこ」と書く魚は？",
+      "choices": [],
+      "answer": [
+        "さけ",
+        "鮭"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "五十音で、1つ後ろの文字にかえる暗号。1つ前にもどすと「し」は「さ」、「こ」は「け」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "五十音表で確かめられる"
+    },
+    {
+      "id": "hira-0088",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "nazo",
+      "question": "「あ」を1、「い」を2…と、五十音の順に番号をつけると、「あか」は「1・6」になる。では「16・10」になる、海の生き物は？",
+      "choices": [],
+      "answer": [
+        "たこ",
+        "タコ",
+        "蛸"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「た」は16番目、「こ」は10番目。あ行、か行、さ行で15文字あるので、16番目はた行の最初。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "五十音表で確かめられる"
+    },
+    {
+      "id": "hira-0089",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "nazo",
+      "question": "五十音の表で、1行目の1番目「あ」は「1-1」、2行目の3番目「く」は「2-3」。では「3-3、1-2、2-1」は？",
+      "choices": [],
+      "answer": [
+        "すいか",
+        "スイカ",
+        "西瓜"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "3行目（さ行）の3番目は「す」、1行目の2番目は「い」、2行目の1番目は「か」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "五十音表で確かめられる"
+    },
+    {
+      "id": "hira-0090",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "nazo",
+      "question": "Aを1、Bを2、Cを3…とすると、「3・1・20」はどんな動物？",
+      "choices": [],
+      "answer": [
+        "ねこ",
+        "猫",
+        "cat",
+        "キャット"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "3はC、1はA、20はTで、「CAT（ネコ）」になる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "アルファベットの順番で確かめられる"
+    },
+    {
+      "id": "hira-0091",
+      "genre": "hira",
+      "level": 3,
+      "type": "input",
+      "style": "nazo",
+      "question": "アルファベットを1つずつずらした暗号。「EPH」が表す動物は？（日本語で）",
+      "choices": [],
+      "answer": [
+        "いぬ",
+        "犬",
+        "dog",
+        "ドッグ"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "1つ前の文字にもどすと、EはD、PはO、HはGで、「DOG（犬）」になる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "アルファベットの順番で確かめられる"
+    },
+    {
+      "id": "hira-0092",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "nazo",
+      "question": "J, F, M, A, M, J, □ に入るアルファベットは？",
+      "choices": [],
+      "answer": [
+        "J"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "1月から順に、月を表す英語の最初の文字。7番目は7月の「July」で J。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "英和辞典で確かめられる"
+    },
+    {
+      "id": "hira-0093",
+      "genre": "hira",
+      "level": 3,
+      "type": "input",
+      "style": "nazo",
+      "question": "O, T, T, F, F, S, S, □ に入るアルファベットは？",
+      "choices": [],
+      "answer": [
+        "E"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "One、Two、Three…と、数を表す英語の最初の文字。8番目は「Eight」で E。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "英和辞典で確かめられる"
+    },
+    {
+      "id": "hira-0094",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "nazo",
+      "question": "S, M, T, W, T, F, □ に入るアルファベットは？",
+      "choices": [],
+      "answer": [
+        "S"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "日曜日から順に、曜日を表す英語の最初の文字。最後は土曜日の「Saturday」で S。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "英和辞典で確かめられる"
+    },
+    {
+      "id": "hira-0095",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "nazo",
+      "question": "「水、金、地、火、木、土、□、海」。□に入る漢字1字は？",
+      "choices": [],
+      "answer": [
+        "天"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "太陽に近い順に並べた惑星の、最初の文字。土星の次は天王星、その次が海王星。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "理科の教科書で確かめられる"
+    },
+    {
+      "id": "hira-0096",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "nazo",
+      "question": "「ひ、ふ、み、よ、い、む、□、や」。□に入るひらがな1字は？",
+      "choices": [],
+      "answer": [
+        "な",
+        "ナ"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「ひとつ、ふたつ、みっつ…」と数えるときの最初の文字。7番目は「ななつ」の「な」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0097",
+      "genre": "hira",
+      "level": 1,
+      "type": "input",
+      "style": "nazo",
+      "question": "「い、ろ、は、に、ほ、へ、□」。□に入るひらがな1字は？",
+      "choices": [],
+      "answer": [
+        "と",
+        "ト"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「いろはにほへと ちりぬるを」と続く「いろは歌」。同じかなを2回使わずに作られている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0098",
+      "genre": "hira",
+      "level": 1,
+      "type": "input",
+      "style": "nazo",
+      "question": "文字を並べかえて、国の名前にしよう。「シメキコ」",
+      "choices": [],
+      "answer": [
+        "メキシコ"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "正解は「メキシコ」。首都のメキシコシティは、高さ2200メートルをこえる高原にある。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "外務省の国・地域の情報で確かめられる"
+    },
+    {
+      "id": "hira-0099",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "nazo",
+      "question": "文字を並べかえて、国の名前にしよう。「ドンラフィン」",
+      "choices": [],
+      "answer": [
+        "フィンランド"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "正解は「フィンランド」。「森と湖の国」とよばれ、サウナの本場としても知られる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "外務省の国・地域の情報で確かめられる"
+    },
+    {
+      "id": "hira-0100",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "nazo",
+      "question": "文字を並べかえて、国の名前にしよう。「ガルトルポ」",
+      "choices": [],
+      "answer": [
+        "ポルトガル"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "正解は「ポルトガル」。「カステラ」や「パン」は、ポルトガル語から来た言葉とされる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "外務省の国・地域の情報で確かめられる"
+    },
+    {
+      "id": "hira-0101",
+      "genre": "hira",
+      "level": 1,
+      "type": "input",
+      "style": "nazo",
+      "question": "文字を並べかえて、都道府県の名前にしよう。「まごしか」",
+      "choices": [],
+      "answer": [
+        "かごしま",
+        "鹿児島",
+        "鹿児島県",
+        "かごしまけん"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "正解は「鹿児島」。桜島や屋久島がある、九州の南の県。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "地図帳で確かめられる"
+    },
+    {
+      "id": "hira-0102",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "nazo",
+      "question": "文字を並べかえて、食べ物の名前にしよう。「スカレーライ」",
+      "choices": [],
+      "answer": [
+        "カレーライス"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "正解は「カレーライス」。昔は「ライスカレー」ともよばれた。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "文字を数えて確かめられる"
+    },
+    {
+      "id": "hira-0103",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "nazo",
+      "question": "文字を並べかえて、花の名前にしよう。「まひりわ」",
+      "choices": [],
+      "answer": [
+        "ひまわり",
+        "ヒマワリ",
+        "向日葵"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "正解は「ひまわり」。大きな1つの花に見えるが、たくさんの小さな花の集まり。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0104",
+      "genre": "hira",
+      "level": 1,
+      "type": "input",
+      "style": "nazo",
+      "question": "タヌキの絵の横に「たかたらたすた」と書いてある。何のこと？",
+      "choices": [],
+      "answer": [
+        "からす",
+        "カラス",
+        "烏"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「タヌキ」は「た」をぬく、という意味。「た」を全部取ると「からす」になる。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "文字を取って確かめられる"
+    },
+    {
+      "id": "hira-0105",
+      "genre": "hira",
+      "level": 2,
+      "type": "input",
+      "style": "nazo",
+      "question": "毛虫の絵の横に「けとけまけと」と書いてある。何のこと？",
+      "choices": [],
+      "answer": [
+        "とまと",
+        "トマト"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「けむし」は「け」を無視する、という意味。「け」を全部とばして読むと「とまと」。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "文字を取って確かめられる"
+    },
+    {
+      "id": "hira-0106",
+      "genre": "hira",
+      "level": 1,
+      "type": "input",
+      "style": "nazo",
+      "question": "動物だけの、しりとり。「ゴリラ→□→ダチョウ」。□に入る、背中にこぶのある動物は？",
+      "choices": [],
+      "answer": [
+        "らくだ",
+        "ラクダ",
+        "駱駝"
+      ],
+      "hints": [],
+      "keypad": false,
+      "explanation": "「ら」で始まり「だ」で終わる動物は「らくだ」。こぶの中身は、水ではなく脂肪。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0107",
+      "genre": "hira",
+      "level": 1,
+      "type": "choice",
+      "style": "common",
+      "question": "「かばん」「さいふ」「ぞうきん」「トライ」に共通するのは？",
+      "choices": [
+        "動物の名前で始まる",
+        "3文字の言葉",
+        "布でできた物",
+        "身につける物"
+      ],
+      "answer": "動物の名前で始まる",
+      "hints": [],
+      "keypad": false,
+      "explanation": "カバ、サイ、ゾウ、トラが、言葉の最初にかくれている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0108",
+      "genre": "hira",
+      "level": 2,
+      "type": "choice",
+      "style": "common",
+      "question": "「いちご」「にわとり」「さんま」「ろくろ」に共通するのは？",
+      "choices": [
+        "数の読みで始まる",
+        "食べ物の名前",
+        "生き物の名前",
+        "赤い色のもの"
+      ],
+      "answer": "数の読みで始まる",
+      "hints": [],
+      "keypad": false,
+      "explanation": "いち、に、さん、ろく。「ろくろ」は、焼き物を作るときに回す台。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0109",
+      "genre": "hira",
+      "level": 1,
+      "type": "choice",
+      "style": "common",
+      "question": "「しんぶんし」「トマト」「やおや」「きつつき」に共通するのは？",
+      "choices": [
+        "逆から読んでも同じ",
+        "町のお店で買える",
+        "漢字で書けない",
+        "4文字の言葉"
+      ],
+      "answer": "逆から読んでも同じ",
+      "hints": [],
+      "keypad": false,
+      "explanation": "逆から読んでも同じ言葉や文を「回文」という。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0110",
+      "genre": "hira",
+      "level": 2,
+      "type": "choice",
+      "style": "common",
+      "question": "「いるか」「わに」「たい」「くつ」に共通するのは？",
+      "choices": [
+        "逆から読むと、別の言葉になる",
+        "海にすんでいる",
+        "食べられる",
+        "3文字の言葉"
+      ],
+      "answer": "逆から読むと、別の言葉になる",
+      "hints": [],
+      "keypad": false,
+      "explanation": "いるか→かるい、わに→にわ、たい→いた、くつ→つく。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0111",
+      "genre": "hira",
+      "level": 2,
+      "type": "choice",
+      "style": "common",
+      "question": "「雨」「橋」「柿」「雲」に共通するのは？",
+      "choices": [
+        "同じ読みの、ちがう言葉がある",
+        "空に見えるもの",
+        "木でできているもの",
+        "秋だけのもの"
+      ],
+      "answer": "同じ読みの、ちがう言葉がある",
+      "hints": [],
+      "keypad": false,
+      "explanation": "飴（あめ）、箸（はし）、牡蠣（かき）、蜘蛛（くも）。言葉の高さ（アクセント）は、地方でちがう。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "国語辞典で確かめられる"
+    },
+    {
+      "id": "hira-0112",
+      "genre": "hira",
+      "level": 1,
+      "type": "choice",
+      "style": "common",
+      "question": "「森」「品」「晶」「轟」に共通するのは？",
+      "choices": [
+        "同じ漢字を3つ重ねた形",
+        "自然を表す漢字",
+        "10画より少ない漢字",
+        "「しょう」と読む漢字"
+      ],
+      "answer": "同じ漢字を3つ重ねた形",
+      "hints": [],
+      "keypad": false,
+      "explanation": "木、口、日、車が3つずつ。「轟」は「とどろく」と読む。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "漢字辞典で確かめられる"
+    },
+    {
+      "id": "hira-0113",
+      "genre": "hira",
+      "level": 2,
+      "type": "choice",
+      "style": "common",
+      "question": "「群馬」「熊本」「鳥取」「鹿児島」に共通するのは？",
+      "choices": [
+        "動物の漢字が入っている県",
+        "海に面している県",
+        "九州にある県",
+        "県庁の市の名前が県とちがう県"
+      ],
+      "answer": "動物の漢字が入っている県",
+      "hints": [],
+      "keypad": false,
+      "explanation": "馬、熊、鳥、鹿が入っている。群馬県は海に面していない。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "地図帳で確かめられる"
+    },
+    {
+      "id": "hira-0114",
+      "genre": "hira",
+      "level": 3,
+      "type": "choice",
+      "style": "common",
+      "question": "「A」「H」「M」「T」に共通するのは？",
+      "choices": [
+        "左右対称の形の文字",
+        "曲線だけでできた文字",
+        "3画で書く文字",
+        "母音だけの集まり"
+      ],
+      "answer": "左右対称の形の文字",
+      "hints": [],
+      "keypad": false,
+      "explanation": "真ん中で縦に折ると、ぴったり重なる。ほかに I、O、U、V、W、X、Y もそう。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "文字の形で確かめられる"
+    },
+    {
+      "id": "hira-0115",
+      "genre": "hira",
+      "level": 3,
+      "type": "choice",
+      "style": "common",
+      "question": "「銀」「林」「炎」「坂」に共通するのは？",
+      "choices": [
+        "曜日に使う漢字が入っている",
+        "部首が「へん」の漢字",
+        "音読みしかない漢字",
+        "すべて8画の漢字"
+      ],
+      "answer": "曜日に使う漢字が入っている",
+      "hints": [],
+      "keypad": false,
+      "explanation": "「銀」に金、「林」に木、「炎」に火、「坂」に土。「林」「炎」には2つずつ入っている。",
+      "timeSensitive": false,
+      "asOf": "",
+      "source": "漢字辞典で確かめられる"
     }
   ]
 }
